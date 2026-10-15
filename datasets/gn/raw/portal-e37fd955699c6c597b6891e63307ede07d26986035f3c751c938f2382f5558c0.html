@@ -1,0 +1,488 @@
+
+
+
+
+
+
+<html>
+
+<head>
+    <title>Department of Agriculture</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+    <link href="agriculture.css" rel="stylesheet" type="text/css">
+
+    <link rel="stylesheet" href="style.css" />
+    <style type="text/css">
+    /*this is just to organize the demo checkboxes*/
+    label {
+        margin-right: 20px;
+    }
+    </style>
+
+    <SCRIPT LANGUAGE="JavaScript">
+    function formHandler1() {
+        var URL = document.form1.site1.options[document.form1.site1.selectedIndex].value;
+        window.location.href = URL;
+
+        // End -->
+    }
+    </script>
+
+    <SCRIPT LANGUAGE="JavaScript">
+    function formHandler2() {
+        var URL = document.form2.site2.options[document.form2.site2.selectedIndex].value;
+        window.location.href = URL;
+        // End -->
+    }
+    </script>
+
+    <SCRIPT LANGUAGE="JavaScript">
+    function formHandler3() {
+        var URL = document.form3.site3.options[document.form3.site3.selectedIndex].value;
+        window.location.href = URL;
+        // End -->
+    }
+    </script>
+</head>
+
+<body onLoad="FocusOnInput()">
+    <script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-62226150-1', 'auto');
+  ga('send', 'pageview');
+
+</script>    <table width="100%" height="100%">
+        <tr>
+            <td class="greenbar" height="150" align="center" valign="top">
+                <table width="100%">
+                    <tr>
+                        <td width="88%" align="center"><img src="img/greenpets_logo.png"></td>
+                        <td width="12%">
+                            <p style="padding-bottom:30px"><a href="login.php"><img src="img/login_n.png" border="0"
+                                        align="right"></a></p>
+                            <p><a href="map_gis.php"><img src="img/map.png" border="0" align="right"></a></p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- center -->
+        <tr>
+            <td height="100%" valign="top" align="center" class="tbbg">
+
+                <table width="1000">
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+                    <tr>
+                        <td height="20" class="bigfont" align="center">Search Grama Niladhari
+                            Division Details</td>
+                    </tr>
+                    <tr>
+                        <td height="10"></td>
+                    </tr>
+
+                    <tr>
+                        <form action="key.php" method="post" enctype="multipart/form-data" name="form4" id="form4"
+                            style="margin-bottom:0px;">
+                    <tr>
+                        <td height="5" align="center" class="brcolor">
+
+                            <table>
+                                <tr>
+                                    <td class="org_fon2">Search By</td>
+                                    <td>
+                                        <table>
+                                            <tr>
+                                                <td>
+                                                    <input type="radio" name="radiog_dark" id="radio4"
+                                                        class="css-checkbox" value="1" checked />
+                                                    <label for="radio4" class="css-label radGroup2">GN
+                                                        Name</label>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table>
+                                            <tr>
+                                                <td><input type="radio" name="radiog_dark" id="radio5"
+                                                        class="css-checkbox" value="2" />
+                                                    <label for="radio5" class="css-label radGroup2">GN
+                                                        Code</label>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table>
+                                            <tr>
+                                                <td><input type="radio" name="radiog_dark" id="radio7"
+                                                        class="css-checkbox" value="4" />
+                                                    <label for="radio7" class="css-label radGroup2">ASC
+                                                        Name</label>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table>
+                                            <tr>
+                                                <td>
+                                                    <input type="radio" name="radiog_dark" id="radio6"
+                                                        class="css-checkbox" value="3" />
+                                                    <label for="radio6" class="css-label radGroup2">ASC Code</label>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+
+
+                                </tr>
+                                <tr>
+                                    <td></td>
+                                </tr>
+
+                            </table>
+
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height="30"></td>
+                    </tr>
+
+                    <tr>
+                        <td height="30" align="center">
+                            <input type="text" name="se_name1" class="textInputs5" size="70" id="s_box1">
+                            <input type="text" name="se_name2" class="textInputs5" size="70" id="s_box2"
+                                style="display:none">
+                            <input type="text" name="se_name3" class="textInputs5" size="70" id="s_box3"
+                                style="display:none">
+                            <input type="text" name="se_name4" class="textInputs5" size="70" id="s_box4"
+                                style="display:none">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td height="30" align="center"><input name="image" type="image" src="img/search_but.png"
+                                tabindex="5" /></td>
+                    </tr>
+
+
+                    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+
+
+                    <script>
+                    $(document).ready(function() {
+                        $("#s_box1").show();
+                        $("#s_box2").hide();
+                        $("#s_box3").hide();
+                        $("#s_box4").hide();
+                    });
+                    </script>
+
+                    <script>
+                    $(document).ready(function() {
+                        $("#radio4").click(function() {
+                            $("#s_box1").show();
+                            $("#s_box2").hide();
+                            $("#s_box3").hide();
+                            $("#s_box4").hide();
+                        });
+                        $("#radio5").click(function() {
+                            $("#s_box2").show();
+                            $("#s_box1").hide();
+                            $("#s_box3").hide();
+                            $("#s_box4").hide();
+                        });
+                        $("#radio7").click(function() {
+                            $("#s_box4").show();
+                            $("#s_box1").hide();
+                            $("#s_box3").hide();
+                            $("#s_box2").hide();
+                        });
+                        $("#radio6").click(function() {
+                            $("#s_box3").show();
+                            $("#s_box1").hide();
+                            $("#s_box2").hide();
+                            $("#s_box4").hide();
+                        });
+                    });
+                    </script>
+
+                    <!-- Suggest List -->
+                    <link rel="stylesheet" href="http://code.jquery.com/ui/1.10.2/themes/smoothness/jquery-ui.css" />
+                    <script src="http://code.jquery.com/jquery-1.9.1.js"></script>
+                    <script src="http://code.jquery.com/ui/1.10.2/jquery-ui.js"></script>
+                    <script>
+                    $(document).ready(function() {
+                        $("#s_box1").autocomplete({
+                            source: "suggestions.php?id=1"
+                        });
+                        $("#s_box2").autocomplete({
+                            source: "suggestions.php?id=2"
+                        });
+                        $("#s_box3").autocomplete({
+                            source: "suggestions.php?id=3"
+                        });
+                        $("#s_box4").autocomplete({
+                            source: "suggestions.php?id=4"
+                        });
+                    })
+                    </script>
+
+                    <tr>
+                        <td height="60" align="center">
+                            <table>
+                                <tr>
+                                    <td>                                         <a href="backend/file_upload/gg.pdf"><img
+                                                src="img/download_icon.png"></a>
+                                                                            </td>
+                                    <td><a target="_blank" href="User%20Guide%20for%20web.pdf"><img
+                                                src="img/user_icon.png" border="0"></a></td>
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td height="20" align="center">&nbsp;</td>
+                    </tr>
+                    </form>
+
+
+
+
+
+
+                    <tr>
+                        <td align="center">
+                            <table width="100%">
+                                <!--*1 -->
+                                <tr>
+                                    <td class="boxbg" align="center">
+
+                                        <table>
+                                            <form action="" method="post" enctype="multipart/form-data" name="form1"
+                                                id="form1" style="margin-bottom:0px;">
+
+                                                <tr>
+                                                    <td height="20" class="bigfont_n" align="center">List of Grama
+                                                        Niladhari Divisions under Agro
+                                                        Ecological Region</td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+
+
+                                                        <select class="textInputs5" id="site1" name="site1" size=1
+                                                            onChange="formHandler1()">
+                                                            
+
+
+
+
+
+<option>Select Agro Ecological Region &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</option><option value="view_grama_niladhari_details.php?id=DL1a&mark=1">DL1a</option><option value="view_grama_niladhari_details.php?id=DL1b&mark=1">DL1b</option><option value="view_grama_niladhari_details.php?id=DL1c&mark=1">DL1c</option><option value="view_grama_niladhari_details.php?id=DL1d&mark=1">DL1d</option><option value="view_grama_niladhari_details.php?id=DL1e&mark=1">DL1e</option><option value="view_grama_niladhari_details.php?id=DL1f&mark=1">DL1f</option><option value="view_grama_niladhari_details.php?id=DL2a&mark=1">DL2a</option><option value="view_grama_niladhari_details.php?id=DL2b&mark=1">DL2b</option><option value="view_grama_niladhari_details.php?id=DL3&mark=1">DL3</option><option value="view_grama_niladhari_details.php?id=DL4&mark=1">DL4</option><option value="view_grama_niladhari_details.php?id=DL5&mark=1">DL5</option><option value="view_grama_niladhari_details.php?id=IL1a&mark=1">IL1a</option><option value="view_grama_niladhari_details.php?id=IL1b&mark=1">IL1b</option><option value="view_grama_niladhari_details.php?id=IL1c&mark=1">IL1c</option><option value="view_grama_niladhari_details.php?id=IL2&mark=1">IL2</option><option value="view_grama_niladhari_details.php?id=IL3&mark=1">IL3</option><option value="view_grama_niladhari_details.php?id=IM1a&mark=1">IM1a</option><option value="view_grama_niladhari_details.php?id=IM1b&mark=1">IM1b</option><option value="view_grama_niladhari_details.php?id=IM1c&mark=1">IM1c</option><option value="view_grama_niladhari_details.php?id=IM2a&mark=1">IM2a</option><option value="view_grama_niladhari_details.php?id=IM2b&mark=1">IM2b</option><option value="view_grama_niladhari_details.php?id=IM3a&mark=1">IM3a</option><option value="view_grama_niladhari_details.php?id=IM3b&mark=1">IM3b</option><option value="view_grama_niladhari_details.php?id=IM3c&mark=1">IM3c</option><option value="view_grama_niladhari_details.php?id=IU1&mark=1">IU1</option><option value="view_grama_niladhari_details.php?id=IU2&mark=1">IU2</option><option value="view_grama_niladhari_details.php?id=IU3c&mark=1">IU3c</option><option value="view_grama_niladhari_details.php?id=IU3e&mark=1">IU3e</option><option value="view_grama_niladhari_details.php?id=WL1a&mark=1">WL1a</option><option value="view_grama_niladhari_details.php?id=WL1b&mark=1">WL1b</option><option value="view_grama_niladhari_details.php?id=WL2a&mark=1">WL2a</option><option value="view_grama_niladhari_details.php?id=WL2b&mark=1">WL2b</option><option value="view_grama_niladhari_details.php?id=WL3&mark=1">WL3</option><option value="view_grama_niladhari_details.php?id=WM1a&mark=1">WM1a</option><option value="view_grama_niladhari_details.php?id=WM1b&mark=1">WM1b</option><option value="view_grama_niladhari_details.php?id=WM2a&mark=1">WM2a</option><option value="view_grama_niladhari_details.php?id=WM2b&mark=1">WM2b</option><option value="view_grama_niladhari_details.php?id=WM3a&mark=1">WM3a</option><option value="view_grama_niladhari_details.php?id=WM3b&mark=1">WM3b</option><option value="view_grama_niladhari_details.php?id=WU1&mark=1">WU1</option><option value="view_grama_niladhari_details.php?id=WU2a&mark=1">WU2a</option><option value="view_grama_niladhari_details.php?id=WU2b&mark=1">WU2b</option><option value="view_grama_niladhari_details.php?id=WU3&mark=1">WU3</option><option value="view_grama_niladhari_details.php?id=IU3a&mark=1">IU3a</option><option value="view_grama_niladhari_details.php?id=IU3b&mark=1">IU3b</option><option value="view_grama_niladhari_details.php?id=IU3d&mark=1">IU3d</option>
+                                                        </select>
+                                                    </td>
+                                                </tr>
+
+                                            </form>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <!--1* -->
+                                <tr>
+                                    <td height="10"></td>
+                                </tr>
+
+                                <!--*2 -->
+                                <tr>
+                                    <td class="boxbg" align="center">
+                                        <table>
+                                            <tr>
+                                                <td class="bigfont_n" align="center">List of Grama Niladhari Divisions
+                                                    under Agrarian Service Center
+                                                </td>
+                                            </tr>
+
+                                            <form action="" method="post" enctype="multipart/form-data" name="form2"
+                                                id="form2" style="margin-bottom:0px;">
+                                                <tr>
+                                                    <td align="center"><select class="textInputs5" id="site2"
+                                                            name="site2" size=1 onChange="formHandler2()">
+                                                            
+
+
+
+
+
+<option>Select Agrarian Service Center &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</option><option value="view_grama_niladhari_details.php?id=Abanpola&mark=2">Abanpola</option><option value="view_grama_niladhari_details.php?id=Adalachchenai&mark=2">Adalachchenai</option><option value="view_grama_niladhari_details.php?id=Adiyagala&mark=2">Adiyagala</option><option value="view_grama_niladhari_details.php?id=Agalawatta&mark=2">Agalawatta</option><option value="view_grama_niladhari_details.php?id=Agbopura&mark=2">Agbopura</option><option value="view_grama_niladhari_details.php?id=Agunakolapelessa&mark=2">Agunakolapelessa</option><option value="view_grama_niladhari_details.php?id=Ahangama&mark=2">Ahangama</option><option value="view_grama_niladhari_details.php?id=Ahungalla&mark=2">Ahungalla</option><option value="view_grama_niladhari_details.php?id=Akkarayankulam&mark=2">Akkarayankulam</option><option value="view_grama_niladhari_details.php?id=Akkareipattu East&mark=2">Akkareipattu East</option><option value="view_grama_niladhari_details.php?id=Akkareipattu west&mark=2">Akkareipattu west</option><option value="view_grama_niladhari_details.php?id=Akuressa&mark=2">Akuressa</option><option value="view_grama_niladhari_details.php?id=Alampil&mark=2">Alampil</option><option value="view_grama_niladhari_details.php?id=Alapawela&mark=2">Alapawela</option><option value="view_grama_niladhari_details.php?id=Alawathugoda&mark=2">Alawathugoda</option><option value="view_grama_niladhari_details.php?id=Alawuwa&mark=2">Alawuwa</option><option value="view_grama_niladhari_details.php?id=Alkaddiwela&mark=2">Alkaddiwela</option><option value="view_grama_niladhari_details.php?id=Aludeniya&mark=2">Aludeniya</option><option value="view_grama_niladhari_details.php?id=Alugolla/Naula&mark=2">Alugolla/Naula</option><option value="view_grama_niladhari_details.php?id=Aluthwala&mark=2">Aluthwala</option><option value="view_grama_niladhari_details.php?id=Aluthwewa&mark=2">Aluthwewa</option><option value="view_grama_niladhari_details.php?id=Ambagaswewa&mark=2">Ambagaswewa</option><option value="view_grama_niladhari_details.php?id=Ambalangoda&mark=2">Ambalangoda</option><option value="view_grama_niladhari_details.php?id=Ambalantota&mark=2">Ambalantota</option><option value="view_grama_niladhari_details.php?id=Ambana-Pinikahana&mark=2">Ambana-Pinikahana</option><option value="view_grama_niladhari_details.php?id=Ambawila&mark=2">Ambawila</option><option value="view_grama_niladhari_details.php?id=Ambepussa&mark=2">Ambepussa</option><option value="view_grama_niladhari_details.php?id=Ampan&mark=2">Ampan</option><option value="view_grama_niladhari_details.php?id=Anamaduwa&mark=2">Anamaduwa</option><option value="view_grama_niladhari_details.php?id=Andiambalama&mark=2">Andiambalama</option><option value="view_grama_niladhari_details.php?id=Ankubura&mark=2">Ankubura</option><option value="view_grama_niladhari_details.php?id=Anuradhapura District office&mark=2">Anuradhapura District office</option><option value="view_grama_niladhari_details.php?id=Aralaganwila&mark=2">Aralaganwila</option><option value="view_grama_niladhari_details.php?id=Aranayaka&mark=2">Aranayaka</option><option value="view_grama_niladhari_details.php?id=Athimale&mark=2">Athimale</option><option value="view_grama_niladhari_details.php?id=Awulegama&mark=2">Awulegama</option><option value="view_grama_niladhari_details.php?id=Ayagama&mark=2">Ayagama</option><option value="view_grama_niladhari_details.php?id=Ayampathi&mark=2">Ayampathi</option><option value="view_grama_niladhari_details.php?id=Ayithyamalai&mark=2">Ayithyamalai</option><option value="view_grama_niladhari_details.php?id=Babarapana&mark=2">Babarapana</option><option value="view_grama_niladhari_details.php?id=Badalgama&mark=2">Badalgama</option><option value="view_grama_niladhari_details.php?id=Badalkumbura&mark=2">Badalkumbura</option><option value="view_grama_niladhari_details.php?id=Baduraliya&mark=2">Baduraliya</option><option value="view_grama_niladhari_details.php?id=Bakamuna&mark=2">Bakamuna</option><option value="view_grama_niladhari_details.php?id=Balleketuwa&mark=2">Balleketuwa</option><option value="view_grama_niladhari_details.php?id=Bambarabotuwa&mark=2">Bambarabotuwa</option><option value="view_grama_niladhari_details.php?id=Bandagiriya&mark=2">Bandagiriya</option><option value="view_grama_niladhari_details.php?id=Bandaragama&mark=2">Bandaragama</option><option value="view_grama_niladhari_details.php?id=Bandarapola&mark=2">Bandarapola</option><option value="view_grama_niladhari_details.php?id=Bandarawela&mark=2">Bandarawela</option><option value="view_grama_niladhari_details.php?id=Batapola&mark=2">Batapola</option><option value="view_grama_niladhari_details.php?id=Bathmedilla/Kandeketiya&mark=2">Bathmedilla/Kandeketiya</option><option value="view_grama_niladhari_details.php?id=Batugoda&mark=2">Batugoda</option><option value="view_grama_niladhari_details.php?id=Batuwatta&mark=2">Batuwatta</option><option value="view_grama_niladhari_details.php?id=Beliatta&mark=2">Beliatta</option><option value="view_grama_niladhari_details.php?id=Beminiwatta&mark=2">Beminiwatta</option><option value="view_grama_niladhari_details.php?id=Bemmulla&mark=2">Bemmulla</option><option value="view_grama_niladhari_details.php?id=Beralapanatara&mark=2">Beralapanatara</option><option value="view_grama_niladhari_details.php?id=Beralihela&mark=2">Beralihela</option><option value="view_grama_niladhari_details.php?id=Bibila&mark=2">Bibila</option><option value="view_grama_niladhari_details.php?id=Bingiriya&mark=2">Bingiriya</option><option value="view_grama_niladhari_details.php?id=Biyagama&mark=2">Biyagama</option><option value="view_grama_niladhari_details.php?id=Boralanda&mark=2">Boralanda</option><option value="view_grama_niladhari_details.php?id=Bowala&mark=2">Bowala</option><option value="view_grama_niladhari_details.php?id=Boyagane&mark=2">Boyagane</option><option value="view_grama_niladhari_details.php?id=Bulathsinghala&mark=2">Bulathsinghala</option><option value="view_grama_niladhari_details.php?id=Bulughapitiya&mark=2">Bulughapitiya</option><option value="view_grama_niladhari_details.php?id=Buttala&mark=2">Buttala</option><option value="view_grama_niladhari_details.php?id=Central Camp&mark=2">Central Camp</option><option value="view_grama_niladhari_details.php?id=Chawakachcheri&mark=2">Chawakachcheri</option><option value="view_grama_niladhari_details.php?id=Chawalakadai&mark=2">Chawalakadai</option><option value="view_grama_niladhari_details.php?id=Cheddikulam&mark=2">Cheddikulam</option><option value="view_grama_niladhari_details.php?id=Chenakudiyirippu&mark=2">Chenakudiyirippu</option><option value="view_grama_niladhari_details.php?id=Cilawarurai&mark=2">Cilawarurai</option><option value="view_grama_niladhari_details.php?id=Damahana&mark=2">Damahana</option><option value="view_grama_niladhari_details.php?id=Damana/Higurana&mark=2">Damana/Higurana</option><option value="view_grama_niladhari_details.php?id=Dambadeniya&mark=2">Dambadeniya</option><option value="view_grama_niladhari_details.php?id=Dambagahapitiya&mark=2">Dambagahapitiya</option><option value="view_grama_niladhari_details.php?id=Dambagalla&mark=2">Dambagalla</option><option value="view_grama_niladhari_details.php?id=Dambavinna&mark=2">Dambavinna</option><option value="view_grama_niladhari_details.php?id=Dambulla&mark=2">Dambulla</option><option value="view_grama_niladhari_details.php?id=Dandeniya&mark=2">Dandeniya</option><option value="view_grama_niladhari_details.php?id=Dedigama&mark=2">Dedigama</option><option value="view_grama_niladhari_details.php?id=Deegalla&mark=2">Deegalla</option><option value="view_grama_niladhari_details.php?id=Dehiattakandiya&mark=2">Dehiattakandiya</option><option value="view_grama_niladhari_details.php?id=Deliwala&mark=2">Deliwala</option><option value="view_grama_niladhari_details.php?id=Delpitiya&mark=2">Delpitiya</option><option value="view_grama_niladhari_details.php?id=Deniyaya&mark=2">Deniyaya</option><option value="view_grama_niladhari_details.php?id=Deraniyagala&mark=2">Deraniyagala</option><option value="view_grama_niladhari_details.php?id=Dewahuwa&mark=2">Dewahuwa</option><option value="view_grama_niladhari_details.php?id=Deyayandara&mark=2">Deyayandara</option><option value="view_grama_niladhari_details.php?id=Digana&mark=2">Digana</option><option value="view_grama_niladhari_details.php?id=Dikwella&mark=2">Dikwella</option><option value="view_grama_niladhari_details.php?id=Divulegoda&mark=2">Divulegoda</option><option value="view_grama_niladhari_details.php?id=Diyaluma&mark=2">Diyaluma</option><option value="view_grama_niladhari_details.php?id=Diyathalawa&mark=2">Diyathalawa</option><option value="view_grama_niladhari_details.php?id=Dodamgaslanda&mark=2">Dodamgaslanda</option><option value="view_grama_niladhari_details.php?id=Dodampe&mark=2">Dodampe</option><option value="view_grama_niladhari_details.php?id=Dodangoda&mark=2">Dodangoda</option><option value="view_grama_niladhari_details.php?id=Dompe&mark=2">Dompe</option><option value="view_grama_niladhari_details.php?id=Dummalasuriya&mark=2">Dummalasuriya</option><option value="view_grama_niladhari_details.php?id=Echchi lampathai&mark=2">Echchi lampathai</option><option value="view_grama_niladhari_details.php?id=Edanduwawa&mark=2">Edanduwawa</option><option value="view_grama_niladhari_details.php?id=Ehaliyagoda&mark=2">Ehaliyagoda</option><option value="view_grama_niladhari_details.php?id=Ehetuwewa&mark=2">Ehetuwewa</option><option value="view_grama_niladhari_details.php?id=Elapatha&mark=2">Elapatha</option><option value="view_grama_niladhari_details.php?id=Elayapattuwa&mark=2">Elayapattuwa</option><option value="view_grama_niladhari_details.php?id=Elkaduwa&mark=2">Elkaduwa</option><option value="view_grama_niladhari_details.php?id=Elpitiya&mark=2">Elpitiya</option><option value="view_grama_niladhari_details.php?id=Embilipitiya&mark=2">Embilipitiya</option><option value="view_grama_niladhari_details.php?id=Eppawala&mark=2">Eppawala</option><option value="view_grama_niladhari_details.php?id=Eravur&mark=2">Eravur</option><option value="view_grama_niladhari_details.php?id=Etampitiya&mark=2">Etampitiya</option><option value="view_grama_niladhari_details.php?id=Ethakada&mark=2">Ethakada</option><option value="view_grama_niladhari_details.php?id=Galagedera&mark=2">Galagedera</option><option value="view_grama_niladhari_details.php?id=Galaha&mark=2">Galaha</option><option value="view_grama_niladhari_details.php?id=Galahitiyawa&mark=2">Galahitiyawa</option><option value="view_grama_niladhari_details.php?id=Galamuna&mark=2">Galamuna</option><option value="view_grama_niladhari_details.php?id=Galenbidunuwewa&mark=2">Galenbidunuwewa</option><option value="view_grama_niladhari_details.php?id=Galewela&mark=2">Galewela</option><option value="view_grama_niladhari_details.php?id=Galgamuwa&mark=2">Galgamuwa</option><option value="view_grama_niladhari_details.php?id=Galigamuwa&mark=2">Galigamuwa</option><option value="view_grama_niladhari_details.php?id=Gambirigaswewa&mark=2">Gambirigaswewa</option><option value="view_grama_niladhari_details.php?id=Gampola&mark=2">Gampola</option><option value="view_grama_niladhari_details.php?id=Ganewatta&mark=2">Ganewatta</option><option value="view_grama_niladhari_details.php?id=Gilimale&mark=2">Gilimale</option><option value="view_grama_niladhari_details.php?id=Ginigathhena&mark=2">Ginigathhena</option><option value="view_grama_niladhari_details.php?id=Giragama&mark=2">Giragama</option><option value="view_grama_niladhari_details.php?id=Girithale&mark=2">Girithale</option><option value="view_grama_niladhari_details.php?id=Godakawela&mark=2">Godakawela</option><option value="view_grama_niladhari_details.php?id=Gomarankadawala&mark=2">Gomarankadawala</option><option value="view_grama_niladhari_details.php?id=Gonadeniya&mark=2">Gonadeniya</option><option value="view_grama_niladhari_details.php?id=Goradiyawaka&mark=2">Goradiyawaka</option><option value="view_grama_niladhari_details.php?id=Haguranketa&mark=2">Haguranketa</option><option value="view_grama_niladhari_details.php?id=Hakmana&mark=2">Hakmana</option><option value="view_grama_niladhari_details.php?id=Haldaduwana&mark=2">Haldaduwana</option><option value="view_grama_niladhari_details.php?id=Haldunmulla&mark=2">Haldunmulla</option><option value="view_grama_niladhari_details.php?id=Hali Ela&mark=2">Hali Ela</option><option value="view_grama_niladhari_details.php?id=Halkadawila&mark=2">Halkadawila</option><option value="view_grama_niladhari_details.php?id=Hamangolla&mark=2">Hamangolla</option><option value="view_grama_niladhari_details.php?id=Handungamuwa&mark=2">Handungamuwa</option><option value="view_grama_niladhari_details.php?id=Harangala&mark=2">Harangala</option><option value="view_grama_niladhari_details.php?id=Hataraliyadda&mark=2">Hataraliyadda</option><option value="view_grama_niladhari_details.php?id=Haththota Amuna&mark=2">Haththota Amuna</option><option value="view_grama_niladhari_details.php?id=Helboda&mark=2">Helboda</option><option value="view_grama_niladhari_details.php?id=Henarathgoda&mark=2">Henarathgoda</option><option value="view_grama_niladhari_details.php?id=Hettipola&mark=2">Hettipola</option><option value="view_grama_niladhari_details.php?id=Higurukaduwa&mark=2">Higurukaduwa</option><option value="view_grama_niladhari_details.php?id=Hingurakgoda&mark=2">Hingurakgoda</option><option value="view_grama_niladhari_details.php?id=Homagama&mark=2">Homagama</option><option value="view_grama_niladhari_details.php?id=Horombawa&mark=2">Horombawa</option><option value="view_grama_niladhari_details.php?id=Horowupothana&mark=2">Horowupothana</option><option value="view_grama_niladhari_details.php?id=Hulunganga&mark=2">Hulunganga</option><option value="view_grama_niladhari_details.php?id=Hunuketa Ela&mark=2">Hunuketa Ela</option><option value="view_grama_niladhari_details.php?id=Ibbagamuwa&mark=2">Ibbagamuwa</option><option value="view_grama_niladhari_details.php?id=Illukkulam&mark=2">Illukkulam</option><option value="view_grama_niladhari_details.php?id=Illukkumbura&mark=2">Illukkumbura</option><option value="view_grama_niladhari_details.php?id=Iluppaikadavi&mark=2">Iluppaikadavi</option><option value="view_grama_niladhari_details.php?id=Imbuldeniya&mark=2">Imbuldeniya</option><option value="view_grama_niladhari_details.php?id=Ingiriya&mark=2">Ingiriya</option><option value="view_grama_niladhari_details.php?id=Ippologama&mark=2">Ippologama</option><option value="view_grama_niladhari_details.php?id=Irakkamam&mark=2">Irakkamam</option><option value="view_grama_niladhari_details.php?id=Iranel Iluppai Kulam&mark=2">Iranel Iluppai Kulam</option><option value="view_grama_niladhari_details.php?id=Ittepana&mark=2">Ittepana</option><option value="view_grama_niladhari_details.php?id=Ja-Ela&mark=2">Ja-Ela</option><option value="view_grama_niladhari_details.php?id=Kaburupitiya&mark=2">Kaburupitiya</option><option value="view_grama_niladhari_details.php?id=Kahatagasdidiliya&mark=2">Kahatagasdidiliya</option><option value="view_grama_niladhari_details.php?id=Kahatuduwa&mark=2">Kahatuduwa</option><option value="view_grama_niladhari_details.php?id=Kahawatta&mark=2">Kahawatta</option><option value="view_grama_niladhari_details.php?id=Kalawana&mark=2">Kalawana</option><option value="view_grama_niladhari_details.php?id=Kalawanchikudi&mark=2">Kalawanchikudi</option><option value="view_grama_niladhari_details.php?id=Kalladi&mark=2">Kalladi</option><option value="view_grama_niladhari_details.php?id=Kallanchiya&mark=2">Kallanchiya</option><option value="view_grama_niladhari_details.php?id=Kalmunai&mark=2">Kalmunai</option><option value="view_grama_niladhari_details.php?id=Kalthota&mark=2">Kalthota</option><option value="view_grama_niladhari_details.php?id=Kaluntenna&mark=2">Kaluntenna</option><option value="view_grama_niladhari_details.php?id=Kanagarayankulam&mark=2">Kanagarayankulam</option><option value="view_grama_niladhari_details.php?id=Kananke&mark=2">Kananke</option><option value="view_grama_niladhari_details.php?id=Kananwila&mark=2">Kananwila</option><option value="view_grama_niladhari_details.php?id=Kandapola&mark=2">Kandapola</option><option value="view_grama_niladhari_details.php?id=Kanogama&mark=2">Kanogama</option><option value="view_grama_niladhari_details.php?id=Kanthalai &mark=2">Kanthalai </option><option value="view_grama_niladhari_details.php?id=Kanthankudi&mark=2">Kanthankudi</option><option value="view_grama_niladhari_details.php?id=Kapugollewa&mark=2">Kapugollewa</option><option value="view_grama_niladhari_details.php?id=Karadagolla&mark=2">Karadagolla</option><option value="view_grama_niladhari_details.php?id=Karadiyanaru&mark=2">Karadiyanaru</option><option value="view_grama_niladhari_details.php?id=Karaithivu&mark=2">Karaithivu</option><option value="view_grama_niladhari_details.php?id=Karalliyadda&mark=2">Karalliyadda</option><option value="view_grama_niladhari_details.php?id=Karametiya/Meegahakivula&mark=2">Karametiya/Meegahakivula</option><option value="view_grama_niladhari_details.php?id=Kareinagar&mark=2">Kareinagar</option><option value="view_grama_niladhari_details.php?id=Katana&mark=2">Katana</option><option value="view_grama_niladhari_details.php?id=Katharagama&mark=2">Katharagama</option><option value="view_grama_niladhari_details.php?id=Katiyawa&mark=2">Katiyawa</option><option value="view_grama_niladhari_details.php?id=Katuwana&mark=2">Katuwana</option><option value="view_grama_niladhari_details.php?id=Kayithadi&mark=2">Kayithadi</option><option value="view_grama_niladhari_details.php?id=Kebithigollewa&mark=2">Kebithigollewa</option><option value="view_grama_niladhari_details.php?id=Kekirawa&mark=2">Kekirawa</option><option value="view_grama_niladhari_details.php?id=Kekunadura&mark=2">Kekunadura</option><option value="view_grama_niladhari_details.php?id=Kelaniya&mark=2">Kelaniya</option><option value="view_grama_niladhari_details.php?id=Keppetipola&mark=2">Keppetipola</option><option value="view_grama_niladhari_details.php?id=Keradewela&mark=2">Keradewela</option><option value="view_grama_niladhari_details.php?id=Kesbewa&mark=2">Kesbewa</option><option value="view_grama_niladhari_details.php?id=Ketawalaleula&mark=2">Ketawalaleula</option><option value="view_grama_niladhari_details.php?id=Kilinochchi&mark=2">Kilinochchi</option><option value="view_grama_niladhari_details.php?id=Kiliveddy&mark=2">Kiliveddy</option><option value="view_grama_niladhari_details.php?id=Kimbissa&mark=2">Kimbissa</option><option value="view_grama_niladhari_details.php?id=Kinniya&mark=2">Kinniya</option><option value="view_grama_niladhari_details.php?id=Kiran&mark=2">Kiran</option><option value="view_grama_niladhari_details.php?id=Kiriella&mark=2">Kiriella</option><option value="view_grama_niladhari_details.php?id=Kirinda-Puhulwella&mark=2">Kirinda-Puhulwella</option><option value="view_grama_niladhari_details.php?id=Kithalawa&mark=2">Kithalawa</option><option value="view_grama_niladhari_details.php?id=Kobeigane&mark=2">Kobeigane</option><option value="view_grama_niladhari_details.php?id=Kodagoda&mark=2">Kodagoda</option><option value="view_grama_niladhari_details.php?id=Koggala&mark=2">Koggala</option><option value="view_grama_niladhari_details.php?id=Kokkaticholai&mark=2">Kokkaticholai</option><option value="view_grama_niladhari_details.php?id=Kokkuthuduwai&mark=2">Kokkuthuduwai</option><option value="view_grama_niladhari_details.php?id=Kolonna&mark=2">Kolonna</option><option value="view_grama_niladhari_details.php?id=Kolonnawa&mark=2">Kolonnawa</option><option value="view_grama_niladhari_details.php?id=Komari&mark=2">Komari</option><option value="view_grama_niladhari_details.php?id=Kongahawela&mark=2">Kongahawela</option><option value="view_grama_niladhari_details.php?id=Konwewa&mark=2">Konwewa</option><option value="view_grama_niladhari_details.php?id=Kosgama&mark=2">Kosgama</option><option value="view_grama_niladhari_details.php?id=Kotagama&mark=2">Kotagama</option><option value="view_grama_niladhari_details.php?id=Kotawara&mark=2">Kotawara</option><option value="view_grama_niladhari_details.php?id=Kotawehera&mark=2">Kotawehera</option><option value="view_grama_niladhari_details.php?id=Kotte&mark=2">Kotte</option><option value="view_grama_niladhari_details.php?id=Kovilkulam&mark=2">Kovilkulam</option><option value="view_grama_niladhari_details.php?id=Kubalwela&mark=2">Kubalwela</option><option value="view_grama_niladhari_details.php?id=Kubukgate&mark=2">Kubukgate</option><option value="view_grama_niladhari_details.php?id=Kuchchiweli&mark=2">Kuchchiweli</option><option value="view_grama_niladhari_details.php?id=Kudagalgamuwa&mark=2">Kudagalgamuwa</option><option value="view_grama_niladhari_details.php?id=Kudawewa&mark=2">Kudawewa</option><option value="view_grama_niladhari_details.php?id=Kuliyapitiya&mark=2">Kuliyapitiya</option><option value="view_grama_niladhari_details.php?id=Kumulamunei&mark=2">Kumulamunei</option><option value="view_grama_niladhari_details.php?id=Kurinchakerni&mark=2">Kurinchakerni</option><option value="view_grama_niladhari_details.php?id=Kuruduwatte&mark=2">Kuruduwatte</option><option value="view_grama_niladhari_details.php?id=Kurunegala/District Office&mark=2">Kurunegala/District Office</option><option value="view_grama_niladhari_details.php?id=Kuruwita&mark=2">Kuruwita</option><option value="view_grama_niladhari_details.php?id=Labuduwa- Didtrict Office&mark=2">Labuduwa- Didtrict Office</option><option value="view_grama_niladhari_details.php?id=Lahugala&mark=2">Lahugala</option><option value="view_grama_niladhari_details.php?id=Lindula&mark=2">Lindula</option><option value="view_grama_niladhari_details.php?id=Lunama&mark=2">Lunama</option><option value="view_grama_niladhari_details.php?id=Lunugala&mark=2">Lunugala</option><option value="view_grama_niladhari_details.php?id=Mabodala&mark=2">Mabodala</option><option value="view_grama_niladhari_details.php?id=Madahapola&mark=2">Madahapola</option><option value="view_grama_niladhari_details.php?id=Madampe&mark=2">Madampe</option><option value="view_grama_niladhari_details.php?id=Madanagama/Manthottam&mark=2">Madanagama/Manthottam</option><option value="view_grama_niladhari_details.php?id=Madatugama&mark=2">Madatugama</option><option value="view_grama_niladhari_details.php?id=Madawala&mark=2">Madawala</option><option value="view_grama_niladhari_details.php?id=Madihegodagama&mark=2">Madihegodagama</option><option value="view_grama_niladhari_details.php?id=Madolsima&mark=2">Madolsima</option><option value="view_grama_niladhari_details.php?id=Madukandei&mark=2">Madukandei</option><option value="view_grama_niladhari_details.php?id=Madurankuliya&mark=2">Madurankuliya</option><option value="view_grama_niladhari_details.php?id=Madurawala&mark=2">Madurawala</option><option value="view_grama_niladhari_details.php?id=Mahagirilla&mark=2">Mahagirilla</option><option value="view_grama_niladhari_details.php?id=Mahakumbukkadawala&mark=2">Mahakumbukkadawala</option><option value="view_grama_niladhari_details.php?id=Mahananneriya&mark=2">Mahananneriya</option><option value="view_grama_niladhari_details.php?id=Mahaoya&mark=2">Mahaoya</option><option value="view_grama_niladhari_details.php?id=Maharachchimulla&mark=2">Maharachchimulla</option><option value="view_grama_niladhari_details.php?id=Mahawa&mark=2">Mahawa</option><option value="view_grama_niladhari_details.php?id=Mahiyanganaya&mark=2">Mahiyanganaya</option><option value="view_grama_niladhari_details.php?id=Malabe&mark=2">Malabe</option><option value="view_grama_niladhari_details.php?id=Maldeniya&mark=2">Maldeniya</option><option value="view_grama_niladhari_details.php?id=Malimboda&mark=2">Malimboda</option><option value="view_grama_niladhari_details.php?id=Malwatta&mark=2">Malwatta</option><option value="view_grama_niladhari_details.php?id=Malwatuhiripitiya&mark=2">Malwatuhiripitiya</option><option value="view_grama_niladhari_details.php?id=Manampitiya&mark=2">Manampitiya</option><option value="view_grama_niladhari_details.php?id=Mandapanthadi&mark=2">Mandapanthadi</option><option value="view_grama_niladhari_details.php?id=Mandaram-Nuwara&mark=2">Mandaram-Nuwara</option><option value="view_grama_niladhari_details.php?id=Mandur&mark=2">Mandur</option><option value="view_grama_niladhari_details.php?id=Manikdiwela&mark=2">Manikdiwela</option><option value="view_grama_niladhari_details.php?id=Manikhinna&mark=2">Manikhinna</option><option value="view_grama_niladhari_details.php?id=Mannar Island&mark=2">Mannar Island</option><option value="view_grama_niladhari_details.php?id=Manthai&mark=2">Manthai</option><option value="view_grama_niladhari_details.php?id=Maradankadawala&mark=2">Maradankadawala</option><option value="view_grama_niladhari_details.php?id=Marandagahamula&mark=2">Marandagahamula</option><option value="view_grama_niladhari_details.php?id=Marapana&mark=2">Marapana</option><option value="view_grama_niladhari_details.php?id=Marassana&mark=2">Marassana</option><option value="view_grama_niladhari_details.php?id=Maspanna&mark=2">Maspanna</option><option value="view_grama_niladhari_details.php?id=Matugama&mark=2">Matugama</option><option value="view_grama_niladhari_details.php?id=Mawathagama&mark=2">Mawathagama</option><option value="view_grama_niladhari_details.php?id=Mayadunna&mark=2">Mayadunna</option><option value="view_grama_niladhari_details.php?id=Medagama&mark=2">Medagama</option><option value="view_grama_niladhari_details.php?id=Medamahanuwara&mark=2">Medamahanuwara</option><option value="view_grama_niladhari_details.php?id=Medapitiya&mark=2">Medapitiya</option><option value="view_grama_niladhari_details.php?id=Medaviyangoda&mark=2">Medaviyangoda</option><option value="view_grama_niladhari_details.php?id=Medawachchiya&mark=2">Medawachchiya</option><option value="view_grama_niladhari_details.php?id=Medirigiriya&mark=2">Medirigiriya</option><option value="view_grama_niladhari_details.php?id=Meegahajandura&mark=2">Meegahajandura</option><option value="view_grama_niladhari_details.php?id=Meegasara&mark=2">Meegasara</option><option value="view_grama_niladhari_details.php?id=Meerigama&mark=2">Meerigama</option><option value="view_grama_niladhari_details.php?id=Melsiripura&mark=2">Melsiripura</option><option value="view_grama_niladhari_details.php?id=Mihinthale&mark=2">Mihinthale</option><option value="view_grama_niladhari_details.php?id=Millaniya&mark=2">Millaniya</option><option value="view_grama_niladhari_details.php?id=Minuwangoda&mark=2">Minuwangoda</option><option value="view_grama_niladhari_details.php?id=Mirissa&mark=2">Mirissa</option><option value="view_grama_niladhari_details.php?id=Modarawana&mark=2">Modarawana</option><option value="view_grama_niladhari_details.php?id=Moneragala&mark=2">Moneragala</option><option value="view_grama_niladhari_details.php?id=Moragollagama&mark=2">Moragollagama</option><option value="view_grama_niladhari_details.php?id=Morawaka&mark=2">Morawaka</option><option value="view_grama_niladhari_details.php?id=Morawewa&mark=2">Morawewa</option><option value="view_grama_niladhari_details.php?id=Morayaya&mark=2">Morayaya</option><option value="view_grama_niladhari_details.php?id=Morontuduwa&mark=2">Morontuduwa</option><option value="view_grama_niladhari_details.php?id=Mulankavil&mark=2">Mulankavil</option><option value="view_grama_niladhari_details.php?id=Mulgama&mark=2">Mulgama</option><option value="view_grama_niladhari_details.php?id=Mullipothana&mark=2">Mullipothana</option><option value="view_grama_niladhari_details.php?id=Mulliyawelei&mark=2">Mulliyawelei</option><option value="view_grama_niladhari_details.php?id=Munamaldeniya&mark=2">Munamaldeniya</option><option value="view_grama_niladhari_details.php?id=Munampodiweddi&mark=2">Munampodiweddi</option><option value="view_grama_niladhari_details.php?id=Munneshwaram&mark=2">Munneshwaram</option><option value="view_grama_niladhari_details.php?id=Munwatta&mark=2">Munwatta</option><option value="view_grama_niladhari_details.php?id=Muriyakadawala&mark=2">Muriyakadawala</option><option value="view_grama_niladhari_details.php?id=Murukkan&mark=2">Murukkan</option><option value="view_grama_niladhari_details.php?id=Mutur&mark=2">Mutur</option><option value="view_grama_niladhari_details.php?id=Nagadeepaya&mark=2">Nagadeepaya</option><option value="view_grama_niladhari_details.php?id=Nagoda&mark=2">Nagoda</option><option value="view_grama_niladhari_details.php?id=Nagollagama&mark=2">Nagollagama</option><option value="view_grama_niladhari_details.php?id=Nainamadama&mark=2">Nainamadama</option><option value="view_grama_niladhari_details.php?id=Nallur-District Office&mark=2">Nallur-District Office</option><option value="view_grama_niladhari_details.php?id=Namadagala&mark=2">Namadagala</option><option value="view_grama_niladhari_details.php?id=Namaldeniya&mark=2">Namaldeniya</option><option value="view_grama_niladhari_details.php?id=Namalthalawa&mark=2">Namalthalawa</option><option value="view_grama_niladhari_details.php?id=Nanaththan&mark=2">Nanaththan</option><option value="view_grama_niladhari_details.php?id=Narammala&mark=2">Narammala</option><option value="view_grama_niladhari_details.php?id=Nathagane&mark=2">Nathagane</option><option value="view_grama_niladhari_details.php?id=Naththandiya&mark=2">Naththandiya</option><option value="view_grama_niladhari_details.php?id=Nawagattegama&mark=2">Nawagattegama</option><option value="view_grama_niladhari_details.php?id=Nedunkerni&mark=2">Nedunkerni</option><option value="view_grama_niladhari_details.php?id=Neelawenai &mark=2">Neelawenai </option><option value="view_grama_niladhari_details.php?id=Negampaha&mark=2">Negampaha</option><option value="view_grama_niladhari_details.php?id=Nelliyadda&mark=2">Nelliyadda</option><option value="view_grama_niladhari_details.php?id=Neluwa&mark=2">Neluwa</option><option value="view_grama_niladhari_details.php?id=Netolpitiya&mark=2">Netolpitiya</option><option value="view_grama_niladhari_details.php?id=New Town&mark=2">New Town</option><option value="view_grama_niladhari_details.php?id=Nikapotha&mark=2">Nikapotha</option><option value="view_grama_niladhari_details.php?id=Nikaweratiya&mark=2">Nikaweratiya</option><option value="view_grama_niladhari_details.php?id=Nilaweli&mark=2">Nilaweli</option><option value="view_grama_niladhari_details.php?id=Nildandahinna&mark=2">Nildandahinna</option><option value="view_grama_niladhari_details.php?id=Ninthavur&mark=2">Ninthavur</option><option value="view_grama_niladhari_details.php?id=Nittambuwa&mark=2">Nittambuwa</option><option value="view_grama_niladhari_details.php?id=Niwithigala&mark=2">Niwithigala</option><option value="view_grama_niladhari_details.php?id=Niyagama&mark=2">Niyagama</option><option value="view_grama_niladhari_details.php?id=Nochchiyagama&mark=2">Nochchiyagama</option><option value="view_grama_niladhari_details.php?id=Nugetenna&mark=2">Nugetenna</option><option value="view_grama_niladhari_details.php?id=Nuwaraeliya&mark=2">Nuwaraeliya</option><option value="view_grama_niladhari_details.php?id=Oddusudan&mark=2">Oddusudan</option><option value="view_grama_niladhari_details.php?id=Okkampitiya&mark=2">Okkampitiya</option><option value="view_grama_niladhari_details.php?id=Olumadu&mark=2">Olumadu</option><option value="view_grama_niladhari_details.php?id=Omanthei&mark=2">Omanthei</option><option value="view_grama_niladhari_details.php?id=Opanayaka&mark=2">Opanayaka</option><option value="view_grama_niladhari_details.php?id=P P Podkerni&mark=2">P P Podkerni</option><option value="view_grama_niladhari_details.php?id=Padagoda&mark=2">Padagoda</option><option value="view_grama_niladhari_details.php?id=Padaviparakkrampura &mark=2">Padaviparakkrampura </option><option value="view_grama_niladhari_details.php?id=Padavisripura&mark=2">Padavisripura</option><option value="view_grama_niladhari_details.php?id=Padiyathalawa&mark=2">Padiyathalawa</option><option value="view_grama_niladhari_details.php?id=Padukka&mark=2">Padukka</option><option value="view_grama_niladhari_details.php?id=Paduwasnuwara&mark=2">Paduwasnuwara</option><option value="view_grama_niladhari_details.php?id=Pahala Gamhaya&mark=2">Pahala Gamhaya</option><option value="view_grama_niladhari_details.php?id=Palagala&mark=2">Palagala</option><option value="view_grama_niladhari_details.php?id=Palakudah&mark=2">Palakudah</option><option value="view_grama_niladhari_details.php?id=Palampiddi&mark=2">Palampiddi</option><option value="view_grama_niladhari_details.php?id=Palamunai&mark=2">Palamunai</option><option value="view_grama_niladhari_details.php?id=Palapathwela&mark=2">Palapathwela</option><option value="view_grama_niladhari_details.php?id=Pallai&mark=2">Pallai</option><option value="view_grama_niladhari_details.php?id=Pallanoya&mark=2">Pallanoya</option><option value="view_grama_niladhari_details.php?id=Palle-Bowala&mark=2">Palle-Bowala</option><option value="view_grama_niladhari_details.php?id=Pallebadda&mark=2">Pallebadda</option><option value="view_grama_niladhari_details.php?id=Pallegama&mark=2">Pallegama</option><option value="view_grama_niladhari_details.php?id=Pallepola&mark=2">Pallepola</option><option value="view_grama_niladhari_details.php?id=Pallewela&mark=2">Pallewela</option><option value="view_grama_niladhari_details.php?id=Palugamam&mark=2">Palugamam</option><option value="view_grama_niladhari_details.php?id=Palugaswewa&mark=2">Palugaswewa</option><option value="view_grama_niladhari_details.php?id=Pambahinna&mark=2">Pambahinna</option><option value="view_grama_niladhari_details.php?id=Pampelmadu&mark=2">Pampelmadu</option><option value="view_grama_niladhari_details.php?id=Pamunugama&mark=2">Pamunugama</option><option value="view_grama_niladhari_details.php?id=Panadura&mark=2">Panadura</option><option value="view_grama_niladhari_details.php?id=Panama&mark=2">Panama</option><option value="view_grama_niladhari_details.php?id=Panamura&mark=2">Panamura</option><option value="view_grama_niladhari_details.php?id=Panawala&mark=2">Panawala</option><option value="view_grama_niladhari_details.php?id=Pandiyankulam&mark=2">Pandiyankulam</option><option value="view_grama_niladhari_details.php?id=Paragammana&mark=2">Paragammana</option><option value="view_grama_niladhari_details.php?id=Paragoda&mark=2">Paragoda</option><option value="view_grama_niladhari_details.php?id=Parangiyawadiya&mark=2">Parangiyawadiya</option><option value="view_grama_niladhari_details.php?id=Pasgoda&mark=2">Pasgoda</option><option value="view_grama_niladhari_details.php?id=Passara&mark=2">Passara</option><option value="view_grama_niladhari_details.php?id=Pasyala&mark=2">Pasyala</option><option value="view_grama_niladhari_details.php?id=Pelawatta&mark=2">Pelawatta</option><option value="view_grama_niladhari_details.php?id=Pelmadulla&mark=2">Pelmadulla</option><option value="view_grama_niladhari_details.php?id=Pemmaduwa&mark=2">Pemmaduwa</option><option value="view_grama_niladhari_details.php?id=Pethiyagoda&mark=2">Pethiyagoda</option><option value="view_grama_niladhari_details.php?id=Pilana&mark=2">Pilana</option><option value="view_grama_niladhari_details.php?id=Pinkanda&mark=2">Pinkanda</option><option value="view_grama_niladhari_details.php?id=Pinnawala&mark=2">Pinnawala</option><option value="view_grama_niladhari_details.php?id=Pitigala&mark=2">Pitigala</option><option value="view_grama_niladhari_details.php?id=Polgahawela&mark=2">Polgahawela</option><option value="view_grama_niladhari_details.php?id=Poonakari&mark=2">Poonakari</option><option value="view_grama_niladhari_details.php?id=Poonewa&mark=2">Poonewa</option><option value="view_grama_niladhari_details.php?id=Pothuhera&mark=2">Pothuhera</option><option value="view_grama_niladhari_details.php?id=Pothuvil&mark=2">Pothuvil</option><option value="view_grama_niladhari_details.php?id=Potupitiya&mark=2">Potupitiya</option><option value="view_grama_niladhari_details.php?id=Pulasthigama&mark=2">Pulasthigama</option><option value="view_grama_niladhari_details.php?id=Puliyankulama Upper&mark=2">Puliyankulama Upper</option><option value="view_grama_niladhari_details.php?id=Puliyanpokkanai&mark=2">Puliyanpokkanai</option><option value="view_grama_niladhari_details.php?id=Pulmoddai&mark=2">Pulmoddai</option><option value="view_grama_niladhari_details.php?id=Puloly&mark=2">Puloly</option><option value="view_grama_niladhari_details.php?id=Pundalu-Oya&mark=2">Pundalu-Oya</option><option value="view_grama_niladhari_details.php?id=Puthukudiyirippu&mark=2">Puthukudiyirippu</option><option value="view_grama_niladhari_details.php?id=Puttalam&mark=2">Puttalam</option><option value="view_grama_niladhari_details.php?id=Putur&mark=2">Putur</option><option value="view_grama_niladhari_details.php?id=Rabukpitiya&mark=2">Rabukpitiya</option><option value="view_grama_niladhari_details.php?id=Ragala&mark=2">Ragala</option><option value="view_grama_niladhari_details.php?id=Rajakadaluwa&mark=2">Rajakadaluwa</option><option value="view_grama_niladhari_details.php?id=Rajanganaya&mark=2">Rajanganaya</option><option value="view_grama_niladhari_details.php?id=Ramanathapuram&mark=2">Ramanathapuram</option><option value="view_grama_niladhari_details.php?id=Rambadagalla&mark=2">Rambadagalla</option><option value="view_grama_niladhari_details.php?id=Rambe&mark=2">Rambe</option><option value="view_grama_niladhari_details.php?id=Rambewawa&mark=2">Rambewawa</option><option value="view_grama_niladhari_details.php?id=Rambukpotha&mark=2">Rambukpotha</option><option value="view_grama_niladhari_details.php?id=Ranorawa&mark=2">Ranorawa</option><option value="view_grama_niladhari_details.php?id=Ransagoda&mark=2">Ransagoda</option><option value="view_grama_niladhari_details.php?id=Rasnayakapura&mark=2">Rasnayakapura</option><option value="view_grama_niladhari_details.php?id=Rassagala&mark=2">Rassagala</option><option value="view_grama_niladhari_details.php?id=Rathgama&mark=2">Rathgama</option><option value="view_grama_niladhari_details.php?id=Rathmalawinna&mark=2">Rathmalawinna</option><option value="view_grama_niladhari_details.php?id=Rathmalgahawewa&mark=2">Rathmalgahawewa</option><option value="view_grama_niladhari_details.php?id=Rathnapura/District Office&mark=2">Rathnapura/District Office</option><option value="view_grama_niladhari_details.php?id=Rattota&mark=2">Rattota</option><option value="view_grama_niladhari_details.php?id=Rideemaliyadda&mark=2">Rideemaliyadda</option><option value="view_grama_niladhari_details.php?id=Rideepana&mark=2">Rideepana</option><option value="view_grama_niladhari_details.php?id=Rikillagaskada&mark=2">Rikillagaskada</option><option value="view_grama_niladhari_details.php?id=Rupaha&mark=2">Rupaha</option><option value="view_grama_niladhari_details.php?id=Ruwanwella&mark=2">Ruwanwella</option><option value="view_grama_niladhari_details.php?id=Saindamarudu&mark=2">Saindamarudu</option><option value="view_grama_niladhari_details.php?id=Samanthurai&mark=2">Samanthurai</option><option value="view_grama_niladhari_details.php?id=Sambalthivu&mark=2">Sambalthivu</option><option value="view_grama_niladhari_details.php?id=Sampur&mark=2">Sampur</option><option value="view_grama_niladhari_details.php?id=Sandilipel&mark=2">Sandilipel</option><option value="view_grama_niladhari_details.php?id=Sapugolla&mark=2">Sapugolla</option><option value="view_grama_niladhari_details.php?id=Sarawasthipura&mark=2">Sarawasthipura</option><option value="view_grama_niladhari_details.php?id=Serukele&mark=2">Serukele</option><option value="view_grama_niladhari_details.php?id=Serunuwera&mark=2">Serunuwera</option><option value="view_grama_niladhari_details.php?id=Sevagama&mark=2">Sevagama</option><option value="view_grama_niladhari_details.php?id=Sevanagala&mark=2">Sevanagala</option><option value="view_grama_niladhari_details.php?id=Siripura&mark=2">Siripura</option><option value="view_grama_niladhari_details.php?id=Sivalakulama&mark=2">Sivalakulama</option><option value="view_grama_niladhari_details.php?id=Siyambalanduwa&mark=2">Siyambalanduwa</option><option value="view_grama_niladhari_details.php?id=Suriyapaluwa&mark=2">Suriyapaluwa</option><option value="view_grama_niladhari_details.php?id=Tanne&mark=2">Tanne</option><option value="view_grama_niladhari_details.php?id=Tannekumbura/Bogahakubura&mark=2">Tannekumbura/Bogahakubura</option><option value="view_grama_niladhari_details.php?id=Tellulla&mark=2">Tellulla</option><option value="view_grama_niladhari_details.php?id=Thabbowa&mark=2">Thabbowa</option><option value="view_grama_niladhari_details.php?id=Thabutta&mark=2">Thabutta</option><option value="view_grama_niladhari_details.php?id=Thabuttegama&mark=2">Thabuttegama</option><option value="view_grama_niladhari_details.php?id=Thalalla&mark=2">Thalalla</option><option value="view_grama_niladhari_details.php?id=Thalatuoya&mark=2">Thalatuoya</option><option value="view_grama_niladhari_details.php?id=Thalawa&mark=2">Thalawa</option><option value="view_grama_niladhari_details.php?id=Thalawatura&mark=2">Thalawatura</option><option value="view_grama_niladhari_details.php?id=Thambuluwil&mark=2">Thambuluwil</option><option value="view_grama_niladhari_details.php?id=Thampalagamam&mark=2">Thampalagamam</option><option value="view_grama_niladhari_details.php?id=Thanamalwila&mark=2">Thanamalwila</option><option value="view_grama_niladhari_details.php?id=Thanthamalai&mark=2">Thanthamalai</option><option value="view_grama_niladhari_details.php?id=Thanthirimale&mark=2">Thanthirimale</option><option value="view_grama_niladhari_details.php?id=Tharana&mark=2">Tharana</option><option value="view_grama_niladhari_details.php?id=Theldeniya&mark=2">Theldeniya</option><option value="view_grama_niladhari_details.php?id=Theripeha&mark=2">Theripeha</option><option value="view_grama_niladhari_details.php?id=Thimbolketiya&mark=2">Thimbolketiya</option><option value="view_grama_niladhari_details.php?id=Thirappane&mark=2">Thirappane</option><option value="view_grama_niladhari_details.php?id=Thoppur&mark=2">Thoppur</option><option value="view_grama_niladhari_details.php?id=Thunukkai&mark=2">Thunukkai</option><option value="view_grama_niladhari_details.php?id=Udayala&mark=2">Udayala</option><option value="view_grama_niladhari_details.php?id=Udiyarkaddu&mark=2">Udiyarkaddu</option><option value="view_grama_niladhari_details.php?id=Udubaddawa&mark=2">Udubaddawa</option><option value="view_grama_niladhari_details.php?id=Udugampola&mark=2">Udugampola</option><option value="view_grama_niladhari_details.php?id=Udupila&mark=2">Udupila</option><option value="view_grama_niladhari_details.php?id=Uhana&mark=2">Uhana</option><option value="view_grama_niladhari_details.php?id=Ukuwela&mark=2">Ukuwela</option><option value="view_grama_niladhari_details.php?id=Ulpathgama&mark=2">Ulpathgama</option><option value="view_grama_niladhari_details.php?id=Uppuveli&mark=2">Uppuveli</option><option value="view_grama_niladhari_details.php?id=Uragasmanhandiya&mark=2">Uragasmanhandiya</option><option value="view_grama_niladhari_details.php?id=Urapola&mark=2">Urapola</option><option value="view_grama_niladhari_details.php?id=Urithirapuram&mark=2">Urithirapuram</option><option value="view_grama_niladhari_details.php?id=Urubokka&mark=2">Urubokka</option><option value="view_grama_niladhari_details.php?id=Urumpirai&mark=2">Urumpirai</option><option value="view_grama_niladhari_details.php?id=Ussapitiya&mark=2">Ussapitiya</option><option value="view_grama_niladhari_details.php?id=Uva Paranagama&mark=2">Uva Paranagama</option><option value="view_grama_niladhari_details.php?id=Uyilankulam&mark=2">Uyilankulam</option><option value="view_grama_niladhari_details.php?id=Valachchenai&mark=2">Valachchenai</option><option value="view_grama_niladhari_details.php?id=Van Ela&mark=2">Van Ela</option><option value="view_grama_niladhari_details.php?id=Vantharumoolai&mark=2">Vantharumoolai</option><option value="view_grama_niladhari_details.php?id=Velanei&mark=2">Velanei</option><option value="view_grama_niladhari_details.php?id=Vidahaltivu&mark=2">Vidahaltivu</option><option value="view_grama_niladhari_details.php?id=Vidulipura&mark=2">Vidulipura</option><option value="view_grama_niladhari_details.php?id=Waduramba&mark=2">Waduramba</option><option value="view_grama_niladhari_details.php?id=Wahakotte&mark=2">Wahakotte</option><option value="view_grama_niladhari_details.php?id=Wakarei&mark=2">Wakarei</option><option value="view_grama_niladhari_details.php?id=Walagedara&mark=2">Walagedara</option><option value="view_grama_niladhari_details.php?id=Walahanduwa&mark=2">Walahanduwa</option><option value="view_grama_niladhari_details.php?id=Walapane&mark=2">Walapane</option><option value="view_grama_niladhari_details.php?id=Walasmulla&mark=2">Walasmulla</option><option value="view_grama_niladhari_details.php?id=Walawela&mark=2">Walawela</option><option value="view_grama_niladhari_details.php?id=Waliwita&mark=2">Waliwita</option><option value="view_grama_niladhari_details.php?id=Walpita&mark=2">Walpita</option><option value="view_grama_niladhari_details.php?id=Wanathawilluwa&mark=2">Wanathawilluwa</option><option value="view_grama_niladhari_details.php?id=Warakagoda&mark=2">Warakagoda</option><option value="view_grama_niladhari_details.php?id=Wariyapola&mark=2">Wariyapola</option><option value="view_grama_niladhari_details.php?id=Wattegama&mark=2">Wattegama</option><option value="view_grama_niladhari_details.php?id=Wawegama&mark=2">Wawegama</option><option value="view_grama_niladhari_details.php?id=Wawinna&mark=2">Wawinna</option><option value="view_grama_niladhari_details.php?id=Wedaruwa&mark=2">Wedaruwa</option><option value="view_grama_niladhari_details.php?id=Weeraketiya&mark=2">Weeraketiya</option><option value="view_grama_niladhari_details.php?id=Weerambugedara&mark=2">Weerambugedara</option><option value="view_grama_niladhari_details.php?id=Weerawila&mark=2">Weerawila</option><option value="view_grama_niladhari_details.php?id=Weke&mark=2">Weke</option><option value="view_grama_niladhari_details.php?id=Weligama&mark=2">Weligama</option><option value="view_grama_niladhari_details.php?id=Weligepola&mark=2">Weligepola</option><option value="view_grama_niladhari_details.php?id=Welikanda&mark=2">Welikanda</option><option value="view_grama_niladhari_details.php?id=Wellawa&mark=2">Wellawa</option><option value="view_grama_niladhari_details.php?id=Wellawaya&mark=2">Wellawaya</option><option value="view_grama_niladhari_details.php?id=Wellaweli&mark=2">Wellaweli</option><option value="view_grama_niladhari_details.php?id=Welpalla&mark=2">Welpalla</option><option value="view_grama_niladhari_details.php?id=Weragama&mark=2">Weragama</option><option value="view_grama_niladhari_details.php?id=Weragoda&mark=2">Weragoda</option><option value="view_grama_niladhari_details.php?id=Werawella&mark=2">Werawella</option><option value="view_grama_niladhari_details.php?id=Wewala&mark=2">Wewala</option><option value="view_grama_niladhari_details.php?id=Wilpita&mark=2">Wilpita</option><option value="view_grama_niladhari_details.php?id=Wiyaluwa&mark=2">Wiyaluwa</option><option value="view_grama_niladhari_details.php?id=Yakalla&mark=2">Yakalla</option><option value="view_grama_niladhari_details.php?id=Yakkala&mark=2">Yakkala</option><option value="view_grama_niladhari_details.php?id=Yakkalamulla&mark=2">Yakkalamulla</option><option value="view_grama_niladhari_details.php?id=Yakwila&mark=2">Yakwila</option><option value="view_grama_niladhari_details.php?id=Yatawatta&mark=2">Yatawatta</option><option value="view_grama_niladhari_details.php?id=Yatipalatha/Ambagasdowa&mark=2">Yatipalatha/Ambagasdowa</option><option value="view_grama_niladhari_details.php?id=Yatiwawela&mark=2">Yatiwawela</option><option value="view_grama_niladhari_details.php?id=Yatiyantota&mark=2">Yatiyantota</option><option value="view_grama_niladhari_details.php?id=Yodakandiya&mark=2">Yodakandiya</option>
+                                                        </select></td>
+                                                </tr>
+
+                                            </form>
+
+                                            <tr>
+                                                <td align="center">&nbsp;</td>
+                                            </tr>
+                                        </table>
+
+                                    </td>
+                                </tr>
+                                <!--2* -->
+
+                                <tr>
+                                    <td height="10"></td>
+                                </tr>
+                                <!--*3 -->
+                                <tr>
+                                    <td class="boxbg" align="center">
+
+                                        <table>
+                                            <form action="" method="post" enctype="multipart/form-data" name="form3"
+                                                id="form3" style="margin-bottom:0px;">
+                                                <tr>
+                                                    <td class="bigfont_n" align="center">List of Grama Niladhari
+                                                        Divisions under District
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center"><select class="textInputs5" id="site3"
+                                                            name="site3" size=1 onChange="formHandler3()">
+                                                            
+
+
+
+
+
+<option>Select District &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</option><option value="view_grama_niladhari_details.php?id=Ampara &mark=3">Ampara </option><option value="view_grama_niladhari_details.php?id=Anuradhapura &mark=3">Anuradhapura </option><option value="view_grama_niladhari_details.php?id=Badulla&mark=3">Badulla</option><option value="view_grama_niladhari_details.php?id=Batticaloa &mark=3">Batticaloa </option><option value="view_grama_niladhari_details.php?id=Colombo&mark=3">Colombo</option><option value="view_grama_niladhari_details.php?id=Galle &mark=3">Galle </option><option value="view_grama_niladhari_details.php?id=Gampaha&mark=3">Gampaha</option><option value="view_grama_niladhari_details.php?id=Hambantota &mark=3">Hambantota </option><option value="view_grama_niladhari_details.php?id=Jaffna &mark=3">Jaffna </option><option value="view_grama_niladhari_details.php?id=Kalutara&mark=3">Kalutara</option><option value="view_grama_niladhari_details.php?id=Kandy&mark=3">Kandy</option><option value="view_grama_niladhari_details.php?id=Kegalla &mark=3">Kegalla </option><option value="view_grama_niladhari_details.php?id=Killinochchi&mark=3">Killinochchi</option><option value="view_grama_niladhari_details.php?id=Kurunegala &mark=3">Kurunegala </option><option value="view_grama_niladhari_details.php?id=Mannar &mark=3">Mannar </option><option value="view_grama_niladhari_details.php?id=Matale&mark=3">Matale</option><option value="view_grama_niladhari_details.php?id=Matara&mark=3">Matara</option><option value="view_grama_niladhari_details.php?id=Moneragala &mark=3">Moneragala </option><option value="view_grama_niladhari_details.php?id=Mullaitivu&mark=3">Mullaitivu</option><option value="view_grama_niladhari_details.php?id=Nuwara Eliya&mark=3">Nuwara Eliya</option><option value="view_grama_niladhari_details.php?id=Polonnaruwa &mark=3">Polonnaruwa </option><option value="view_grama_niladhari_details.php?id=Puttalam&mark=3">Puttalam</option><option value="view_grama_niladhari_details.php?id=Rathnapura &mark=3">Rathnapura </option><option value="view_grama_niladhari_details.php?id=Trincomalee&mark=3">Trincomalee</option><option value="view_grama_niladhari_details.php?id=Vavunia&mark=3">Vavunia</option>
+                                                        </select></td>
+                                                </tr>
+
+                                            </form>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <!--3* -->
+
+
+
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center">
+
+
+                        </td>
+                    </tr>
+
+                </table>
+
+
+
+            </td>
+        </tr>
+        <!-- end center -->
+
+
+        <!-- footer -->
+        <tr>
+            <td class="bottombar" height="80" align="center">
+                <table width="900">
+                    <tr>
+                        <td>
+                            <table class="green_font">
+                                <tr>
+                                    <td>
+                                        <font color="#98D995">Address:</font>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Natural Resources Management Center<br>
+                                        No: 52, Sarasavi Mawatha, Peradeniya, Sri Lanka
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td width="20"><img src="img/v_line.png"></td>
+                        <td>
+                            <table class="green_font">
+                                <tr>
+                                    <td>
+                                        <font color="#98D995">Fax: </font>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>0094-0812833355
+
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td width="20"><img src="img/v_line.png"></td>
+                        <td>
+                            <table class="green_font">
+                                <tr>
+                                    <td>
+                                        <font color="#98D995">Tel: </font>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>094-0812833355
+
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+
+                        <td width="20"><img src="img/v_line.png"></td>
+                        <td>
+                            <table class="green_font">
+                                <tr>
+                                    <td>
+                                        <font color="#98D995">Email: </font>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <!--nrmcdoa@sltnet.lk--> sumudusenanayake@yahoo.com
+
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+
+                        <td width="20"><img src="img/v_line.png"></td>
+                        <td>
+                            <table class="green_font">
+                                <tr>
+                                    <td> </td>
+                                </tr>
+                                <tr>
+                                    <td>Design
+                                        by <a href="http://cyclomax.net/" target="_blank" class="stylex">Natural Resources Management Centre</a>
+
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+
+
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>
