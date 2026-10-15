@@ -1,0 +1,1454 @@
+﻿{
+    "national_summary":  {
+                             "total_districts":  25,
+                             "monitored_parameters":  [
+                                                          "pH",
+                                                          "Electrical Conductivity (EC)",
+                                                          "Available Phosphorus (Olsen P)",
+                                                          "Exchangeable Potassium (K)",
+                                                          "Magnesium (Mg)",
+                                                          "Zinc (Zn)"
+                                                      ],
+                             "source":  "Department of Agriculture Sri Lanka - National Paddy Soil Fertility Survey (2023)",
+                             "coordinate_reference":  "EPSG:4326 (WGS84) \u0026 SLD99",
+                             "critical_limits":  {
+                                                     "ec_salinity_threshold_ds_m":  "\u003e 2.0",
+                                                     "mg_deficiency_threshold_cmol_kg":  "\u003c 0.5",
+                                                     "zn_deficiency_threshold_ppm":  "\u003c 1.0",
+                                                     "k_deficiency_threshold_ppm":  "\u003c 60.0",
+                                                     "ph_acidic_threshold":  "\u003c 5.0",
+                                                     "p_deficiency_threshold_ppm":  "\u003c 10.0"
+                                                 },
+                             "total_survey_points":  2856,
+                             "overall_acidic_soils_percentage_below_ph_5_5":  44.3,
+                             "overall_ph_distribution":  {
+                                                             "ph_2_to_3":  1,
+                                                             "ph_8_to_9":  1,
+                                                             "ph_4_to_5":  1138,
+                                                             "ph_3_to_4":  126,
+                                                             "ph_5_to_6":  1202,
+                                                             "ph_7_to_8":  35,
+                                                             "ph_6_to_7":  353
+                                                         }
+                         },
+    "districts":  {
+                      "Mannar":  {
+                                     "district_code":  "Man",
+                                     "k_deficient_count_lt_60":  1,
+                                     "total_points":  66,
+                                     "dominant_soil_series":  {
+                                                                  "Puttalam":  2,
+                                                                  "Negombo":  5,
+                                                                  "Gambura":  3,
+                                                                  "Medawachchiya":  7,
+                                                                  "Murrunkan":  49
+                                                              },
+                                     "ec_distribution":  {
+                                                             "moderately_saline_1_0_to_2_0":  1,
+                                                             "non_saline_lt_0_5":  63,
+                                                             "slightly_saline_0_5_to_1_0":  2,
+                                                             "saline_gt_2_0":  0
+                                                         },
+                                     "acidic_soils_percentage":  34.8,
+                                     "k_deficiency_percentage":  1.5,
+                                     "dominant_soil_orders":  {
+                                                                  "Vertisols":  49,
+                                                                  "Entisols":  10,
+                                                                  "Alfisols":  7
+                                                              },
+                                     "p_deficiency_percentage":  37.9,
+                                     "ph_distribution":  {
+                                                             "ph_3_to_4":  0,
+                                                             "ph_6_to_7":  22,
+                                                             "ph_5_to_6":  40,
+                                                             "ph_8_to_9":  0,
+                                                             "ph_2_to_3":  0,
+                                                             "ph_7_to_8":  1,
+                                                             "ph_4_to_5":  3
+                                                         },
+                                     "olsen_p_distribution":  {
+                                                                  "medium_10_to_20":  0,
+                                                                  "low_5_to_10":  23,
+                                                                  "high_gt_20":  41,
+                                                                  "very_low_lt_5":  2
+                                                              },
+                                     "p_deficient_count_lt_10":  25,
+                                     "exch_k_distribution":  {
+                                                                 "low_lt_60":  1,
+                                                                 "high_gt_120":  65,
+                                                                 "medium_60_to_120":  0
+                                                             },
+                                     "aer_zones":  {
+                                                       "DL3":  4,
+                                                       "DL4":  55,
+                                                       "DL1f":  7
+                                                   },
+                                     "acidic_soils_count_lt_5_5":  23
+                                 },
+                      "Nuwara Eliya":  {
+                                           "district_code":  "NE",
+                                           "k_deficient_count_lt_60":  0,
+                                           "total_points":  9,
+                                           "dominant_soil_series":  {
+                                                                        "Ragala":  3,
+                                                                        "Rikillagaskada":  2,
+                                                                        "Akurana":  4
+                                                                    },
+                                           "ec_distribution":  {
+                                                                   "moderately_saline_1_0_to_2_0":  0,
+                                                                   "non_saline_lt_0_5":  9,
+                                                                   "slightly_saline_0_5_to_1_0":  0,
+                                                                   "saline_gt_2_0":  0
+                                                               },
+                                           "acidic_soils_percentage":  94.4,
+                                           "k_deficiency_percentage":  0,
+                                           "dominant_soil_orders":  {
+                                                                        "Entisols":  4,
+                                                                        "Ultisol":  5
+                                                                    },
+                                           "p_deficiency_percentage":  0,
+                                           "ph_distribution":  {
+                                                                   "ph_3_to_4":  1,
+                                                                   "ph_6_to_7":  0,
+                                                                   "ph_5_to_6":  1,
+                                                                   "ph_8_to_9":  0,
+                                                                   "ph_2_to_3":  0,
+                                                                   "ph_7_to_8":  0,
+                                                                   "ph_4_to_5":  7
+                                                               },
+                                           "olsen_p_distribution":  {
+                                                                        "medium_10_to_20":  0,
+                                                                        "low_5_to_10":  0,
+                                                                        "high_gt_20":  9,
+                                                                        "very_low_lt_5":  0
+                                                                    },
+                                           "p_deficient_count_lt_10":  0,
+                                           "exch_k_distribution":  {
+                                                                       "low_lt_60":  0,
+                                                                       "high_gt_120":  9,
+                                                                       "medium_60_to_120":  0
+                                                                   },
+                                           "aer_zones":  {
+                                                             "IM1a":  5,
+                                                             "IM3c":  2,
+                                                             "WM2a":  2
+                                                         },
+                                           "acidic_soils_count_lt_5_5":  8.5
+                                       },
+                      "Kurunegala":  {
+                                         "district_code":  "Kur",
+                                         "k_deficient_count_lt_60":  49,
+                                         "total_points":  239,
+                                         "dominant_soil_series":  {
+                                                                      "Andigama":  13,
+                                                                      "Medawachchiya":  18,
+                                                                      "Erosional remnents":  9,
+                                                                      "Kiruwana":  102,
+                                                                      "Maho":  78,
+                                                                      "Galigamuwa":  8,
+                                                                      "Rock Knob Plains":  1,
+                                                                      "Akurana":  6,
+                                                                      "Minuwangoda":  4
+                                                                  },
+                                         "ec_distribution":  {
+                                                                 "moderately_saline_1_0_to_2_0":  0,
+                                                                 "non_saline_lt_0_5":  205,
+                                                                 "slightly_saline_0_5_to_1_0":  34,
+                                                                 "saline_gt_2_0":  0
+                                                             },
+                                         "acidic_soils_percentage":  71.8,
+                                         "k_deficiency_percentage":  20.5,
+                                         "dominant_soil_orders":  {
+                                                                      "Entisols":  19,
+                                                                      "Ultisol":  192,
+                                                                      "Erosional remnents":  9,
+                                                                      "Rock Knob Plains":  1,
+                                                                      "Alfisols":  18
+                                                                  },
+                                         "p_deficiency_percentage":  35.6,
+                                         "ph_distribution":  {
+                                                                 "ph_3_to_4":  3,
+                                                                 "ph_6_to_7":  23,
+                                                                 "ph_5_to_6":  89,
+                                                                 "ph_8_to_9":  0,
+                                                                 "ph_2_to_3":  0,
+                                                                 "ph_7_to_8":  0,
+                                                                 "ph_4_to_5":  124
+                                                             },
+                                         "olsen_p_distribution":  {
+                                                                      "medium_10_to_20":  0,
+                                                                      "low_5_to_10":  84,
+                                                                      "high_gt_20":  154,
+                                                                      "very_low_lt_5":  1
+                                                                  },
+                                         "p_deficient_count_lt_10":  85,
+                                         "exch_k_distribution":  {
+                                                                     "low_lt_60":  49,
+                                                                     "high_gt_120":  190,
+                                                                     "medium_60_to_120":  0
+                                                                 },
+                                         "aer_zones":  {
+                                                           "WL2b":  1,
+                                                           "DL1b":  18,
+                                                           "WM3b":  2,
+                                                           "WL3":  2,
+                                                           "IL1b":  20,
+                                                           "IL1a":  133,
+                                                           "IL3":  63
+                                                       },
+                                         "acidic_soils_count_lt_5_5":  171.5
+                                     },
+                      "Gampaha":  {
+                                      "district_code":  "Gam",
+                                      "k_deficient_count_lt_60":  2,
+                                      "total_points":  23,
+                                      "dominant_soil_series":  {
+                                                                   "Pugoda":  3,
+                                                                   "Ratupasa":  1,
+                                                                   "Medawachchiya":  1,
+                                                                   "Boralu":  9,
+                                                                   "Wagura":  2,
+                                                                   "Minuwangoda":  7
+                                                               },
+                                      "ec_distribution":  {
+                                                              "moderately_saline_1_0_to_2_0":  0,
+                                                              "non_saline_lt_0_5":  23,
+                                                              "slightly_saline_0_5_to_1_0":  0,
+                                                              "saline_gt_2_0":  0
+                                                          },
+                                      "acidic_soils_percentage":  67.4,
+                                      "k_deficiency_percentage":  8.7,
+                                      "dominant_soil_orders":  {
+                                                                   "Histosols":  2,
+                                                                   "Alfisols":  2,
+                                                                   "Entisols":  3,
+                                                                   "Ultisol":  16
+                                                               },
+                                      "p_deficiency_percentage":  17.4,
+                                      "ph_distribution":  {
+                                                              "ph_3_to_4":  5,
+                                                              "ph_6_to_7":  4,
+                                                              "ph_5_to_6":  7,
+                                                              "ph_8_to_9":  0,
+                                                              "ph_2_to_3":  0,
+                                                              "ph_7_to_8":  0,
+                                                              "ph_4_to_5":  7
+                                                          },
+                                      "olsen_p_distribution":  {
+                                                                   "medium_10_to_20":  0,
+                                                                   "low_5_to_10":  4,
+                                                                   "high_gt_20":  19,
+                                                                   "very_low_lt_5":  0
+                                                               },
+                                      "p_deficient_count_lt_10":  4,
+                                      "exch_k_distribution":  {
+                                                                  "low_lt_60":  2,
+                                                                  "high_gt_120":  21,
+                                                                  "medium_60_to_120":  0
+                                                              },
+                                      "aer_zones":  {
+                                                        "WL1b":  1,
+                                                        "WL3":  22
+                                                    },
+                                      "acidic_soils_count_lt_5_5":  15.5
+                                  },
+                      "Vavuniya":  {
+                                       "district_code":  "Vav",
+                                       "k_deficient_count_lt_60":  6,
+                                       "total_points":  124,
+                                       "dominant_soil_series":  {
+                                                                    "Medawachchiya":  58,
+                                                                    "Nainamadu":  66
+                                                                },
+                                       "ec_distribution":  {
+                                                               "moderately_saline_1_0_to_2_0":  0,
+                                                               "non_saline_lt_0_5":  123,
+                                                               "slightly_saline_0_5_to_1_0":  1,
+                                                               "saline_gt_2_0":  0
+                                                           },
+                                       "acidic_soils_percentage":  41.5,
+                                       "k_deficiency_percentage":  4.8,
+                                       "dominant_soil_orders":  {
+                                                                    "Alfisols":  124
+                                                                },
+                                       "p_deficiency_percentage":  29,
+                                       "ph_distribution":  {
+                                                               "ph_3_to_4":  0,
+                                                               "ph_6_to_7":  28,
+                                                               "ph_5_to_6":  71,
+                                                               "ph_8_to_9":  1,
+                                                               "ph_2_to_3":  0,
+                                                               "ph_7_to_8":  8,
+                                                               "ph_4_to_5":  16
+                                                           },
+                                       "olsen_p_distribution":  {
+                                                                    "medium_10_to_20":  0,
+                                                                    "low_5_to_10":  36,
+                                                                    "high_gt_20":  88,
+                                                                    "very_low_lt_5":  0
+                                                                },
+                                       "p_deficient_count_lt_10":  36,
+                                       "exch_k_distribution":  {
+                                                                   "low_lt_60":  6,
+                                                                   "high_gt_120":  80,
+                                                                   "medium_60_to_120":  38
+                                                               },
+                                       "aer_zones":  {
+                                                         "DL1e":  36,
+                                                         "DL1f":  12,
+                                                         "DL1b":  76
+                                                     },
+                                       "acidic_soils_count_lt_5_5":  51.5
+                                   },
+                      "Jaffna":  {
+                                     "district_code":  "Jaf",
+                                     "k_deficient_count_lt_60":  3,
+                                     "total_points":  49,
+                                     "dominant_soil_series":  {
+                                                                  "Mampuri":  6,
+                                                                  " ":  5,
+                                                                  "Innuvil":  24,
+                                                                  "Colombuthuarai":  14
+                                                              },
+                                     "ec_distribution":  {
+                                                             "moderately_saline_1_0_to_2_0":  4,
+                                                             "non_saline_lt_0_5":  42,
+                                                             "slightly_saline_0_5_to_1_0":  3,
+                                                             "saline_gt_2_0":  0
+                                                         },
+                                     "acidic_soils_percentage":  20.4,
+                                     "k_deficiency_percentage":  6.1,
+                                     "dominant_soil_orders":  {
+                                                                  "Entisols":  44,
+                                                                  " ":  5
+                                                              },
+                                     "p_deficiency_percentage":  8.2,
+                                     "ph_distribution":  {
+                                                             "ph_3_to_4":  0,
+                                                             "ph_6_to_7":  25,
+                                                             "ph_5_to_6":  18,
+                                                             "ph_8_to_9":  0,
+                                                             "ph_2_to_3":  0,
+                                                             "ph_7_to_8":  5,
+                                                             "ph_4_to_5":  1
+                                                         },
+                                     "olsen_p_distribution":  {
+                                                                  "medium_10_to_20":  0,
+                                                                  "low_5_to_10":  4,
+                                                                  "high_gt_20":  45,
+                                                                  "very_low_lt_5":  0
+                                                              },
+                                     "p_deficient_count_lt_10":  4,
+                                     "exch_k_distribution":  {
+                                                                 "low_lt_60":  3,
+                                                                 "high_gt_120":  46,
+                                                                 "medium_60_to_120":  0
+                                                             },
+                                     "aer_zones":  {
+                                                       "DL3":  23,
+                                                       "DL4":  5,
+                                                       " ":  5,
+                                                       "DL3\u0026DL4":  16
+                                                   },
+                                     "acidic_soils_count_lt_5_5":  10
+                                 },
+                      "Kandy":  {
+                                    "district_code":  "Kd",
+                                    "k_deficient_count_lt_60":  1,
+                                    "total_points":  16,
+                                    "dominant_soil_series":  {
+                                                                 "Akurana":  6,
+                                                                 "Wegala":  4,
+                                                                 "Ulhitiya":  4,
+                                                                 "Mawanella":  2
+                                                             },
+                                    "ec_distribution":  {
+                                                            "moderately_saline_1_0_to_2_0":  0,
+                                                            "non_saline_lt_0_5":  16,
+                                                            "slightly_saline_0_5_to_1_0":  0,
+                                                            "saline_gt_2_0":  0
+                                                        },
+                                    "acidic_soils_percentage":  90.6,
+                                    "k_deficiency_percentage":  6.2,
+                                    "dominant_soil_orders":  {
+                                                                 "Inceptisols":  4,
+                                                                 "Entisols":  8,
+                                                                 "Alfisols":  4
+                                                             },
+                                    "p_deficiency_percentage":  25,
+                                    "ph_distribution":  {
+                                                            "ph_3_to_4":  2,
+                                                            "ph_6_to_7":  0,
+                                                            "ph_5_to_6":  3,
+                                                            "ph_8_to_9":  0,
+                                                            "ph_2_to_3":  0,
+                                                            "ph_7_to_8":  0,
+                                                            "ph_4_to_5":  11
+                                                        },
+                                    "olsen_p_distribution":  {
+                                                                 "medium_10_to_20":  0,
+                                                                 "low_5_to_10":  4,
+                                                                 "high_gt_20":  12,
+                                                                 "very_low_lt_5":  0
+                                                             },
+                                    "p_deficient_count_lt_10":  4,
+                                    "exch_k_distribution":  {
+                                                                "low_lt_60":  1,
+                                                                "high_gt_120":  15,
+                                                                "medium_60_to_120":  0
+                                                            },
+                                    "aer_zones":  {
+                                                      "WM2b":  4,
+                                                      "IL2":  4,
+                                                      "IM3c":  8
+                                                  },
+                                    "acidic_soils_count_lt_5_5":  14.5
+                                },
+                      "Galle":  {
+                                    "district_code":  "Gal",
+                                    "k_deficient_count_lt_60":  5,
+                                    "total_points":  30,
+                                    "dominant_soil_series":  {
+                                                                 "Palatuwa":  11,
+                                                                 "Galigamuwa":  4,
+                                                                 "Alluvial":  3,
+                                                                 "Malaboda":  2,
+                                                                 "Boralu":  6,
+                                                                 "Wagura":  4
+                                                             },
+                                    "ec_distribution":  {
+                                                            "moderately_saline_1_0_to_2_0":  0,
+                                                            "non_saline_lt_0_5":  30,
+                                                            "slightly_saline_0_5_to_1_0":  0,
+                                                            "saline_gt_2_0":  0
+                                                        },
+                                    "acidic_soils_percentage":  98.3,
+                                    "k_deficiency_percentage":  16.7,
+                                    "dominant_soil_orders":  {
+                                                                 "Histosols":  4,
+                                                                 "Entisols":  14,
+                                                                 "Ultisol":  12
+                                                             },
+                                    "p_deficiency_percentage":  26.7,
+                                    "ph_distribution":  {
+                                                            "ph_3_to_4":  15,
+                                                            "ph_6_to_7":  0,
+                                                            "ph_5_to_6":  1,
+                                                            "ph_8_to_9":  0,
+                                                            "ph_2_to_3":  0,
+                                                            "ph_7_to_8":  0,
+                                                            "ph_4_to_5":  14
+                                                        },
+                                    "olsen_p_distribution":  {
+                                                                 "medium_10_to_20":  0,
+                                                                 "low_5_to_10":  6,
+                                                                 "high_gt_20":  22,
+                                                                 "very_low_lt_5":  2
+                                                             },
+                                    "p_deficient_count_lt_10":  8,
+                                    "exch_k_distribution":  {
+                                                                "low_lt_60":  5,
+                                                                "high_gt_120":  22,
+                                                                "medium_60_to_120":  3
+                                                            },
+                                    "aer_zones":  {
+                                                      "WL1b":  1,
+                                                      "WL1a":  7,
+                                                      "WL2a":  22
+                                                  },
+                                    "acidic_soils_count_lt_5_5":  29.5
+                                },
+                      "Polonnaruwa":  {
+                                          "district_code":  "Pol",
+                                          "k_deficient_count_lt_60":  91,
+                                          "total_points":  198,
+                                          "dominant_soil_series":  {
+                                                                       "Kaduruwela":  112,
+                                                                       "Alluvial":  6,
+                                                                       "Water":  1,
+                                                                       "Medawachchiya":  39,
+                                                                       "Rock Knob Plains":  2,
+                                                                       "Aluthnuwara":  19,
+                                                                       "Ulhitiya":  19
+                                                                   },
+                                          "ec_distribution":  {
+                                                                  "moderately_saline_1_0_to_2_0":  0,
+                                                                  "non_saline_lt_0_5":  174,
+                                                                  "slightly_saline_0_5_to_1_0":  24,
+                                                                  "saline_gt_2_0":  0
+                                                              },
+                                          "acidic_soils_percentage":  49.5,
+                                          "k_deficiency_percentage":  46,
+                                          "dominant_soil_orders":  {
+                                                                       "Entisols":  25,
+                                                                       "Water":  1,
+                                                                       "Inceptisols":  112,
+                                                                       "Rock Knob Plains":  2,
+                                                                       "Alfisols":  58
+                                                                   },
+                                          "p_deficiency_percentage":  17.2,
+                                          "ph_distribution":  {
+                                                                  "ph_3_to_4":  1,
+                                                                  "ph_6_to_7":  28,
+                                                                  "ph_5_to_6":  140,
+                                                                  "ph_8_to_9":  0,
+                                                                  "ph_2_to_3":  0,
+                                                                  "ph_7_to_8":  2,
+                                                                  "ph_4_to_5":  27
+                                                              },
+                                          "olsen_p_distribution":  {
+                                                                       "medium_10_to_20":  0,
+                                                                       "low_5_to_10":  32,
+                                                                       "high_gt_20":  164,
+                                                                       "very_low_lt_5":  2
+                                                                   },
+                                          "p_deficient_count_lt_10":  34,
+                                          "exch_k_distribution":  {
+                                                                      "low_lt_60":  91,
+                                                                      "high_gt_120":  106,
+                                                                      "medium_60_to_120":  1
+                                                                  },
+                                          "aer_zones":  {
+                                                            "DL1c":  174,
+                                                            "DL2b":  24
+                                                        },
+                                          "acidic_soils_count_lt_5_5":  98
+                                      },
+                      "Matara":  {
+                                     "district_code":  "Mt",
+                                     "k_deficient_count_lt_60":  2,
+                                     "total_points":  16,
+                                     "dominant_soil_series":  {
+                                                                  "Beliatta":  1,
+                                                                  "Malaboda":  1,
+                                                                  "Boralu":  5,
+                                                                  "Alluvial":  5,
+                                                                  "Wagura":  1,
+                                                                  "Dodangoda":  3
+                                                              },
+                                     "ec_distribution":  {
+                                                             "moderately_saline_1_0_to_2_0":  0,
+                                                             "non_saline_lt_0_5":  10,
+                                                             "slightly_saline_0_5_to_1_0":  6,
+                                                             "saline_gt_2_0":  0
+                                                         },
+                                     "acidic_soils_percentage":  93.8,
+                                     "k_deficiency_percentage":  12.5,
+                                     "dominant_soil_orders":  {
+                                                                  "Histosols":  1,
+                                                                  "Entisols":  5,
+                                                                  "Ultisol":  10
+                                                              },
+                                     "p_deficiency_percentage":  12.5,
+                                     "ph_distribution":  {
+                                                             "ph_3_to_4":  7,
+                                                             "ph_6_to_7":  0,
+                                                             "ph_5_to_6":  2,
+                                                             "ph_8_to_9":  0,
+                                                             "ph_2_to_3":  0,
+                                                             "ph_7_to_8":  0,
+                                                             "ph_4_to_5":  7
+                                                         },
+                                     "olsen_p_distribution":  {
+                                                                  "medium_10_to_20":  0,
+                                                                  "low_5_to_10":  2,
+                                                                  "high_gt_20":  14,
+                                                                  "very_low_lt_5":  0
+                                                              },
+                                     "p_deficient_count_lt_10":  2,
+                                     "exch_k_distribution":  {
+                                                                 "low_lt_60":  2,
+                                                                 "high_gt_120":  14,
+                                                                 "medium_60_to_120":  0
+                                                             },
+                                     "aer_zones":  {
+                                                       "WL1a":  1,
+                                                       "WL2a":  8,
+                                                       "WM1a":  1,
+                                                       "IL1b":  2,
+                                                       "IL1a":  4
+                                                   },
+                                     "acidic_soils_count_lt_5_5":  15
+                                 },
+                      "Anuradhapura":  {
+                                           "district_code":  "An",
+                                           "k_deficient_count_lt_60":  25,
+                                           "total_points":  549,
+                                           "dominant_soil_series":  {
+                                                                        "Alluvial":  25,
+                                                                        "Nainamadu":  1,
+                                                                        "Water":  4,
+                                                                        "Erosional remnents":  3,
+                                                                        "Walawe":  2,
+                                                                        "Negombo":  2,
+                                                                        "Medawachchiya":  464,
+                                                                        "Rock Knob Plains":  30,
+                                                                        "Ranna":  6,
+                                                                        "Aruvi":  5,
+                                                                        "Akurana":  1,
+                                                                        "Timbolketiya":  2,
+                                                                        "Beliatta":  4
+                                                                    },
+                                           "ec_distribution":  {
+                                                                   "moderately_saline_1_0_to_2_0":  0,
+                                                                   "non_saline_lt_0_5":  538,
+                                                                   "slightly_saline_0_5_to_1_0":  11,
+                                                                   "saline_gt_2_0":  0
+                                                               },
+                                           "acidic_soils_percentage":  44.8,
+                                           "k_deficiency_percentage":  4.6,
+                                           "dominant_soil_orders":  {
+                                                                        "Entisols":  35,
+                                                                        "Water":  4,
+                                                                        "Ultisol":  4,
+                                                                        "Erosional remnents":  3,
+                                                                        "Rock Knob Plains":  30,
+                                                                        "Alfisols":  473
+                                                                    },
+                                           "p_deficiency_percentage":  26.8,
+                                           "ph_distribution":  {
+                                                                   "ph_3_to_4":  2,
+                                                                   "ph_6_to_7":  120,
+                                                                   "ph_5_to_6":  356,
+                                                                   "ph_8_to_9":  0,
+                                                                   "ph_2_to_3":  0,
+                                                                   "ph_7_to_8":  5,
+                                                                   "ph_4_to_5":  66
+                                                               },
+                                           "olsen_p_distribution":  {
+                                                                        "medium_10_to_20":  0,
+                                                                        "low_5_to_10":  131,
+                                                                        "high_gt_20":  402,
+                                                                        "very_low_lt_5":  16
+                                                                    },
+                                           "p_deficient_count_lt_10":  147,
+                                           "exch_k_distribution":  {
+                                                                       "low_lt_60":  25,
+                                                                       "high_gt_120":  523,
+                                                                       "medium_60_to_120":  1
+                                                                   },
+                                           "aer_zones":  {
+                                                             "IL1b":  7,
+                                                             "IL2":  1,
+                                                             "DL1b":  462,
+                                                             "DL5":  7,
+                                                             "WM3b":  1,
+                                                             "DL1e":  66,
+                                                             "DL1d":  3,
+                                                             "DL1f":  2
+                                                         },
+                                           "acidic_soils_count_lt_5_5":  246
+                                       },
+                      "Batticaloa":  {
+                                         "district_code":  "Bt",
+                                         "k_deficient_count_lt_60":  43,
+                                         "total_points":  84,
+                                         "dominant_soil_series":  {
+                                                                      "Negombo":  14,
+                                                                      "Siyambalanduwa":  36,
+                                                                      "Gal Oya":  15,
+                                                                      "Alluvial":  3,
+                                                                      "Ulhitiya":  13,
+                                                                      " ":  3
+                                                                  },
+                                         "ec_distribution":  {
+                                                                 "moderately_saline_1_0_to_2_0":  0,
+                                                                 "non_saline_lt_0_5":  4,
+                                                                 "slightly_saline_0_5_to_1_0":  80,
+                                                                 "saline_gt_2_0":  0
+                                                             },
+                                         "acidic_soils_percentage":  87.5,
+                                         "k_deficiency_percentage":  51.2,
+                                         "dominant_soil_orders":  {
+                                                                      "Entisols":  32,
+                                                                      " ":  3,
+                                                                      "Alfisols":  49
+                                                                  },
+                                         "p_deficiency_percentage":  32.1,
+                                         "ph_distribution":  {
+                                                                 "ph_3_to_4":  20,
+                                                                 "ph_6_to_7":  2,
+                                                                 "ph_5_to_6":  17,
+                                                                 "ph_8_to_9":  0,
+                                                                 "ph_2_to_3":  0,
+                                                                 "ph_7_to_8":  0,
+                                                                 "ph_4_to_5":  45
+                                                             },
+                                         "olsen_p_distribution":  {
+                                                                      "medium_10_to_20":  0,
+                                                                      "low_5_to_10":  25,
+                                                                      "high_gt_20":  57,
+                                                                      "very_low_lt_5":  2
+                                                                  },
+                                         "p_deficient_count_lt_10":  27,
+                                         "exch_k_distribution":  {
+                                                                     "low_lt_60":  43,
+                                                                     "high_gt_120":  39,
+                                                                     "medium_60_to_120":  2
+                                                                 },
+                                         "aer_zones":  {
+                                                           "IL2":  1,
+                                                           "DL2b":  80,
+                                                           "DL2a":  1,
+                                                           " ":  2
+                                                       },
+                                         "acidic_soils_count_lt_5_5":  73.5
+                                     },
+                      "Monaragala":  {
+                                         "district_code":  "Mon",
+                                         "k_deficient_count_lt_60":  0,
+                                         "total_points":  21,
+                                         "dominant_soil_series":  {
+                                                                      "Mahawalatenna":  1,
+                                                                      "Siyambalanduwa":  3,
+                                                                      "Rahugala":  2,
+                                                                      "Timbolketiya":  1,
+                                                                      "Rock Knob Plains":  1,
+                                                                      "Walawe":  7,
+                                                                      "Badulla":  1,
+                                                                      "Bibele":  5
+                                                                  },
+                                         "ec_distribution":  {
+                                                                 "moderately_saline_1_0_to_2_0":  0,
+                                                                 "non_saline_lt_0_5":  21,
+                                                                 "slightly_saline_0_5_to_1_0":  0,
+                                                                 "saline_gt_2_0":  0
+                                                             },
+                                         "acidic_soils_percentage":  69,
+                                         "k_deficiency_percentage":  0,
+                                         "dominant_soil_orders":  {
+                                                                      "Inceptisols":  5,
+                                                                      "Rock Knob Plains":  1,
+                                                                      "Entisols":  4,
+                                                                      "Alfisols":  11
+                                                                  },
+                                         "p_deficiency_percentage":  14.3,
+                                         "ph_distribution":  {
+                                                                 "ph_3_to_4":  1,
+                                                                 "ph_6_to_7":  0,
+                                                                 "ph_5_to_6":  11,
+                                                                 "ph_8_to_9":  0,
+                                                                 "ph_2_to_3":  0,
+                                                                 "ph_7_to_8":  1,
+                                                                 "ph_4_to_5":  8
+                                                             },
+                                         "olsen_p_distribution":  {
+                                                                      "medium_10_to_20":  0,
+                                                                      "low_5_to_10":  3,
+                                                                      "high_gt_20":  18,
+                                                                      "very_low_lt_5":  0
+                                                                  },
+                                         "p_deficient_count_lt_10":  3,
+                                         "exch_k_distribution":  {
+                                                                     "low_lt_60":  0,
+                                                                     "high_gt_120":  21,
+                                                                     "medium_60_to_120":  0
+                                                                 },
+                                         "aer_zones":  {
+                                                           "IL2":  1,
+                                                           "DL1b":  7,
+                                                           "DL5":  1,
+                                                           "IL1c":  11,
+                                                           "DL1a":  1
+                                                       },
+                                         "acidic_soils_count_lt_5_5":  14.5
+                                     },
+                      "Matale":  {
+                                     "district_code":  "Ml",
+                                     "k_deficient_count_lt_60":  1,
+                                     "total_points":  23,
+                                     "dominant_soil_series":  {
+                                                                  "Akurana":  1,
+                                                                  "Erosional remnents":  3,
+                                                                  "Aluthnuwara":  1,
+                                                                  "Hunnasgiriya":  1,
+                                                                  "Medawachchiya":  2,
+                                                                  "Kiruwana":  2,
+                                                                  "Ulhitiya":  6,
+                                                                  "Ukuwela":  5,
+                                                                  "Rock Knob Plains":  2
+                                                              },
+                                     "ec_distribution":  {
+                                                             "moderately_saline_1_0_to_2_0":  0,
+                                                             "non_saline_lt_0_5":  23,
+                                                             "slightly_saline_0_5_to_1_0":  0,
+                                                             "saline_gt_2_0":  0
+                                                         },
+                                     "acidic_soils_percentage":  69.6,
+                                     "k_deficiency_percentage":  4.3,
+                                     "dominant_soil_orders":  {
+                                                                  "Entisols":  2,
+                                                                  "Ultisol":  8,
+                                                                  "Erosional remnents":  3,
+                                                                  "Rock Knob Plains":  2,
+                                                                  "Alfisols":  8
+                                                              },
+                                     "p_deficiency_percentage":  4.3,
+                                     "ph_distribution":  {
+                                                             "ph_3_to_4":  2,
+                                                             "ph_6_to_7":  2,
+                                                             "ph_5_to_6":  10,
+                                                             "ph_8_to_9":  0,
+                                                             "ph_2_to_3":  0,
+                                                             "ph_7_to_8":  0,
+                                                             "ph_4_to_5":  9
+                                                         },
+                                     "olsen_p_distribution":  {
+                                                                  "medium_10_to_20":  0,
+                                                                  "low_5_to_10":  0,
+                                                                  "high_gt_20":  22,
+                                                                  "very_low_lt_5":  1
+                                                              },
+                                     "p_deficient_count_lt_10":  1,
+                                     "exch_k_distribution":  {
+                                                                 "low_lt_60":  1,
+                                                                 "high_gt_120":  22,
+                                                                 "medium_60_to_120":  0
+                                                             },
+                                     "aer_zones":  {
+                                                       "IM1b":  1,
+                                                       "IL2":  8,
+                                                       "DL1b":  5,
+                                                       "IM3a":  3,
+                                                       "WM3b":  4,
+                                                       "IL3":  2
+                                                   },
+                                     "acidic_soils_count_lt_5_5":  16
+                                 },
+                      "Hambantota":  {
+                                         "district_code":  "Ham",
+                                         "k_deficient_count_lt_60":  5,
+                                         "total_points":  105,
+                                         "dominant_soil_series":  {
+                                                                      "Ranna":  41,
+                                                                      "Timbolketiya":  21,
+                                                                      "Alluvial":  7,
+                                                                      "Water":  1,
+                                                                      "Walawe":  7,
+                                                                      "Negombo":  2,
+                                                                      "Beliatta":  21,
+                                                                      "Nonagama":  5
+                                                                  },
+                                         "ec_distribution":  {
+                                                                 "moderately_saline_1_0_to_2_0":  0,
+                                                                 "non_saline_lt_0_5":  63,
+                                                                 "slightly_saline_0_5_to_1_0":  42,
+                                                                 "saline_gt_2_0":  0
+                                                             },
+                                         "acidic_soils_percentage":  42.4,
+                                         "k_deficiency_percentage":  4.8,
+                                         "dominant_soil_orders":  {
+                                                                      "Water":  1,
+                                                                      "Entisols":  30,
+                                                                      "Alfisols":  53,
+                                                                      "Ultisol":  21
+                                                                  },
+                                         "p_deficiency_percentage":  18.1,
+                                         "ph_distribution":  {
+                                                                 "ph_3_to_4":  0,
+                                                                 "ph_6_to_7":  29,
+                                                                 "ph_5_to_6":  57,
+                                                                 "ph_8_to_9":  0,
+                                                                 "ph_2_to_3":  0,
+                                                                 "ph_7_to_8":  3,
+                                                                 "ph_4_to_5":  16
+                                                             },
+                                         "olsen_p_distribution":  {
+                                                                      "medium_10_to_20":  0,
+                                                                      "low_5_to_10":  16,
+                                                                      "high_gt_20":  86,
+                                                                      "very_low_lt_5":  3
+                                                                  },
+                                         "p_deficient_count_lt_10":  19,
+                                         "exch_k_distribution":  {
+                                                                     "low_lt_60":  5,
+                                                                     "high_gt_120":  100,
+                                                                     "medium_60_to_120":  0
+                                                                 },
+                                         "aer_zones":  {
+                                                           "IL1b":  42,
+                                                           "DL1b":  21,
+                                                           "DL5":  42
+                                                       },
+                                         "acidic_soils_count_lt_5_5":  44.5
+                                     },
+                      "Kegalle":  {
+                                      "district_code":  "Kg",
+                                      "k_deficient_count_lt_60":  1,
+                                      "total_points":  4,
+                                      "dominant_soil_series":  {
+                                                                   "Galigamuwa":  1,
+                                                                   "Erosional remnents":  1,
+                                                                   "Mawanella":  2
+                                                               },
+                                      "ec_distribution":  {
+                                                              "moderately_saline_1_0_to_2_0":  0,
+                                                              "non_saline_lt_0_5":  4,
+                                                              "slightly_saline_0_5_to_1_0":  0,
+                                                              "saline_gt_2_0":  0
+                                                          },
+                                      "acidic_soils_percentage":  87.5,
+                                      "k_deficiency_percentage":  25,
+                                      "dominant_soil_orders":  {
+                                                                   "Erosional remnents":  1,
+                                                                   "Entisols":  2,
+                                                                   "Ultisol":  1
+                                                               },
+                                      "p_deficiency_percentage":  25,
+                                      "ph_distribution":  {
+                                                              "ph_3_to_4":  0,
+                                                              "ph_6_to_7":  0,
+                                                              "ph_5_to_6":  1,
+                                                              "ph_8_to_9":  0,
+                                                              "ph_2_to_3":  0,
+                                                              "ph_7_to_8":  0,
+                                                              "ph_4_to_5":  3
+                                                          },
+                                      "olsen_p_distribution":  {
+                                                                   "medium_10_to_20":  0,
+                                                                   "low_5_to_10":  1,
+                                                                   "high_gt_20":  3,
+                                                                   "very_low_lt_5":  0
+                                                               },
+                                      "p_deficient_count_lt_10":  1,
+                                      "exch_k_distribution":  {
+                                                                  "low_lt_60":  1,
+                                                                  "high_gt_120":  3,
+                                                                  "medium_60_to_120":  0
+                                                              },
+                                      "aer_zones":  {
+                                                        "WM3a":  3,
+                                                        "WL2b":  1
+                                                    },
+                                      "acidic_soils_count_lt_5_5":  3.5
+                                  },
+                      "Mullaitivu":  {
+                                         "district_code":  "Mul",
+                                         "k_deficient_count_lt_60":  2,
+                                         "total_points":  33,
+                                         "dominant_soil_series":  {
+                                                                      "Mullaittive":  4,
+                                                                      "Malaboda":  1,
+                                                                      "Colombuthuarai":  4,
+                                                                      "Nainamadu":  8,
+                                                                      "Medawachchiya":  14,
+                                                                      " ":  2
+                                                                  },
+                                         "ec_distribution":  {
+                                                                 "moderately_saline_1_0_to_2_0":  0,
+                                                                 "non_saline_lt_0_5":  21,
+                                                                 "slightly_saline_0_5_to_1_0":  12,
+                                                                 "saline_gt_2_0":  0
+                                                             },
+                                         "acidic_soils_percentage":  69.7,
+                                         "k_deficiency_percentage":  6.1,
+                                         "dominant_soil_orders":  {
+                                                                      "Ultisol":  1,
+                                                                      "Entisols":  8,
+                                                                      " ":  2,
+                                                                      "Alfisols":  22
+                                                                  },
+                                         "p_deficiency_percentage":  39.4,
+                                         "ph_distribution":  {
+                                                                 "ph_3_to_4":  1,
+                                                                 "ph_6_to_7":  2,
+                                                                 "ph_5_to_6":  16,
+                                                                 "ph_8_to_9":  0,
+                                                                 "ph_2_to_3":  0,
+                                                                 "ph_7_to_8":  0,
+                                                                 "ph_4_to_5":  14
+                                                             },
+                                         "olsen_p_distribution":  {
+                                                                      "medium_10_to_20":  0,
+                                                                      "low_5_to_10":  10,
+                                                                      "high_gt_20":  20,
+                                                                      "very_low_lt_5":  3
+                                                                  },
+                                         "p_deficient_count_lt_10":  13,
+                                         "exch_k_distribution":  {
+                                                                     "low_lt_60":  2,
+                                                                     "high_gt_120":  31,
+                                                                     "medium_60_to_120":  0
+                                                                 },
+                                         "aer_zones":  {
+                                                           "WL1a":  1,
+                                                           " ":  1,
+                                                           "DL1d":  2,
+                                                           "DL1f":  7,
+                                                           "DL3":  14,
+                                                           "DL1e":  8
+                                                       },
+                                         "acidic_soils_count_lt_5_5":  23
+                                     },
+                      "Ampara":  {
+                                     "district_code":  "Am",
+                                     "k_deficient_count_lt_60":  321,
+                                     "total_points":  853,
+                                     "dominant_soil_series":  {
+                                                                  "Erosional remnents":  1,
+                                                                  "Negombo":  31,
+                                                                  "Siyambalanduwa":  439,
+                                                                  "Water":  3,
+                                                                  "Gal Oya":  201,
+                                                                  "Timbolketiya":  31,
+                                                                  "Rock Knob Plains":  20,
+                                                                  "Ulhitiya":  125,
+                                                                  " ":  2
+                                                              },
+                                     "ec_distribution":  {
+                                                             "moderately_saline_1_0_to_2_0":  0,
+                                                             "non_saline_lt_0_5":  286,
+                                                             "slightly_saline_0_5_to_1_0":  567,
+                                                             "saline_gt_2_0":  0
+                                                         },
+                                     "acidic_soils_percentage":  86.3,
+                                     "k_deficiency_percentage":  37.6,
+                                     "dominant_soil_orders":  {
+                                                                  "Entisols":  263,
+                                                                  "Water":  3,
+                                                                  "Erosional remnents":  1,
+                                                                  "Rock Knob Plains":  20,
+                                                                  " ":  2,
+                                                                  "Alfisols":  564
+                                                              },
+                                     "p_deficiency_percentage":  40.6,
+                                     "ph_distribution":  {
+                                                             "ph_3_to_4":  43,
+                                                             "ph_6_to_7":  22,
+                                                             "ph_5_to_6":  178,
+                                                             "ph_8_to_9":  0,
+                                                             "ph_2_to_3":  0,
+                                                             "ph_7_to_8":  6,
+                                                             "ph_4_to_5":  604
+                                                         },
+                                     "olsen_p_distribution":  {
+                                                                  "medium_10_to_20":  0,
+                                                                  "low_5_to_10":  296,
+                                                                  "high_gt_20":  507,
+                                                                  "very_low_lt_5":  50
+                                                              },
+                                     "p_deficient_count_lt_10":  346,
+                                     "exch_k_distribution":  {
+                                                                 "low_lt_60":  321,
+                                                                 "high_gt_120":  495,
+                                                                 "medium_60_to_120":  37
+                                                             },
+                                     "aer_zones":  {
+                                                       "DL1b":  11,
+                                                       "DL2a":  146,
+                                                       "DL2b":  567,
+                                                       " ":  3,
+                                                       "DL1c":  126
+                                                   },
+                                     "acidic_soils_count_lt_5_5":  736
+                                 },
+                      "Puttalam":  {
+                                       "district_code":  "Pu",
+                                       "k_deficient_count_lt_60":  0,
+                                       "total_points":  31,
+                                       "dominant_soil_series":  {
+                                                                    " ":  1,
+                                                                    "Rock Knob Plains":  1,
+                                                                    "Erosional remnents":  1,
+                                                                    "Mampuri":  1,
+                                                                    "Medawachchiya":  3,
+                                                                    "Tonigala":  6,
+                                                                    "Welipelessa":  7,
+                                                                    "Willpattu":  2,
+                                                                    "Andigama":  3,
+                                                                    "Minuwangoda":  2,
+                                                                    "Madampe":  2,
+                                                                    "Aruvi":  2
+                                                                },
+                                       "ec_distribution":  {
+                                                               "moderately_saline_1_0_to_2_0":  1,
+                                                               "non_saline_lt_0_5":  30,
+                                                               "slightly_saline_0_5_to_1_0":  0,
+                                                               "saline_gt_2_0":  0
+                                                           },
+                                       "acidic_soils_percentage":  69.4,
+                                       "k_deficiency_percentage":  0,
+                                       "dominant_soil_orders":  {
+                                                                    " ":  1,
+                                                                    "Entisols":  17,
+                                                                    "Ultisol":  2,
+                                                                    "Erosional remnents":  1,
+                                                                    "Rock Knob Plains":  1,
+                                                                    "Inceptisols":  6,
+                                                                    "Alfisols":  3
+                                                                },
+                                       "p_deficiency_percentage":  38.7,
+                                       "ph_distribution":  {
+                                                               "ph_3_to_4":  4,
+                                                               "ph_6_to_7":  3,
+                                                               "ph_5_to_6":  13,
+                                                               "ph_8_to_9":  0,
+                                                               "ph_2_to_3":  0,
+                                                               "ph_7_to_8":  0,
+                                                               "ph_4_to_5":  11
+                                                           },
+                                       "olsen_p_distribution":  {
+                                                                    "medium_10_to_20":  0,
+                                                                    "low_5_to_10":  8,
+                                                                    "high_gt_20":  19,
+                                                                    "very_low_lt_5":  4
+                                                                },
+                                       "p_deficient_count_lt_10":  12,
+                                       "exch_k_distribution":  {
+                                                                   "low_lt_60":  0,
+                                                                   "high_gt_120":  31,
+                                                                   "medium_60_to_120":  0
+                                                               },
+                                       "aer_zones":  {
+                                                         "DL1b":  10,
+                                                         "IL1b":  7,
+                                                         "DL1f":  1,
+                                                         "DL3":  2,
+                                                         "IL1a":  10,
+                                                         "IL3":  1
+                                                     },
+                                       "acidic_soils_count_lt_5_5":  21.5
+                                   },
+                      "Badulla":  {
+                                      "district_code":  "Bd",
+                                      "k_deficient_count_lt_60":  6,
+                                      "total_points":  71,
+                                      "dominant_soil_series":  {
+                                                                   "Nuwaraeliya":  1,
+                                                                   "Siyambalanduwa":  4,
+                                                                   "Mahawalatenna":  4,
+                                                                   "Aluthnuwara":  3,
+                                                                   "Erosional remnents":  2,
+                                                                   "Rock Knob Plains":  1,
+                                                                   "Alluvial":  1,
+                                                                   "Ulhitiya":  44,
+                                                                   "Ragala":  6,
+                                                                   "Badulla":  5
+                                                               },
+                                      "ec_distribution":  {
+                                                              "moderately_saline_1_0_to_2_0":  0,
+                                                              "non_saline_lt_0_5":  66,
+                                                              "slightly_saline_0_5_to_1_0":  5,
+                                                              "saline_gt_2_0":  0
+                                                          },
+                                      "acidic_soils_percentage":  71.1,
+                                      "k_deficiency_percentage":  8.5,
+                                      "dominant_soil_orders":  {
+                                                                   "Entisols":  8,
+                                                                   "Ultisol":  7,
+                                                                   "Erosional remnents":  2,
+                                                                   "Rock Knob Plains":  1,
+                                                                   "Alfisols":  53
+                                                               },
+                                      "p_deficiency_percentage":  16.9,
+                                      "ph_distribution":  {
+                                                              "ph_3_to_4":  6,
+                                                              "ph_6_to_7":  6,
+                                                              "ph_5_to_6":  25,
+                                                              "ph_8_to_9":  0,
+                                                              "ph_2_to_3":  0,
+                                                              "ph_7_to_8":  2,
+                                                              "ph_4_to_5":  32
+                                                          },
+                                      "olsen_p_distribution":  {
+                                                                   "medium_10_to_20":  0,
+                                                                   "low_5_to_10":  11,
+                                                                   "high_gt_20":  59,
+                                                                   "very_low_lt_5":  1
+                                                               },
+                                      "p_deficient_count_lt_10":  12,
+                                      "exch_k_distribution":  {
+                                                                  "low_lt_60":  6,
+                                                                  "high_gt_120":  62,
+                                                                  "medium_60_to_120":  3
+                                                              },
+                                      "aer_zones":  {
+                                                        "IL2":  49,
+                                                        "IU3e":  6,
+                                                        "IM1c":  1,
+                                                        "DL2b":  5,
+                                                        "DL1c":  2,
+                                                        "IM1a":  4,
+                                                        "IM2a":  4
+                                                    },
+                                      "acidic_soils_count_lt_5_5":  50.5
+                                  },
+                      "Colombo":  {
+                                      "district_code":  "Co",
+                                      "k_deficient_count_lt_60":  3,
+                                      "total_points":  11,
+                                      "dominant_soil_series":  {
+                                                                   "Ratupasa":  1,
+                                                                   "Palatuwa":  2,
+                                                                   "Boralu":  7,
+                                                                   "Negombo":  1
+                                                               },
+                                      "ec_distribution":  {
+                                                              "moderately_saline_1_0_to_2_0":  0,
+                                                              "non_saline_lt_0_5":  11,
+                                                              "slightly_saline_0_5_to_1_0":  0,
+                                                              "saline_gt_2_0":  0
+                                                          },
+                                      "acidic_soils_percentage":  77.3,
+                                      "k_deficiency_percentage":  27.3,
+                                      "dominant_soil_orders":  {
+                                                                   "Alfisols":  1,
+                                                                   "Entisols":  3,
+                                                                   "Ultisol":  7
+                                                               },
+                                      "p_deficiency_percentage":  9.1,
+                                      "ph_distribution":  {
+                                                              "ph_3_to_4":  0,
+                                                              "ph_6_to_7":  1,
+                                                              "ph_5_to_6":  3,
+                                                              "ph_8_to_9":  0,
+                                                              "ph_2_to_3":  0,
+                                                              "ph_7_to_8":  0,
+                                                              "ph_4_to_5":  7
+                                                          },
+                                      "olsen_p_distribution":  {
+                                                                   "medium_10_to_20":  0,
+                                                                   "low_5_to_10":  1,
+                                                                   "high_gt_20":  10,
+                                                                   "very_low_lt_5":  0
+                                                               },
+                                      "p_deficient_count_lt_10":  1,
+                                      "exch_k_distribution":  {
+                                                                  "low_lt_60":  3,
+                                                                  "high_gt_120":  8,
+                                                                  "medium_60_to_120":  0
+                                                              },
+                                      "aer_zones":  {
+                                                        "WL1b":  3,
+                                                        "WL1a":  1,
+                                                        "WL2a":  1,
+                                                        "WL3":  6
+                                                    },
+                                      "acidic_soils_count_lt_5_5":  8.5
+                                  },
+                      "Ratnapura":  {
+                                        "district_code":  "Rt",
+                                        "k_deficient_count_lt_60":  3,
+                                        "total_points":  17,
+                                        "dominant_soil_series":  {
+                                                                     "Galigamuwa":  6,
+                                                                     "Mahawalatenna":  2,
+                                                                     "Alluvial":  1,
+                                                                     "Malaboda":  4,
+                                                                     "Walawe":  4
+                                                                 },
+                                        "ec_distribution":  {
+                                                                "moderately_saline_1_0_to_2_0":  0,
+                                                                "non_saline_lt_0_5":  17,
+                                                                "slightly_saline_0_5_to_1_0":  0,
+                                                                "saline_gt_2_0":  0
+                                                            },
+                                        "acidic_soils_percentage":  73.5,
+                                        "k_deficiency_percentage":  17.6,
+                                        "dominant_soil_orders":  {
+                                                                     "Ultisol":  10,
+                                                                     "Entisols":  3,
+                                                                     "Alfisols":  4
+                                                                 },
+                                        "p_deficiency_percentage":  17.6,
+                                        "ph_distribution":  {
+                                                                "ph_3_to_4":  2,
+                                                                "ph_6_to_7":  3,
+                                                                "ph_5_to_6":  3,
+                                                                "ph_8_to_9":  0,
+                                                                "ph_2_to_3":  0,
+                                                                "ph_7_to_8":  0,
+                                                                "ph_4_to_5":  9
+                                                            },
+                                        "olsen_p_distribution":  {
+                                                                     "medium_10_to_20":  0,
+                                                                     "low_5_to_10":  3,
+                                                                     "high_gt_20":  14,
+                                                                     "very_low_lt_5":  0
+                                                                 },
+                                        "p_deficient_count_lt_10":  3,
+                                        "exch_k_distribution":  {
+                                                                    "low_lt_60":  3,
+                                                                    "high_gt_120":  14,
+                                                                    "medium_60_to_120":  0
+                                                                },
+                                        "aer_zones":  {
+                                                          "WL2a":  2,
+                                                          "WL1a":  7,
+                                                          "IM2a":  1,
+                                                          "DL1b":  4,
+                                                          "DL1a":  1,
+                                                          "IL1c":  1,
+                                                          "WM1a":  1
+                                                      },
+                                        "acidic_soils_count_lt_5_5":  12.5
+                                    },
+                      "Kalutara":  {
+                                       "district_code":  "Kal",
+                                       "k_deficient_count_lt_60":  7,
+                                       "total_points":  30,
+                                       "dominant_soil_series":  {
+                                                                    "Negombo":  2,
+                                                                    "Palatuwa":  11,
+                                                                    "Malaboda":  3,
+                                                                    "Boralu":  6,
+                                                                    "Alluvial":  3,
+                                                                    "Wagura":  1,
+                                                                    "Dodangoda":  4
+                                                                },
+                                       "ec_distribution":  {
+                                                               "moderately_saline_1_0_to_2_0":  1,
+                                                               "non_saline_lt_0_5":  29,
+                                                               "slightly_saline_0_5_to_1_0":  0,
+                                                               "saline_gt_2_0":  0
+                                                           },
+                                       "acidic_soils_percentage":  96.7,
+                                       "k_deficiency_percentage":  23.3,
+                                       "dominant_soil_orders":  {
+                                                                    "Histosols":  1,
+                                                                    "Entisols":  16,
+                                                                    "Ultisol":  13
+                                                                },
+                                       "p_deficiency_percentage":  20,
+                                       "ph_distribution":  {
+                                                               "ph_3_to_4":  6,
+                                                               "ph_6_to_7":  0,
+                                                               "ph_5_to_6":  2,
+                                                               "ph_8_to_9":  0,
+                                                               "ph_2_to_3":  1,
+                                                               "ph_7_to_8":  0,
+                                                               "ph_4_to_5":  21
+                                                           },
+                                       "olsen_p_distribution":  {
+                                                                    "medium_10_to_20":  0,
+                                                                    "low_5_to_10":  6,
+                                                                    "high_gt_20":  24,
+                                                                    "very_low_lt_5":  0
+                                                                },
+                                       "p_deficient_count_lt_10":  6,
+                                       "exch_k_distribution":  {
+                                                                   "low_lt_60":  7,
+                                                                   "high_gt_120":  21,
+                                                                   "medium_60_to_120":  2
+                                                               },
+                                       "aer_zones":  {
+                                                         "WL1b":  9,
+                                                         "WL1a":  8,
+                                                         "WL2a":  13
+                                                     },
+                                       "acidic_soils_count_lt_5_5":  29
+                                   },
+                      "Trincomalee":  {
+                                          "district_code":  "Tri",
+                                          "k_deficient_count_lt_60":  58,
+                                          "total_points":  189,
+                                          "dominant_soil_series":  {
+                                                                       "Kaduruwela":  85,
+                                                                       "Negombo":  7,
+                                                                       "Aluthnuwara":  31,
+                                                                       "Medawachchiya":  49,
+                                                                       "Rock Knob Plains":  1,
+                                                                       "Alluvial":  15,
+                                                                       " ":  1
+                                                                   },
+                                          "ec_distribution":  {
+                                                                  "moderately_saline_1_0_to_2_0":  0,
+                                                                  "non_saline_lt_0_5":  95,
+                                                                  "slightly_saline_0_5_to_1_0":  94,
+                                                                  "saline_gt_2_0":  0
+                                                              },
+                                          "acidic_soils_percentage":  54.8,
+                                          "k_deficiency_percentage":  30.7,
+                                          "dominant_soil_orders":  {
+                                                                       "Entisols":  53,
+                                                                       "Inceptisols":  85,
+                                                                       "Rock Knob Plains":  1,
+                                                                       " ":  1,
+                                                                       "Alfisols":  49
+                                                                   },
+                                          "p_deficiency_percentage":  26.5,
+                                          "ph_distribution":  {
+                                                                  "ph_3_to_4":  1,
+                                                                  "ph_6_to_7":  27,
+                                                                  "ph_5_to_6":  115,
+                                                                  "ph_8_to_9":  0,
+                                                                  "ph_2_to_3":  0,
+                                                                  "ph_7_to_8":  1,
+                                                                  "ph_4_to_5":  45
+                                                              },
+                                          "olsen_p_distribution":  {
+                                                                       "medium_10_to_20":  0,
+                                                                       "low_5_to_10":  46,
+                                                                       "high_gt_20":  139,
+                                                                       "very_low_lt_5":  4
+                                                                   },
+                                          "p_deficient_count_lt_10":  50,
+                                          "exch_k_distribution":  {
+                                                                      "low_lt_60":  58,
+                                                                      "high_gt_120":  130,
+                                                                      "medium_60_to_120":  1
+                                                                  },
+                                          "aer_zones":  {
+                                                            "DL2b\u0026DL4":  10,
+                                                            "DL1e":  7,
+                                                            "DL2b":  50,
+                                                            "DL1d":  44,
+                                                            "DL1c":  78
+                                                        },
+                                          "acidic_soils_count_lt_5_5":  103.5
+                                      },
+                      "Kilinochchi":  {
+                                          "district_code":  "Kil",
+                                          "k_deficient_count_lt_60":  18,
+                                          "total_points":  65,
+                                          "dominant_soil_series":  {
+                                                                       "Mullaittive":  40,
+                                                                       "Colombuthuarai":  15,
+                                                                       "Nainamadu":  1,
+                                                                       "Gambura":  3,
+                                                                       " ":  1,
+                                                                       "Innuvil":  5
+                                                                   },
+                                          "ec_distribution":  {
+                                                                  "moderately_saline_1_0_to_2_0":  2,
+                                                                  "non_saline_lt_0_5":  47,
+                                                                  "slightly_saline_0_5_to_1_0":  16,
+                                                                  "saline_gt_2_0":  0
+                                                              },
+                                          "acidic_soils_percentage":  71.5,
+                                          "k_deficiency_percentage":  27.7,
+                                          "dominant_soil_orders":  {
+                                                                       "Entisols":  63,
+                                                                       " ":  1,
+                                                                       "Alfisols":  1
+                                                                   },
+                                          "p_deficiency_percentage":  53.8,
+                                          "ph_distribution":  {
+                                                                  "ph_3_to_4":  4,
+                                                                  "ph_6_to_7":  6,
+                                                                  "ph_5_to_6":  23,
+                                                                  "ph_8_to_9":  0,
+                                                                  "ph_2_to_3":  0,
+                                                                  "ph_7_to_8":  1,
+                                                                  "ph_4_to_5":  31
+                                                              },
+                                          "olsen_p_distribution":  {
+                                                                       "medium_10_to_20":  0,
+                                                                       "low_5_to_10":  23,
+                                                                       "high_gt_20":  30,
+                                                                       "very_low_lt_5":  12
+                                                                   },
+                                          "p_deficient_count_lt_10":  35,
+                                          "exch_k_distribution":  {
+                                                                      "low_lt_60":  18,
+                                                                      "high_gt_120":  46,
+                                                                      "medium_60_to_120":  1
+                                                                  },
+                                          "aer_zones":  {
+                                                            "DL3":  28,
+                                                            "DL4":  37
+                                                        },
+                                          "acidic_soils_count_lt_5_5":  46.5
+                                      }
+                  }
+}

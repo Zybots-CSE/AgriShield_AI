@@ -1,0 +1,21 @@
+﻿crop_id,crop_name_en,crop_name_si,crop_name_ta,unit,maha_avg_price_lkr,yala_avg_price_lkr,annual_avg_price_lkr,price_volatility_idx
+rice_samba,Paddy (Samba),වී (සම්බා),நெல் (சம்பா),kg,120,130,125,0.08
+rice_nadu,Paddy (Nadu),වී (නාඩු),நெல் (நாடு),kg,105,115,110,0.09
+maize,Maize,බඩ ඉරිඟු,மக்காச்சோளம்,kg,155,175,165,0.12
+chili,Green Chili,අමු මිරිස්,பச்சை மிளகாய்,kg,380,480,430,0.35
+big_onion,Big Onion,ලොකු ලූණු,பெரிய வெங்காயம்,kg,240.5,185,212.75,0.26
+red_onion,Red Onion,රතු ළුෑණු,சின்ன வெங்காயம்,kg,340,300,320,0.22
+potato,Potato,අර්තාපල්,உருளைக்கிழங்கு,kg,240,280,260,0.2
+cassava,Cassava (Manioc),මඤ්ඤොක්කා,மரவள்ளிக்கிழங்கு,kg,80,95,87.5,0.15
+sweet_potato,Sweet Potato,බතල,சர்க்கரைவள்ளிக்கிழங்கு,kg,100,120,110,0.14
+cowpea,Cowpea,කවුපි,கவ்பீ,kg,400,440,420,0.18
+green_gram,Green Gram,මුං ඇට,பயறு,kg,500,550,525,0.16
+black_gram,Black Gram,උඳු,உளுந்து,kg,450,490,470,0.17
+groundnut,Groundnut,රටකජු,வேர்க்கடலை,kg,360,390,375,0.15
+finger_millet,Finger Millet (Kurakkan),කුරක්කන්,குரக்கன்,kg,280,320,300,0.12
+tomato,Tomato,තක්කාලි,தக்காளி,kg,180,240,210,0.38
+brinjal,Brinjal,වම්බටු,கத்தரிக்காய்,kg,160,190,175,0.25
+cabbage,Cabbage,ගෝවා,முட்டைக்கோஸ்,kg,140,170,155,0.28
+carrot,Carrot,කැරට්,கேரட்,kg,250,300,275,0.27
+beans,Beans,බෝංචි,பீன்ஸ்,kg,260,320,290,0.24
+pumpkin,Pumpkin,වට්ටක්කා,பூசணிக்காய்,kg,90,120,105,0.22

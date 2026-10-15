@@ -1,0 +1,45 @@
+{
+  "reference_standard": "DOA Soil Fertility Mapping Project & Soil Science Society of Sri Lanka (2023)",
+  "deficiency_thresholds": {
+    "ph": {
+      "strongly_acidic": "< 5.0",
+      "moderately_acidic": "5.0 - 5.5",
+      "optimal": "5.5 - 6.5",
+      "alkaline": "> 7.5",
+      "remediation_acidic": "Apply Agricultural Lime or Dolomite at 500 - 1000 kg/ha (200 - 400 kg/acre) 2 weeks prior to basal fertilizer application to ameliorate Al3+ and Fe2+ toxicity and enhance P availability."
+    },
+    "electrical_conductivity_ds_m": {
+      "non_saline": "< 1.0",
+      "slightly_saline": "1.0 - 2.0",
+      "saline_hazard": "> 2.0",
+      "remediation_saline": "Flush field with standing clean water, improve drainage trenches, and suppress mineral chemical fertilizer until EC drops below 1.5 dS/m to prevent osmotic root scorch."
+    },
+    "available_phosphorus_olsen_p_mg_kg": {
+      "very_low": "< 5.0",
+      "low": "5.0 - 10.0",
+      "medium": "10.0 - 20.0",
+      "high": "> 20.0",
+      "critical_deficiency_limit": 10.0,
+      "remediation_deficient": "Supplement with Eppawala Rock Phosphate (ERP) or increase basal Triple Super Phosphate (TSP) by 25%."
+    },
+    "exchangeable_potassium_k_mg_kg": {
+      "low": "< 60.0",
+      "medium": "60.0 - 120.0",
+      "high": "> 120.0",
+      "critical_deficiency_limit": 60.0,
+      "remediation_deficient": "Apply supplementary Muriate of Potash (MOP) in 2 staged split top dressings."
+    },
+    "available_zinc_zn_mg_kg": {
+      "deficient": "< 1.0",
+      "adequate": ">= 1.0",
+      "critical_deficiency_limit": 1.0,
+      "remediation_deficient": "Broadcast 5 kg/ha Zinc Sulphate Heptahydrate (ZnSO4 . 7H2O) during basal land preparation."
+    },
+    "exchangeable_magnesium_mg_cmol_kg": {
+      "deficient": "< 0.5",
+      "adequate": ">= 0.5",
+      "critical_deficiency_limit": 0.5,
+      "remediation_deficient": "Apply Dolomite (CaCO3 . MgCO3) at 500 kg/ha to rectify Mg deficiency and buffer soil reaction."
+    }
+  }
+}

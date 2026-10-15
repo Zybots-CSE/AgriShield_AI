@@ -1,0 +1,362 @@
+[
+    {
+        "crop_id":  "chili",
+        "crop_name":  "Green Chili",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  2800,
+                                            "intermediate_zone":  2400,
+                                            "wet_zone":  1900
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  180000,
+                                  "land_preparation":  45000,
+                                  "crop_protection_chemicals":  60000,
+                                  "fertilizer_and_manure":  75000,
+                                  "seed_and_nursery":  35000,
+                                  "total_production_cost_per_acre":  395000
+                              }
+    },
+    {
+        "crop_id":  "big_onion",
+        "crop_name":  "Big Onion",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  6800,
+                                            "intermediate_zone":  5500,
+                                            "wet_zone":  0
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  195000,
+                                  "land_preparation":  48000,
+                                  "crop_protection_chemicals":  55000,
+                                  "fertilizer_and_manure":  82000,
+                                  "seed_and_nursery":  95000,
+                                  "total_production_cost_per_acre":  475000
+                              }
+    },
+    {
+        "crop_id":  "maize",
+        "crop_name":  "Maize",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  2200,
+                                            "intermediate_zone":  1850,
+                                            "wet_zone":  1200
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  48000,
+                                  "land_preparation":  28000,
+                                  "crop_protection_chemicals":  16000,
+                                  "fertilizer_and_manure":  42000,
+                                  "seed_and_nursery":  24000,
+                                  "total_production_cost_per_acre":  158000
+                              }
+    },
+    {
+        "crop_id":  "potato",
+        "crop_name":  "Potato",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  0,
+                                            "intermediate_zone":  6500,
+                                            "wet_zone":  6800
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  165000,
+                                  "land_preparation":  52000,
+                                  "crop_protection_chemicals":  78000,
+                                  "fertilizer_and_manure":  95000,
+                                  "seed_and_nursery":  260000,
+                                  "total_production_cost_per_acre":  650000
+                              }
+    },
+    {
+        "crop_id":  "red_onion",
+        "crop_name":  "Red Onion",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  4200,
+                                            "intermediate_zone":  3500,
+                                            "wet_zone":  1500
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  154000,
+                                  "land_preparation":  42000,
+                                  "crop_protection_chemicals":  46000,
+                                  "fertilizer_and_manure":  68000,
+                                  "seed_and_nursery":  120000,
+                                  "total_production_cost_per_acre":  430000
+                              }
+    },
+    {
+        "crop_id":  "cassava",
+        "crop_name":  "Cassava (Manioc)",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  5500,
+                                            "intermediate_zone":  5200,
+                                            "wet_zone":  4800
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  54000,
+                                  "land_preparation":  25000,
+                                  "crop_protection_chemicals":  6000,
+                                  "fertilizer_and_manure":  22000,
+                                  "seed_and_nursery":  8000,
+                                  "total_production_cost_per_acre":  115000
+                              }
+    },
+    {
+        "crop_id":  "sweet_potato",
+        "crop_name":  "Sweet Potato",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  4500,
+                                            "intermediate_zone":  4200,
+                                            "wet_zone":  3800
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  56000,
+                                  "land_preparation":  26000,
+                                  "crop_protection_chemicals":  8000,
+                                  "fertilizer_and_manure":  25000,
+                                  "seed_and_nursery":  10000,
+                                  "total_production_cost_per_acre":  125000
+                              }
+    },
+    {
+        "crop_id":  "rice_samba",
+        "crop_name":  "Paddy (Samba Irrigated)",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  2100,
+                                            "intermediate_zone":  1750,
+                                            "wet_zone":  1350
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  75000,
+                                  "land_preparation":  32000,
+                                  "crop_protection_chemicals":  18000,
+                                  "fertilizer_and_manure":  38000,
+                                  "seed_and_nursery":  12000,
+                                  "total_production_cost_per_acre":  175000
+                              }
+    },
+    {
+        "crop_id":  "rice_nadu",
+        "crop_name":  "Paddy (Nadu Irrigated)",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  2200,
+                                            "intermediate_zone":  1800,
+                                            "wet_zone":  1400
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  72000,
+                                  "land_preparation":  30000,
+                                  "crop_protection_chemicals":  16000,
+                                  "fertilizer_and_manure":  36000,
+                                  "seed_and_nursery":  11000,
+                                  "total_production_cost_per_acre":  165000
+                              }
+    },
+    {
+        "crop_id":  "cowpea",
+        "crop_name":  "Cowpea",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  650,
+                                            "intermediate_zone":  580,
+                                            "wet_zone":  420
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  58000,
+                                  "land_preparation":  22000,
+                                  "crop_protection_chemicals":  16000,
+                                  "fertilizer_and_manure":  18000,
+                                  "seed_and_nursery":  14000,
+                                  "total_production_cost_per_acre":  128000
+                              }
+    },
+    {
+        "crop_id":  "green_gram",
+        "crop_name":  "Green Gram",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  620,
+                                            "intermediate_zone":  550,
+                                            "wet_zone":  400
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  62000,
+                                  "land_preparation":  22000,
+                                  "crop_protection_chemicals":  16000,
+                                  "fertilizer_and_manure":  18000,
+                                  "seed_and_nursery":  15000,
+                                  "total_production_cost_per_acre":  133000
+                              }
+    },
+    {
+        "crop_id":  "black_gram",
+        "crop_name":  "Black Gram",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  580,
+                                            "intermediate_zone":  520,
+                                            "wet_zone":  380
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  58000,
+                                  "land_preparation":  21000,
+                                  "crop_protection_chemicals":  14000,
+                                  "fertilizer_and_manure":  16000,
+                                  "seed_and_nursery":  16000,
+                                  "total_production_cost_per_acre":  125000
+                              }
+    },
+    {
+        "crop_id":  "groundnut",
+        "crop_name":  "Groundnut",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  850,
+                                            "intermediate_zone":  750,
+                                            "wet_zone":  500
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  68000,
+                                  "land_preparation":  26000,
+                                  "crop_protection_chemicals":  14000,
+                                  "fertilizer_and_manure":  22000,
+                                  "seed_and_nursery":  28000,
+                                  "total_production_cost_per_acre":  158000
+                              }
+    },
+    {
+        "crop_id":  "finger_millet",
+        "crop_name":  "Finger Millet (Kurakkan)",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  800,
+                                            "intermediate_zone":  720,
+                                            "wet_zone":  550
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  52000,
+                                  "land_preparation":  20000,
+                                  "crop_protection_chemicals":  8000,
+                                  "fertilizer_and_manure":  15000,
+                                  "seed_and_nursery":  8000,
+                                  "total_production_cost_per_acre":  103000
+                              }
+    },
+    {
+        "crop_id":  "tomato",
+        "crop_name":  "Tomato",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  5500,
+                                            "intermediate_zone":  5000,
+                                            "wet_zone":  3500
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  145000,
+                                  "land_preparation":  40000,
+                                  "crop_protection_chemicals":  55000,
+                                  "fertilizer_and_manure":  65000,
+                                  "seed_and_nursery":  25000,
+                                  "total_production_cost_per_acre":  330000
+                              }
+    },
+    {
+        "crop_id":  "brinjal",
+        "crop_name":  "Brinjal",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  5200,
+                                            "intermediate_zone":  4800,
+                                            "wet_zone":  3600
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  136000,
+                                  "land_preparation":  38000,
+                                  "crop_protection_chemicals":  48000,
+                                  "fertilizer_and_manure":  58000,
+                                  "seed_and_nursery":  20000,
+                                  "total_production_cost_per_acre":  300000
+                              }
+    },
+    {
+        "crop_id":  "cabbage",
+        "crop_name":  "Cabbage",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  0,
+                                            "intermediate_zone":  7500,
+                                            "wet_zone":  8200
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  143000,
+                                  "land_preparation":  42000,
+                                  "crop_protection_chemicals":  50000,
+                                  "fertilizer_and_manure":  65000,
+                                  "seed_and_nursery":  30000,
+                                  "total_production_cost_per_acre":  330000
+                              }
+    },
+    {
+        "crop_id":  "carrot",
+        "crop_name":  "Carrot",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  0,
+                                            "intermediate_zone":  6200,
+                                            "wet_zone":  7000
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  150000,
+                                  "land_preparation":  45000,
+                                  "crop_protection_chemicals":  45000,
+                                  "fertilizer_and_manure":  70000,
+                                  "seed_and_nursery":  40000,
+                                  "total_production_cost_per_acre":  350000
+                              }
+    },
+    {
+        "crop_id":  "beans",
+        "crop_name":  "Beans",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  2600,
+                                            "intermediate_zone":  3200,
+                                            "wet_zone":  3600
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  139000,
+                                  "land_preparation":  36000,
+                                  "crop_protection_chemicals":  42000,
+                                  "fertilizer_and_manure":  55000,
+                                  "seed_and_nursery":  38000,
+                                  "total_production_cost_per_acre":  310000
+                              }
+    },
+    {
+        "crop_id":  "pumpkin",
+        "crop_name":  "Pumpkin",
+        "source":  "DOA Socio Economics and Planning Centre (SEPC) Cost of Cultivation Studies (2024/25)",
+        "benchmark_yield_kg_per_acre":  {
+                                            "dry_zone_irrigated":  5800,
+                                            "intermediate_zone":  5200,
+                                            "wet_zone":  3800
+                                        },
+        "cost_per_acre_lkr":  {
+                                  "hired_labor_and_harvesting":  68000,
+                                  "land_preparation":  26000,
+                                  "crop_protection_chemicals":  22000,
+                                  "fertilizer_and_manure":  35000,
+                                  "seed_and_nursery":  14000,
+                                  "total_production_cost_per_acre":  165000
+                              }
+    }
+]

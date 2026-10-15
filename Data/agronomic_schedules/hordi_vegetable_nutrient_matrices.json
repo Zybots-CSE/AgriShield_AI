@@ -1,0 +1,330 @@
+{
+  "source": "Department of Agriculture - Horticultural Crops Research & Development Institute (HORDI, Gannoruwa)",
+  "guidelines_reference": [
+    "Fertilizer Recommendations for Hybrid Vegetables Package 1",
+    "Recommendation for on-site fertilization through portable soil test kits"
+  ],
+  "vegetable_crops": [
+    {
+      "crop_id": "chili",
+      "name_en": "Chili / Capsicum",
+      "name_si": "මිරිස්",
+      "name_ta": "மிளகாய்",
+      "varieties": ["MI-1", "MI-2", "KA-2", "Arunalu", "Prarthana", "Waraniya"],
+      "total_nutrient_target_kg_per_ha": {
+        "N": 110,
+        "P2O5": 50,
+        "K2O": 65
+      },
+      "commercial_fertilizers_total_kg_ha": {
+        "urea": 230,
+        "tsp": 110,
+        "mop": 110
+      },
+      "split_applications": [
+        {
+          "stage": "basal",
+          "timing_weeks": 0,
+          "timing_en": "At transplanting / basal",
+          "urea_kg_ha": 65,
+          "tsp_kg_ha": 110,
+          "mop_kg_ha": 35
+        },
+        {
+          "stage": "top_dressing_1",
+          "timing_weeks": 4,
+          "timing_en": "4 Weeks after transplanting",
+          "urea_kg_ha": 65,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 25
+        },
+        {
+          "stage": "top_dressing_2",
+          "timing_weeks": 8,
+          "timing_en": "8 Weeks after transplanting",
+          "urea_kg_ha": 65,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 25
+        },
+        {
+          "stage": "top_dressing_3",
+          "timing_weeks": 12,
+          "timing_en": "12 Weeks after transplanting",
+          "urea_kg_ha": 35,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 25
+        }
+      ],
+      "organic_matter_tons_per_ha": 10.0
+    },
+    {
+      "crop_id": "tomato",
+      "name_en": "Tomato",
+      "name_si": "තක්කාලි",
+      "name_ta": "தக்காளி",
+      "varieties": ["Thilina", "Maheshi", "Rashmi", "Roma", "Marglobe"],
+      "total_nutrient_target_kg_per_ha": {
+        "N": 80,
+        "P2O5": 60,
+        "K2O": 75
+      },
+      "commercial_fertilizers_total_kg_ha": {
+        "urea": 175,
+        "tsp": 130,
+        "mop": 125
+      },
+      "split_applications": [
+        {
+          "stage": "basal",
+          "timing_weeks": 0,
+          "timing_en": "Basal (Transplanting)",
+          "urea_kg_ha": 55,
+          "tsp_kg_ha": 130,
+          "mop_kg_ha": 45
+        },
+        {
+          "stage": "top_dressing_1",
+          "timing_weeks": 3,
+          "timing_en": "3 Weeks after transplanting",
+          "urea_kg_ha": 60,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 40
+        },
+        {
+          "stage": "top_dressing_2",
+          "timing_weeks": 6,
+          "timing_en": "6 Weeks after transplanting (Flowering)",
+          "urea_kg_ha": 60,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 40
+        }
+      ],
+      "organic_matter_tons_per_ha": 10.0
+    },
+    {
+      "crop_id": "big_onion",
+      "name_en": "Big Onion",
+      "name_si": "ලොකු ලූණු",
+      "name_ta": "பெரிய வெங்காயம்",
+      "varieties": ["Dambulla Red", "Poornima", "Kalpitiya Selection"],
+      "total_nutrient_target_kg_per_ha": {
+        "N": 75,
+        "P2O5": 46,
+        "K2O": 50
+      },
+      "commercial_fertilizers_total_kg_ha": {
+        "urea": 165,
+        "tsp": 100,
+        "mop": 85
+      },
+      "split_applications": [
+        {
+          "stage": "basal",
+          "timing_weeks": 0,
+          "timing_en": "Basal",
+          "urea_kg_ha": 55,
+          "tsp_kg_ha": 100,
+          "mop_kg_ha": 45
+        },
+        {
+          "stage": "top_dressing_1",
+          "timing_weeks": 3,
+          "timing_en": "3 Weeks after transplanting",
+          "urea_kg_ha": 55,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 40
+        },
+        {
+          "stage": "top_dressing_2",
+          "timing_weeks": 6,
+          "timing_en": "6 Weeks after transplanting",
+          "urea_kg_ha": 55,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 0
+        }
+      ],
+      "organic_matter_tons_per_ha": 10.0
+    },
+    {
+      "crop_id": "brinjal",
+      "name_en": "Brinjal (Eggplant)",
+      "name_si": "වම්බටු",
+      "name_ta": "கத்தரிக்காய்",
+      "varieties": ["Padagoda", "Thinnaveli Purple", "SM 164", "Lena Iri"],
+      "total_nutrient_target_kg_per_ha": {
+        "N": 90,
+        "P2O5": 55,
+        "K2O": 60
+      },
+      "commercial_fertilizers_total_kg_ha": {
+        "urea": 195,
+        "tsp": 120,
+        "mop": 100
+      },
+      "split_applications": [
+        {
+          "stage": "basal",
+          "timing_weeks": 0,
+          "timing_en": "Basal",
+          "urea_kg_ha": 65,
+          "tsp_kg_ha": 120,
+          "mop_kg_ha": 40
+        },
+        {
+          "stage": "top_dressing_1",
+          "timing_weeks": 4,
+          "timing_en": "4 Weeks",
+          "urea_kg_ha": 65,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 30
+        },
+        {
+          "stage": "top_dressing_2",
+          "timing_weeks": 8,
+          "timing_en": "8 Weeks",
+          "urea_kg_ha": 65,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 30
+        }
+      ],
+      "organic_matter_tons_per_ha": 10.0
+    },
+    {
+      "crop_id": "cabbage",
+      "name_en": "Cabbage / Cauliflower",
+      "name_si": "ගෝවා",
+      "name_ta": "கோவா",
+      "varieties": ["K-K Cross", "Green Coronet", "Summer Green"],
+      "total_nutrient_target_kg_per_ha": {
+        "N": 110,
+        "P2O5": 65,
+        "K2O": 80
+      },
+      "commercial_fertilizers_total_kg_ha": {
+        "urea": 240,
+        "tsp": 140,
+        "mop": 135
+      },
+      "split_applications": [
+        {
+          "stage": "basal",
+          "timing_weeks": 0,
+          "timing_en": "Basal",
+          "urea_kg_ha": 80,
+          "tsp_kg_ha": 140,
+          "mop_kg_ha": 45
+        },
+        {
+          "stage": "top_dressing_1",
+          "timing_weeks": 3,
+          "timing_en": "3 Weeks",
+          "urea_kg_ha": 80,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 45
+        },
+        {
+          "stage": "top_dressing_2",
+          "timing_weeks": 6,
+          "timing_en": "6 Weeks",
+          "urea_kg_ha": 80,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 45
+        }
+      ],
+      "organic_matter_tons_per_ha": 15.0
+    },
+    {
+      "crop_id": "cucurbits",
+      "name_en": "Cucurbits (Cucumber, Bitter Gourd, Snake Gourd)",
+      "name_si": "කැකිරි / පිපිඤ්ඤා / කරවිල",
+      "name_ta": "வெள்ளரி / பாகற்காய்",
+      "varieties": ["Thinnaveli White", "MC 43", "TA 2", "Kalpitiya Hybrid"],
+      "total_nutrient_target_kg_per_ha": {
+        "N": 65,
+        "P2O5": 45,
+        "K2O": 50
+      },
+      "commercial_fertilizers_total_kg_ha": {
+        "urea": 140,
+        "tsp": 100,
+        "mop": 85
+      },
+      "split_applications": [
+        {
+          "stage": "basal",
+          "timing_weeks": 0,
+          "timing_en": "Basal",
+          "urea_kg_ha": 45,
+          "tsp_kg_ha": 100,
+          "mop_kg_ha": 35
+        },
+        {
+          "stage": "top_dressing_1",
+          "timing_weeks": 3,
+          "timing_en": "3 Weeks",
+          "urea_kg_ha": 50,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 25
+        },
+        {
+          "stage": "top_dressing_2",
+          "timing_weeks": 6,
+          "timing_en": "6 Weeks",
+          "urea_kg_ha": 45,
+          "tsp_kg_ha": 0,
+          "mop_kg_ha": 25
+        }
+      ],
+      "organic_matter_tons_per_ha": 10.0
+    }
+  ],
+  "soil_test_kit_calibration_matrix": {
+    "description": "DOA Extension calibration factors translating telemetry probe / soil test kit ratings into baseline fertilizer adjustments",
+    "phosphorus_calibration": [
+      {
+        "rating": "Very Low",
+        "olsen_p_ppm_range": "< 5.0",
+        "tsp_adjustment_pct": 125,
+        "recommendation_text": "Increase basal TSP by 25%"
+      },
+      {
+        "rating": "Low",
+        "olsen_p_ppm_range": "5.0 - 10.0",
+        "tsp_adjustment_pct": 100,
+        "recommendation_text": "Apply standard recommended TSP baseline"
+      },
+      {
+        "rating": "Medium",
+        "olsen_p_ppm_range": "10.0 - 20.0",
+        "tsp_adjustment_pct": 75,
+        "recommendation_text": "Reduce basal TSP by 25%"
+      },
+      {
+        "rating": "High",
+        "olsen_p_ppm_range": "> 20.0",
+        "tsp_adjustment_pct": 0,
+        "recommendation_text": "Omit basal TSP; soil reserves are sufficient"
+      }
+    ],
+    "potassium_calibration": [
+      {
+        "rating": "Low",
+        "exch_k_ppm_range": "< 60.0",
+        "mop_adjustment_pct": 125,
+        "recommendation_text": "Increase total MOP by 25%"
+      },
+      {
+        "rating": "Medium",
+        "exch_k_ppm_range": "60.0 - 120.0",
+        "mop_adjustment_pct": 100,
+        "recommendation_text": "Apply standard recommended MOP baseline"
+      },
+      {
+        "rating": "High",
+        "exch_k_ppm_range": "> 120.0",
+        "mop_adjustment_pct": 60,
+        "recommendation_text": "Reduce total MOP by 40%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3644 @@
+{
+  "DL1a": {
+    "zone_code": "DL1a",
+    "zone_name": "Dry Zone Low Country 1a",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "RBE & LHGsoils"
+    ],
+    "dominant_soil": "RBE & LHGsoils",
+    "terrains": [
+      "Rolling & undulating"
+    ],
+    "dominant_terrain": "Rolling & undulating",
+    "rainfall_expectancies": [
+      "> 1,100, Firest Inter Monsoon rains are more effective compared to DL1b"
+    ],
+    "dominant_rainfall": "> 1,100, Firest Inter Monsoon rains are more effective compared to DL1b",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Capsicum",
+      "Cassawa",
+      "Chilli",
+      "Cowpea",
+      "Cucurbits",
+      "Gerkin",
+      "Gingelly Pigenpea",
+      "Greangram",
+      "Groundnut",
+      "Kurakkan",
+      "Large Oniun",
+      "Large oniun",
+      "Maize",
+      "Okra",
+      "Pigenpea",
+      "Red Onion",
+      "Rice",
+      "Soyabean",
+      "Sweetpotato",
+      "aweetpotato",
+      "red Onion",
+      "tomato"
+    ],
+    "suitable_field_crops": [
+      "Capsicum",
+      "Chilli",
+      "Cowpea",
+      "Greengram",
+      "Groundnut",
+      "Rice",
+      "Soya bean",
+      "Soyabean"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Mango",
+      "Papaya"
+    ],
+    "suitable_perennials": [
+      "Cashuw",
+      "Coconut",
+      "Lime",
+      "Sugercane"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Brinjal",
+      "Capsicum",
+      "Cashuw",
+      "Cassawa",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Cucurbits",
+      "Gerkin",
+      "Gingelly Pigenpea",
+      "Greangram",
+      "Greengram",
+      "Groundnut",
+      "Kurakkan",
+      "Large Oniun",
+      "Large oniun",
+      "Lime",
+      "Maize",
+      "Mango",
+      "Okra",
+      "Papaya",
+      "Pigenpea",
+      "Red Onion",
+      "Rice",
+      "Soya bean",
+      "Soyabean",
+      "Sugercane",
+      "Sweetpotato",
+      "aweetpotato",
+      "red Onion",
+      "tomato"
+    ]
+  },
+  "DL1b": {
+    "zone_code": "DL1b",
+    "zone_name": "Dry Zone Low Country 1b",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 2,
+    "soil_types": [
+      "RBE & LHG"
+    ],
+    "dominant_soil": "RBE & LHG",
+    "terrains": [
+      "Undulating"
+    ],
+    "dominant_terrain": "Undulating",
+    "rainfall_expectancies": [
+      "> 900"
+    ],
+    "dominant_rainfall": "> 900",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Blackgram",
+      "Capsicum",
+      "Chilli",
+      "Cowpea",
+      "Gingelly",
+      "Greengram",
+      "Groundnut",
+      "Large onion",
+      "Pigeonpea",
+      "Red onion",
+      "Rice",
+      "Soya bean"
+    ],
+    "suitable_field_crops": [],
+    "suitable_fruits": [
+      "Banana",
+      "Grape",
+      "Mango",
+      "Papaya",
+      "Woodapple"
+    ],
+    "suitable_perennials": [
+      "Cashew",
+      "Coconut",
+      "Lime"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Blackgram",
+      "Capsicum",
+      "Cashew",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Gingelly",
+      "Grape",
+      "Greengram",
+      "Groundnut",
+      "Large onion",
+      "Lime",
+      "Mango",
+      "Papaya",
+      "Pigeonpea",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Woodapple"
+    ]
+  },
+  "DL1c": {
+    "zone_code": "DL1c",
+    "zone_name": "Dry Zone Low Country 1c",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "RBE & LHG soils"
+    ],
+    "dominant_soil": "RBE & LHG soils",
+    "terrains": [
+      "Undulating"
+    ],
+    "dominant_terrain": "Undulating",
+    "rainfall_expectancies": [
+      "> 900, NE Monsoon rains are more effective compared to DL1b"
+    ],
+    "dominant_rainfall": "> 900, NE Monsoon rains are more effective compared to DL1b",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Capsicum",
+      "Chilli",
+      "Cucurbits",
+      "Large onion",
+      "Red onion",
+      "Rice"
+    ],
+    "suitable_field_crops": [],
+    "suitable_fruits": [
+      "Banana",
+      "Mango"
+    ],
+    "suitable_perennials": [
+      "Cashew",
+      "Coconut",
+      "Lime"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Brinjal",
+      "Capsicum",
+      "Cashew",
+      "Chilli",
+      "Coconut",
+      "Cucurbits",
+      "Large onion",
+      "Lime",
+      "Mango",
+      "Red onion",
+      "Rice"
+    ]
+  },
+  "DL1d": {
+    "zone_code": "DL1d",
+    "zone_name": "Dry Zone Low Country 1d",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "RBE, Regosol & LHG soils"
+    ],
+    "dominant_soil": "RBE, Regosol & LHG soils",
+    "terrains": [
+      "Undulating & flat"
+    ],
+    "dominant_terrain": "Undulating & flat",
+    "rainfall_expectancies": [
+      "> 900, NE Monsoon and Firest Inter Monsoon rains are less effective compared to DL1c"
+    ],
+    "dominant_rainfall": "> 900, NE Monsoon and Firest Inter Monsoon rains are less effective compared to DL1c",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Beet",
+      "Blackgram",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Cassava",
+      "Chilli",
+      "Cowpea",
+      "Cucurbits",
+      "Greengram",
+      "Groundnut",
+      "Kurakkan",
+      "Large onion",
+      "Maize",
+      "Me",
+      "Okra",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Sweetpotato"
+    ],
+    "suitable_field_crops": [],
+    "suitable_fruits": [
+      "Banana",
+      "Grape",
+      "Mango",
+      "Orange"
+    ],
+    "suitable_perennials": [
+      "Breadfruit",
+      "Coconut",
+      "Lime",
+      "Murunga",
+      "Palmyrah"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Beet",
+      "Blackgram",
+      "Breadfruit",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Cassava",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Cucurbits",
+      "Grape",
+      "Greengram",
+      "Groundnut",
+      "Kurakkan",
+      "Large onion",
+      "Lime",
+      "Maize",
+      "Mango",
+      "Me",
+      "Murunga",
+      "Okra",
+      "Orange",
+      "Palmyrah",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Sweetpotato"
+    ]
+  },
+  "DL1e": {
+    "zone_code": "DL1e",
+    "zone_name": "Dry Zone Low Country 1e",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "RBE & LHG soils"
+    ],
+    "dominant_soil": "RBE & LHG soils",
+    "terrains": [
+      "Undulating"
+    ],
+    "dominant_terrain": "Undulating",
+    "rainfall_expectancies": [
+      "> 900, Second Inter Monsoon rains are more effective compared to DL1d"
+    ],
+    "dominant_rainfall": "> 900, Second Inter Monsoon rains are more effective compared to DL1d",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Blackgram",
+      "Brinjal",
+      "Chilli",
+      "Cowpea",
+      "Cucurbits",
+      "Greengram",
+      "Groundnut",
+      "Large onion",
+      "Okra",
+      "Red onion",
+      "Rice"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Mango",
+      "Orange"
+    ],
+    "suitable_perennials": [
+      "Cashew",
+      "Coconut",
+      "Lime",
+      "Palmyrah"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Blackgram",
+      "Brinjal",
+      "Cashew",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Cucurbits",
+      "Greengram",
+      "Groundnut",
+      "Large onion",
+      "Lime",
+      "Mango",
+      "Okra",
+      "Orange",
+      "Palmyrah",
+      "Red onion",
+      "Rice"
+    ]
+  },
+  "DL1f": {
+    "zone_code": "DL1f",
+    "zone_name": "Dry Zone Low Country 1f",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "RBE, LHG & Grumusol"
+    ],
+    "dominant_soil": "RBE, LHG & Grumusol",
+    "terrains": [
+      "Undulating"
+    ],
+    "dominant_terrain": "Undulating",
+    "rainfall_expectancies": [
+      "> 800, NE Monsoon rains are less effective compared to compared other DL1 regions"
+    ],
+    "dominant_rainfall": "> 800, NE Monsoon rains are less effective compared to compared other DL1 regions",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Beet",
+      "Blackgram",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Cassava",
+      "Chilli",
+      "Cowpea",
+      "Cucurbits",
+      "Greengram",
+      "Groundnut",
+      "Kurakkan",
+      "Large onion",
+      "Maize",
+      "Me",
+      "Mustard",
+      "Okra",
+      "Pigeonpea",
+      "Red onion",
+      "Rice",
+      "Tomato"
+    ],
+    "suitable_field_crops": [
+      "Cowpea",
+      "Greengram",
+      "Groundnut",
+      "Soya bean"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Mango",
+      "Orange"
+    ],
+    "suitable_perennials": [
+      "Cashew",
+      "Coconut",
+      "Lime",
+      "Palmyrah"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Beet",
+      "Blackgram",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Cashew",
+      "Cassava",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Cucurbits",
+      "Greengram",
+      "Groundnut",
+      "Kurakkan",
+      "Large onion",
+      "Lime",
+      "Maize",
+      "Mango",
+      "Me",
+      "Mustard",
+      "Okra",
+      "Orange",
+      "Palmyrah",
+      "Pigeonpea",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Tomato"
+    ]
+  },
+  "DL2&DL3": {
+    "zone_code": "DL2&DL3",
+    "zone_name": "Dry Zone Low Country 2 & 3 Transition",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "RYL & Regosol"
+    ],
+    "dominant_soil": "RYL & Regosol",
+    "terrains": [
+      "Flat & slightly undulating"
+    ],
+    "dominant_terrain": "Flat & slightly undulating",
+    "rainfall_expectancies": [
+      "> 800"
+    ],
+    "dominant_rainfall": "> 800",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Bushsitao",
+      "Carrot",
+      "Cassava",
+      "Chilli",
+      "Cucurbits",
+      "Diascoreas",
+      "Elephant-foot yam",
+      "Greengram",
+      "Kurakkan",
+      "Large onion",
+      "Me",
+      "Okra",
+      "Red onion",
+      "Thampala",
+      "Tomato"
+    ],
+    "suitable_field_crops": [
+      "Cowpea",
+      "Gingelly",
+      "Greengram",
+      "Rice",
+      "Sun hemp"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Mango"
+    ],
+    "suitable_perennials": [
+      "Cashew",
+      "Coconut",
+      "Lime"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Bushsitao",
+      "Carrot",
+      "Cashew",
+      "Cassava",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Cucurbits",
+      "Diascoreas",
+      "Elephant-foot yam",
+      "Gingelly",
+      "Greengram",
+      "Kurakkan",
+      "Large onion",
+      "Lime",
+      "Mango",
+      "Me",
+      "Okra",
+      "Red onion",
+      "Rice",
+      "Sun hemp",
+      "Thampala",
+      "Tomato"
+    ]
+  },
+  "DL2a": {
+    "zone_code": "DL2a",
+    "zone_name": "Dry Zone Low Country 2a",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "NCB, RBE , LHG & Old alluvium"
+    ],
+    "dominant_soil": "NCB, RBE , LHG & Old alluvium",
+    "terrains": [
+      "Undulating"
+    ],
+    "dominant_terrain": "Undulating",
+    "rainfall_expectancies": [
+      ">1300, Second Inter Monsoon rains are more effective compared to DL1d"
+    ],
+    "dominant_rainfall": ">1300, Second Inter Monsoon rains are more effective compared to DL1d",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Blackgram",
+      "Brinjal",
+      "Cassava",
+      "Chilli",
+      "Cowpea",
+      "Cucumber",
+      "Greengram",
+      "Groundnut",
+      "Kurakkan",
+      "Maize",
+      "Okra",
+      "Rice",
+      "Sugarcane"
+    ],
+    "suitable_field_crops": [
+      "Rice",
+      "Sugarcane"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Mango"
+    ],
+    "suitable_perennials": [
+      "Cocuut"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Blackgram",
+      "Brinjal",
+      "Cassava",
+      "Chilli",
+      "Cocuut",
+      "Cowpea",
+      "Cucumber",
+      "Greengram",
+      "Groundnut",
+      "Kurakkan",
+      "Maize",
+      "Mango",
+      "Okra",
+      "Rice",
+      "Sugarcane"
+    ]
+  },
+  "DL2b": {
+    "zone_code": "DL2b",
+    "zone_name": "Dry Zone Low Country 2b",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 3,
+    "soil_types": [
+      "NCB, RBE, Soils on old alluvium, LHG, Solodized- Solonetz & Regosol"
+    ],
+    "dominant_soil": "NCB, RBE, Soils on old alluvium, LHG, Solodized- Solonetz & Regosol",
+    "terrains": [
+      "Undulating & flat"
+    ],
+    "dominant_terrain": "Undulating & flat",
+    "rainfall_expectancies": [
+      "> 1,100"
+    ],
+    "dominant_rainfall": "> 1,100",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Capsicum",
+      "Chilli",
+      "Cucurbits",
+      "Gingelly",
+      "Okra",
+      "Red onion",
+      "Sugercane",
+      "Tomato"
+    ],
+    "suitable_field_crops": [],
+    "suitable_fruits": [
+      "Lime",
+      "Mango",
+      "Orange"
+    ],
+    "suitable_perennials": [
+      "Cashew"
+    ],
+    "all_suitable_crops": [
+      "Brinjal",
+      "Capsicum",
+      "Cashew",
+      "Chilli",
+      "Cucurbits",
+      "Gingelly",
+      "Lime",
+      "Mango",
+      "Okra",
+      "Orange",
+      "Red onion",
+      "Sugercane",
+      "Tomato"
+    ]
+  },
+  "DL3": {
+    "zone_code": "DL3",
+    "zone_name": "Dry Zone Low Country 3",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 15,
+    "soil_types": [
+      "RYL & Regosoll"
+    ],
+    "dominant_soil": "RYL & Regosoll",
+    "terrains": [
+      "Flat & slightly undulating"
+    ],
+    "dominant_terrain": "Flat & slightly undulating",
+    "rainfall_expectancies": [
+      "> 800"
+    ],
+    "dominant_rainfall": "> 800",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Bushsitao",
+      "Capsicum",
+      "Carrot",
+      "Cassava",
+      "Chilli",
+      "Cucurbits",
+      "Diascoreas",
+      "Elephant-foot yam",
+      "Greengram",
+      "Kurakkan",
+      "Large onion",
+      "Leafy-vegetables",
+      "Me",
+      "Okra",
+      "Red onion",
+      "Thampala",
+      "Tomato"
+    ],
+    "suitable_field_crops": [
+      "Cowpea",
+      "Gingelly",
+      "Greengram",
+      "Rice",
+      "Sun hemp"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Cashew",
+      "Grape",
+      "Lime",
+      "Mango",
+      "Orange",
+      "Papaya"
+    ],
+    "suitable_perennials": [
+      "Cashew",
+      "Coconut",
+      "Murunga",
+      "Palmyrah"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Bushsitao",
+      "Capsicum",
+      "Carrot",
+      "Cashew",
+      "Cassava",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Cucurbits",
+      "Diascoreas",
+      "Elephant-foot yam",
+      "Gingelly",
+      "Grape",
+      "Greengram",
+      "Kurakkan",
+      "Large onion",
+      "Leafy-vegetables",
+      "Lime",
+      "Mango",
+      "Me",
+      "Murunga",
+      "Okra",
+      "Orange",
+      "Palmyrah",
+      "Papaya",
+      "Red onion",
+      "Rice",
+      "Sun hemp",
+      "Thampala",
+      "Tomato"
+    ]
+  },
+  "DL3&DL4": {
+    "zone_code": "DL3&DL4",
+    "zone_name": "Dry Zone Low Country 3 & 4 Transition",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 11,
+    "soil_types": [
+      "RYL & Regosol, Solodized- Solonetz, Solonchaks, & Grumusol"
+    ],
+    "dominant_soil": "RYL & Regosol, Solodized- Solonetz, Solonchaks, & Grumusol",
+    "terrains": [
+      "Flat & slightly undulating"
+    ],
+    "dominant_terrain": "Flat & slightly undulating",
+    "rainfall_expectancies": [
+      "> 800"
+    ],
+    "dominant_rainfall": "> 800",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Carrot",
+      "Cassava",
+      "Cauliflower",
+      "Chilli",
+      "Cowpea",
+      "Cucurbits",
+      "Greengram",
+      "Groundnut",
+      "Kurkkan",
+      "Large onion",
+      "Me",
+      "Okra",
+      "Potato",
+      "Red onion",
+      "Sweetpotato",
+      "Thanahal",
+      "Tomato",
+      "Yams"
+    ],
+    "suitable_field_crops": [
+      "Cowpea",
+      "Gingelly",
+      "Greengram",
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Grape",
+      "Mango",
+      "Orange"
+    ],
+    "suitable_perennials": [
+      "Breadfruit",
+      "Coconut",
+      "Lime",
+      "Murunga",
+      "Palmyrah"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Bean",
+      "Beet",
+      "Breadfruit",
+      "Brinjal",
+      "Carrot",
+      "Cassava",
+      "Cauliflower",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Cucurbits",
+      "Gingelly",
+      "Grape",
+      "Greengram",
+      "Groundnut",
+      "Kurkkan",
+      "Large onion",
+      "Lime",
+      "Mango",
+      "Me",
+      "Murunga",
+      "Okra",
+      "Orange",
+      "Palmyrah",
+      "Potato",
+      "Red onion",
+      "Rice",
+      "Sweetpotato",
+      "Thanahal",
+      "Tomato",
+      "Yams"
+    ]
+  },
+  "DL4": {
+    "zone_code": "DL4",
+    "zone_name": "Dry Zone Low Country 4",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 18,
+    "soil_types": [
+      "Solodized- Solonetz, Solonchaks, & Grumusol"
+    ],
+    "dominant_soil": "Solodized- Solonetz, Solonchaks, & Grumusol",
+    "terrains": [
+      "Flat"
+    ],
+    "dominant_terrain": "Flat",
+    "rainfall_expectancies": [
+      "> 750"
+    ],
+    "dominant_rainfall": "> 750",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Carrot",
+      "Cassava",
+      "Cauliflower",
+      "Chilli",
+      "Cowpea",
+      "Cucurbits",
+      "Greengram",
+      "Groundnut",
+      "Kurkkan",
+      "Large onion",
+      "Me",
+      "Okra",
+      "Potato",
+      "Red onion",
+      "Sweetpotato",
+      "Thanahal",
+      "Tomato",
+      "Yams"
+    ],
+    "suitable_field_crops": [
+      "Cowpea",
+      "Gingelly",
+      "Greengram",
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Grape",
+      "Mango",
+      "Orange"
+    ],
+    "suitable_perennials": [
+      "Breadfruit",
+      "Coconut",
+      "Lime",
+      "Murunga",
+      "Palmyrah"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Bean",
+      "Beet",
+      "Breadfruit",
+      "Brinjal",
+      "Carrot",
+      "Cassava",
+      "Cauliflower",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Cucurbits",
+      "Gingelly",
+      "Grape",
+      "Greengram",
+      "Groundnut",
+      "Kurkkan",
+      "Large onion",
+      "Lime",
+      "Mango",
+      "Me",
+      "Murunga",
+      "Okra",
+      "Orange",
+      "Palmyrah",
+      "Potato",
+      "Red onion",
+      "Rice",
+      "Sweetpotato",
+      "Thanahal",
+      "Tomato",
+      "Yams"
+    ]
+  },
+  "DL5": {
+    "zone_code": "DL5",
+    "zone_name": "Dry Zone Low Country 5",
+    "climatic_zone": "Dry Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "RBE with high amount of gravel in sub-soil, LHG & Solodized-Solonetz"
+    ],
+    "dominant_soil": "RBE with high amount of gravel in sub-soil, LHG & Solodized-Solonetz",
+    "terrains": [
+      "Undulating & flat"
+    ],
+    "dominant_terrain": "Undulating & flat",
+    "rainfall_expectancies": [
+      "> 650"
+    ],
+    "dominant_rainfall": "> 650",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [],
+    "suitable_field_crops": [],
+    "suitable_fruits": [],
+    "suitable_perennials": [],
+    "all_suitable_crops": []
+  },
+  "IL1a": {
+    "zone_code": "IL1a",
+    "zone_name": "Intermediate Zone Low Country 1a",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 2,
+    "soil_types": [
+      "RYP with strongly mottled sub-soils, RYP, RBL & Regosol"
+    ],
+    "dominant_soil": "RYP with strongly mottled sub-soils, RYP, RBL & Regosol",
+    "terrains": [
+      "Rolling, undulating & flat"
+    ],
+    "dominant_terrain": "Rolling, undulating & flat",
+    "rainfall_expectancies": [
+      "> 1,400, Firest Inter Monsoon and Second Inter Monsoon rains are more effective compared to IL1b"
+    ],
+    "dominant_rainfall": "> 1,400, Firest Inter Monsoon and Second Inter Monsoon rains are more effective compared to IL1b",
+    "erosion_classes": [
+      "Medium"
+    ],
+    "suitable_cash_crops": [
+      "Blackgram",
+      "Brinjal",
+      "Butternut",
+      "Capsicum",
+      "Cassava",
+      "Chilli",
+      "Cowpea",
+      "Cucurbits",
+      "Gherkin",
+      "Greengram",
+      "Groundnut",
+      "Large onion",
+      "Maize",
+      "Potato",
+      "Red onion"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Castor",
+      "Grape",
+      "Lime",
+      "Mango",
+      "Orange",
+      "Papaya"
+    ],
+    "suitable_perennials": [
+      "Cashew",
+      "Coconut",
+      "Lime"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Blackgram",
+      "Brinjal",
+      "Butternut",
+      "Capsicum",
+      "Cashew",
+      "Cassava",
+      "Castor",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Cucurbits",
+      "Gherkin",
+      "Grape",
+      "Greengram",
+      "Groundnut",
+      "Large onion",
+      "Lime",
+      "Maize",
+      "Mango",
+      "Orange",
+      "Papaya",
+      "Potato",
+      "Red onion",
+      "Rice"
+    ]
+  },
+  "IL1b": {
+    "zone_code": "IL1b",
+    "zone_name": "Intermediate Zone Low Country 1b",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 3,
+    "soil_types": [
+      "RYP, RBL, NCB, RBE, Regosol & LHG soils"
+    ],
+    "dominant_soil": "RYP, RBL, NCB, RBE, Regosol & LHG soils",
+    "terrains": [
+      "Rolling, undulating & flat"
+    ],
+    "dominant_terrain": "Rolling, undulating & flat",
+    "rainfall_expectancies": [
+      "> 1,100"
+    ],
+    "dominant_rainfall": "> 1,100",
+    "erosion_classes": [
+      "Medium"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Capsicum",
+      "Cowpea",
+      "Cucurbit",
+      "Cucurbits",
+      "Gherkin",
+      "Ginger",
+      "Green chilli",
+      "Greengram",
+      "Groundnut",
+      "Innala",
+      "Kiri-ala",
+      "Me",
+      "Okra",
+      "Rice",
+      "Sweetpotato",
+      "Turmeric",
+      "Wel-ala"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Lemonime",
+      "Mango",
+      "Passion-fruit",
+      "Pineapple"
+    ],
+    "suitable_perennials": [
+      "Coconut"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Brinjal",
+      "Capsicum",
+      "Coconut",
+      "Cowpea",
+      "Cucurbit",
+      "Cucurbits",
+      "Gherkin",
+      "Ginger",
+      "Green chilli",
+      "Greengram",
+      "Groundnut",
+      "Innala",
+      "Kiri-ala",
+      "Lemonime",
+      "Mango",
+      "Me",
+      "Okra",
+      "Passion-fruit",
+      "Pineapple",
+      "Rice",
+      "Sweetpotato",
+      "Turmeric",
+      "Wel-ala"
+    ]
+  },
+  "IL1c": {
+    "zone_code": "IL1c",
+    "zone_name": "Intermediate Zone Low Country 1c",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 2,
+    "soil_types": [
+      "RBL, IBL, RBE & LHG"
+    ],
+    "dominant_soil": "RBL, IBL, RBE & LHG",
+    "terrains": [
+      "Rolling, undulating & flat"
+    ],
+    "dominant_terrain": "Rolling, undulating & flat",
+    "rainfall_expectancies": [
+      "> 1,300"
+    ],
+    "dominant_rainfall": "> 1,300",
+    "erosion_classes": [
+      "Medium"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Capsicum",
+      "Chilli",
+      "Cowpea",
+      "Cucurbit",
+      "Gingelly",
+      "Greangram",
+      "Greengram",
+      "Groundnut",
+      "Large onion",
+      "Maize",
+      "Red onion",
+      "Red oniun",
+      "Rice",
+      "Sweetpotato",
+      "Tomato"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Orange"
+    ],
+    "suitable_perennials": [
+      "Cocoa",
+      "Cocunut",
+      "Coffee",
+      "Lime",
+      "Rubber"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Brinjal",
+      "Capsicum",
+      "Chilli",
+      "Cocoa",
+      "Cocunut",
+      "Coffee",
+      "Cowpea",
+      "Cucurbit",
+      "Gingelly",
+      "Greangram",
+      "Greengram",
+      "Groundnut",
+      "Large onion",
+      "Lime",
+      "Maize",
+      "Orange",
+      "Red onion",
+      "Red oniun",
+      "Rice",
+      "Rubber",
+      "Sweetpotato",
+      "Tomato"
+    ]
+  },
+  "IL2": {
+    "zone_code": "IL2",
+    "zone_name": "Intermediate Zone Low Country 2",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "RBE, RBL, IBL & LHG soil"
+    ],
+    "dominant_soil": "RBE, RBL, IBL & LHG soil",
+    "terrains": [
+      "Rolling, hilly & undulating"
+    ],
+    "dominant_terrain": "Rolling, hilly & undulating",
+    "rainfall_expectancies": [
+      "> 1,600"
+    ],
+    "dominant_rainfall": "> 1,600",
+    "erosion_classes": [
+      "Medium"
+    ],
+    "suitable_cash_crops": [
+      "Blackgram",
+      "Brinjal",
+      "Capsicum",
+      "Cassava",
+      "Chilli",
+      "Cowpea",
+      "Cucurbits",
+      "Gherkin",
+      "Greengram",
+      "Large onion",
+      "Maize",
+      "Pigeonpea",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Sweetpotato"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Grape",
+      "Mango",
+      "Orange"
+    ],
+    "suitable_perennials": [
+      "Cashew",
+      "Coconut",
+      "Lime",
+      "Orange"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Blackgram",
+      "Brinjal",
+      "Capsicum",
+      "Cashew",
+      "Cassava",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Cucurbits",
+      "Gherkin",
+      "Grape",
+      "Greengram",
+      "Large onion",
+      "Lime",
+      "Maize",
+      "Mango",
+      "Orange",
+      "Pigeonpea",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Sweetpotato"
+    ]
+  },
+  "IL3": {
+    "zone_code": "IL3",
+    "zone_name": "Intermediate Zone Low Country 3",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "RBE, NCB & LHG soils"
+    ],
+    "dominant_soil": "RBE, NCB & LHG soils",
+    "terrains": [
+      "Undulating"
+    ],
+    "dominant_terrain": "Undulating",
+    "rainfall_expectancies": [
+      "> 1,100"
+    ],
+    "dominant_rainfall": "> 1,100",
+    "erosion_classes": [
+      "Medium"
+    ],
+    "suitable_cash_crops": [
+      "Beet",
+      "Blackgram",
+      "Brinjal",
+      "Chilli",
+      "Cowpea",
+      "Cowper",
+      "Cucurbits",
+      "Greengram",
+      "Innala",
+      "Kurakkan",
+      "Large onion",
+      "Leafy-vegetables",
+      "Maize",
+      "Okra",
+      "Red onion",
+      "Rice"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Mango",
+      "Papaya"
+    ],
+    "suitable_perennials": [
+      "Cashew",
+      "Coconut",
+      "Lime"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Beet",
+      "Blackgram",
+      "Brinjal",
+      "Cashew",
+      "Chilli",
+      "Coconut",
+      "Cowpea",
+      "Cowper",
+      "Cucurbits",
+      "Greengram",
+      "Innala",
+      "Kurakkan",
+      "Large onion",
+      "Leafy-vegetables",
+      "Lime",
+      "Maize",
+      "Mango",
+      "Okra",
+      "Papaya",
+      "Red onion",
+      "Rice"
+    ]
+  },
+  "IM1a": {
+    "zone_code": "IM1a",
+    "zone_name": "Intermediate Zone Mid Country 1a",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 2,
+    "soil_types": [
+      "Reddish Brown Latosolic soils, Red Yellow Podzolic soil , Immeture Brown Loams & Low Hhmic Gley soils"
+    ],
+    "dominant_soil": "Reddish Brown Latosolic soils, Red Yellow Podzolic soil , Immeture Brown Loams & Low Hhmic Gley soils",
+    "terrains": [
+      "Very steep & hilly"
+    ],
+    "dominant_terrain": "Very steep & hilly",
+    "rainfall_expectancies": [
+      "> 2,000, Rains during North East Monsoon s and South West Monsoon s periods are more effective compared IM1b"
+    ],
+    "dominant_rainfall": "> 2,000, Rains during North East Monsoon s and South West Monsoon s periods are more effective compared IM1b",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Chilli",
+      "Cowpea",
+      "Cucurbit",
+      "Cucurbits",
+      "Gingelly",
+      "Greengram",
+      "Kollu",
+      "Kurakkan",
+      "Large onion",
+      "Maize",
+      "Me",
+      "Red onion",
+      "Soya bean",
+      "Spring-onion",
+      "Sweet-potato",
+      "Sweetpotato"
+    ],
+    "suitable_field_crops": [
+      "Chilli",
+      "Cowpea",
+      "Green gram",
+      "Rice",
+      "Soya bean",
+      "Spring-onion"
+    ],
+    "suitable_fruits": [
+      "Cocoa",
+      "Lime",
+      "Mango",
+      "Papaw",
+      "Passion-fruit",
+      "Sugarcane"
+    ],
+    "suitable_perennials": [
+      "Coffee",
+      "Pepper"
+    ],
+    "all_suitable_crops": [
+      "Brinjal",
+      "Chilli",
+      "Cocoa",
+      "Coffee",
+      "Cowpea",
+      "Cucurbit",
+      "Cucurbits",
+      "Gingelly",
+      "Green gram",
+      "Greengram",
+      "Kollu",
+      "Kurakkan",
+      "Large onion",
+      "Lime",
+      "Maize",
+      "Mango",
+      "Me",
+      "Papaw",
+      "Passion-fruit",
+      "Pepper",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Spring-onion",
+      "Sugarcane",
+      "Sweet-potato",
+      "Sweetpotato"
+    ]
+  },
+  "IM1b": {
+    "zone_code": "IM1b",
+    "zone_name": "Intermediate Zone Mid Country 1b",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Reddish Brown Earths, Reddish Brown Latosolic soil , Red Yellow Podzolic soils & Low Hhmic Gley soils"
+    ],
+    "dominant_soil": "Reddish Brown Earths, Reddish Brown Latosolic soil , Red Yellow Podzolic soils & Low Hhmic Gley soils",
+    "terrains": [
+      "Hilly, rolling & undulating"
+    ],
+    "dominant_terrain": "Hilly, rolling & undulating",
+    "rainfall_expectancies": [
+      "> 2,000, Second Inter Monsoon s & North Eest Monsoon s rains are more effective compared IM1c"
+    ],
+    "dominant_rainfall": "> 2,000, Second Inter Monsoon s & North Eest Monsoon s rains are more effective compared IM1c",
+    "erosion_classes": [
+      "Medium"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Brinjal",
+      "Bushsitao",
+      "Capsicum",
+      "Chilli",
+      "Cowpea",
+      "Cucubits",
+      "Cucurbits",
+      "Greengram",
+      "Large onion",
+      "Maize",
+      "Okra",
+      "Red onion",
+      "Rice",
+      "Soya bean"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Lemon",
+      "Mango"
+    ],
+    "suitable_perennials": [
+      "Murunga"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Bean",
+      "Brinjal",
+      "Bushsitao",
+      "Capsicum",
+      "Chilli",
+      "Cowpea",
+      "Cucubits",
+      "Cucurbits",
+      "Greengram",
+      "Large onion",
+      "Lemon",
+      "Maize",
+      "Mango",
+      "Murunga",
+      "Okra",
+      "Red onion",
+      "Rice",
+      "Soya bean"
+    ]
+  },
+  "IM1c": {
+    "zone_code": "IM1c",
+    "zone_name": "Intermediate Zone Mid Country 1c",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "RBL, IBL & Lithosol"
+    ],
+    "dominant_soil": "RBL, IBL & Lithosol",
+    "terrains": [
+      "Very steep, hilly & rolling"
+    ],
+    "dominant_terrain": "Very steep, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 2,000, Second Inter Monsoon and NE Monsoon rains are less effective compared to IM1b. Rain shadow area of the SW Monsoon"
+    ],
+    "dominant_rainfall": "> 2,000, Second Inter Monsoon and NE Monsoon rains are less effective compared to IM1b. Rain shadow area of the SW Monsoon",
+    "erosion_classes": [
+      "Low"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Brinjal",
+      "Capsicum",
+      "Chilli",
+      "Cowpea",
+      "Cucurbits",
+      "Gingelly",
+      "Greengram",
+      "Kollu",
+      "Large onion",
+      "Maize",
+      "Okra",
+      "Red onion",
+      "Soya bean",
+      "Spring-onion",
+      "Sweetpotato"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Lemonime",
+      "Mango"
+    ],
+    "suitable_perennials": [
+      "Murunga"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Bean",
+      "Brinjal",
+      "Capsicum",
+      "Chilli",
+      "Cowpea",
+      "Cucurbits",
+      "Gingelly",
+      "Greengram",
+      "Kollu",
+      "Large onion",
+      "Lemonime",
+      "Maize",
+      "Mango",
+      "Murunga",
+      "Okra",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Spring-onion",
+      "Sweetpotato"
+    ]
+  },
+  "IM2a": {
+    "zone_code": "IM2a",
+    "zone_name": "Intermediate Zone Mid Country 2a",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 3,
+    "soil_types": [
+      "RBL soils & RYP soils"
+    ],
+    "dominant_soil": "RBL soils & RYP soils",
+    "terrains": [
+      "Steep, hilly & rolling"
+    ],
+    "dominant_terrain": "Steep, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 1,800 SW Monsoon rains are more effective compared to IM2b,"
+    ],
+    "dominant_rainfall": "> 1,800 SW Monsoon rains are more effective compared to IM2b,",
+    "erosion_classes": [
+      "Medium"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Chilli",
+      "Cowpea",
+      "Cucerbits",
+      "Cucurbits",
+      "Gingelly",
+      "Greangram",
+      "Greangream",
+      "Greengram",
+      "Kollu",
+      "Kurakkan",
+      "Large onion",
+      "Maize",
+      "Me",
+      "Okra",
+      "Red Oniun",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Soyabean",
+      "Sweetpotato"
+    ],
+    "suitable_field_crops": [
+      "Chilli",
+      "Cowpea",
+      "Grean Gram",
+      "Rice",
+      "Soyabean",
+      "Spring-Onion"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Mango",
+      "Papaya",
+      "Passion Fruit"
+    ],
+    "suitable_perennials": [
+      "Cocoa",
+      "Coffee",
+      "Lime",
+      "Pepper",
+      "Sugercane",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Brinjal",
+      "Chilli",
+      "Cocoa",
+      "Coffee",
+      "Cowpea",
+      "Cucerbits",
+      "Cucurbits",
+      "Gingelly",
+      "Grean Gram",
+      "Greangram",
+      "Greangream",
+      "Greengram",
+      "Kollu",
+      "Kurakkan",
+      "Large onion",
+      "Lime",
+      "Maize",
+      "Mango",
+      "Me",
+      "Okra",
+      "Papaya",
+      "Passion Fruit",
+      "Pepper",
+      "Red Oniun",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Soyabean",
+      "Spring-Onion",
+      "Sugercane",
+      "Sweetpotato",
+      "Tea"
+    ]
+  },
+  "IM2b": {
+    "zone_code": "IM2b",
+    "zone_name": "Intermediate Zone Mid Country 2b",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 3,
+    "soil_types": [
+      "RBL, IBL, RYP & LHG soils"
+    ],
+    "dominant_soil": "RBL, IBL, RYP & LHG soils",
+    "terrains": [
+      "Very steep, hilly & rolling"
+    ],
+    "dominant_terrain": "Very steep, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 1,600"
+    ],
+    "dominant_rainfall": "> 1,600",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Chilli",
+      "Cowpea",
+      "Cucurbits",
+      "Gingelly",
+      "Greengram",
+      "Kollu",
+      "Kurakkan",
+      "Large onion",
+      "Maize",
+      "Me",
+      "Okra",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Spring-onion",
+      "Sweetpotato"
+    ],
+    "suitable_field_crops": [
+      "Chilli",
+      "Cowpea",
+      "Greengram",
+      "Rice",
+      "Soya bean",
+      "Spring-onion"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Cocoa",
+      "Lime",
+      "Mango",
+      "Papaya",
+      "Passion-fruit"
+    ],
+    "suitable_perennials": [
+      "Coffee",
+      "Pepper",
+      "Sugarcane",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Brinjal",
+      "Chilli",
+      "Cocoa",
+      "Coffee",
+      "Cowpea",
+      "Cucurbits",
+      "Gingelly",
+      "Greengram",
+      "Kollu",
+      "Kurakkan",
+      "Large onion",
+      "Lime",
+      "Maize",
+      "Mango",
+      "Me",
+      "Okra",
+      "Papaya",
+      "Passion-fruit",
+      "Pepper",
+      "Red onion",
+      "Rice",
+      "Soya bean",
+      "Spring-onion",
+      "Sugarcane",
+      "Sweetpotato",
+      "Tea"
+    ]
+  },
+  "IM3a": {
+    "zone_code": "IM3a",
+    "zone_name": "Intermediate Zone Mid Country 3a",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "IBL, RBL & LHG soils"
+    ],
+    "dominant_soil": "IBL, RBL & LHG soils",
+    "terrains": [
+      "Hilly, rolling & steep"
+    ],
+    "dominant_terrain": "Hilly, rolling & steep",
+    "rainfall_expectancies": [
+      "> 1,400, SW Monsoon rains are more effective compared to IM3b"
+    ],
+    "dominant_rainfall": "> 1,400, SW Monsoon rains are more effective compared to IM3b",
+    "erosion_classes": [
+      "Medium"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Bushitao",
+      "Cabbage",
+      "Capsicum",
+      "Cucurbits",
+      "Green chilli",
+      "Large onion",
+      "Me",
+      "Okra",
+      "Rice",
+      "Spring onion",
+      "Tomato"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Avocado",
+      "Banana",
+      "Lime",
+      "Papaya"
+    ],
+    "suitable_perennials": [
+      "Cocoa",
+      "Coconut",
+      "Coffee",
+      "Pepper"
+    ],
+    "all_suitable_crops": [
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Bushitao",
+      "Cabbage",
+      "Capsicum",
+      "Cocoa",
+      "Coconut",
+      "Coffee",
+      "Cucurbits",
+      "Green chilli",
+      "Large onion",
+      "Lime",
+      "Me",
+      "Okra",
+      "Papaya",
+      "Pepper",
+      "Rice",
+      "Spring onion",
+      "Tomato"
+    ]
+  },
+  "IM3b": {
+    "zone_code": "IM3b",
+    "zone_name": "Intermediate Zone Mid Country 3b",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Reddish Brown Latosol, Redish Brown Earth & Low Humic Gley"
+    ],
+    "dominant_soil": "Reddish Brown Latosol, Redish Brown Earth & Low Humic Gley",
+    "terrains": [
+      "Rolling & undulating"
+    ],
+    "dominant_terrain": "Rolling & undulating",
+    "rainfall_expectancies": [
+      ">1200"
+    ],
+    "dominant_rainfall": ">1200",
+    "erosion_classes": [
+      "Medium"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Bushsitao",
+      "Capsicum",
+      "Cucurbits",
+      "Green chilli",
+      "Okra",
+      "Rice",
+      "Spring onion",
+      "Tomato"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Avocado",
+      "Banana",
+      "Mango"
+    ],
+    "suitable_perennials": [
+      "Cocoa",
+      "Coconut",
+      "Coffee",
+      "Lemonime",
+      "Pepper"
+    ],
+    "all_suitable_crops": [
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Bushsitao",
+      "Capsicum",
+      "Cocoa",
+      "Coconut",
+      "Coffee",
+      "Cucurbits",
+      "Green chilli",
+      "Lemonime",
+      "Mango",
+      "Okra",
+      "Pepper",
+      "Rice",
+      "Spring onion",
+      "Tomato"
+    ]
+  },
+  "IM3c": {
+    "zone_code": "IM3c",
+    "zone_name": "Intermediate Zone Mid Country 3c",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "RBL & IBL soils"
+    ],
+    "dominant_soil": "RBL & IBL soils",
+    "terrains": [
+      "Steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "Steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 1,100, SW Monsoon rains are more effective compared to IM3b"
+    ],
+    "dominant_rainfall": "> 1,100, SW Monsoon rains are more effective compared to IM3b",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Bushsitao",
+      "Cabbage",
+      "Capsicum",
+      "Chilli",
+      "Cucurbits",
+      "Green chilli",
+      "Knolkhol",
+      "Me",
+      "Okra",
+      "Raddish",
+      "Rice",
+      "Sprin onion",
+      "Sweetpotato",
+      "Tomato"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Cocoa",
+      "Coffee",
+      "Pepper"
+    ],
+    "suitable_perennials": [
+      "Avocado",
+      "Banana",
+      "Lemonime",
+      "Mango"
+    ],
+    "all_suitable_crops": [
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Bushsitao",
+      "Cabbage",
+      "Capsicum",
+      "Chilli",
+      "Cocoa",
+      "Coffee",
+      "Cucurbits",
+      "Green chilli",
+      "Knolkhol",
+      "Lemonime",
+      "Mango",
+      "Me",
+      "Okra",
+      "Pepper",
+      "Raddish",
+      "Rice",
+      "Sprin onion",
+      "Sweetpotato",
+      "Tomato"
+    ]
+  },
+  "IU1": {
+    "zone_code": "IU1",
+    "zone_name": "Intermediate Zone Up Country 1",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Up Country",
+    "polygon_count": 2,
+    "soil_types": [
+      "Red Yellow Podzolic soils , Mountain Regosols"
+    ],
+    "dominant_soil": "Red Yellow Podzolic soils , Mountain Regosols",
+    "terrains": [
+      "Mountainous, steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "Mountainous, steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 2,400"
+    ],
+    "dominant_rainfall": "> 2,400",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Cabbage",
+      "Capsicum",
+      "Gingelly",
+      "Knolkhol",
+      "Raddish",
+      "Rice",
+      "Tomato"
+    ],
+    "suitable_field_crops": [
+      "Bean",
+      "Cabbage",
+      "Carrot",
+      "Chilli",
+      "Red onion",
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Avocado",
+      "Banana"
+    ],
+    "suitable_perennials": [
+      "Cardamom",
+      "Coffee",
+      "Pepper"
+    ],
+    "all_suitable_crops": [
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Cabbage",
+      "Capsicum",
+      "Cardamom",
+      "Carrot",
+      "Chilli",
+      "Coffee",
+      "Gingelly",
+      "Knolkhol",
+      "Pepper",
+      "Raddish",
+      "Red onion",
+      "Rice",
+      "Tomato"
+    ]
+  },
+  "IU2": {
+    "zone_code": "IU2",
+    "zone_name": "Intermediate Zone Up Country 2",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Up Country",
+    "polygon_count": 2,
+    "soil_types": [
+      "Red Yellow Podzolic soils , Mountain Regosols"
+    ],
+    "dominant_soil": "Red Yellow Podzolic soils , Mountain Regosols",
+    "terrains": [
+      "Mountainous, steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "Mountainous, steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 2,100"
+    ],
+    "dominant_rainfall": "> 2,100",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Cabbage",
+      "Carrort",
+      "Carrot",
+      "Cucurbits",
+      "Green chilli",
+      "Knolkhol",
+      "Kollu",
+      "Kurakkan",
+      "Leek",
+      "Lettuce",
+      "Okra",
+      "Potato",
+      "Raddish",
+      "Rice",
+      "Sweetpotato",
+      "Tomato"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Avocado",
+      "Lime",
+      "Mango",
+      "Orange",
+      "Pear"
+    ],
+    "suitable_perennials": [
+      "Banana",
+      "Cardamom",
+      "Coffee",
+      "Pepper",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Cabbage",
+      "Cardamom",
+      "Carrort",
+      "Carrot",
+      "Coffee",
+      "Cucurbits",
+      "Green chilli",
+      "Knolkhol",
+      "Kollu",
+      "Kurakkan",
+      "Leek",
+      "Lettuce",
+      "Lime",
+      "Mango",
+      "Okra",
+      "Orange",
+      "Pear",
+      "Pepper",
+      "Potato",
+      "Raddish",
+      "Rice",
+      "Sweetpotato",
+      "Tea",
+      "Tomato"
+    ]
+  },
+  "IU3a": {
+    "zone_code": "IU3a",
+    "zone_name": "Intermediate Zone Up Country 3a",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Up Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red Yellow Podzolic soils , Mountain Regosols"
+    ],
+    "dominant_soil": "Red Yellow Podzolic soils , Mountain Regosols",
+    "terrains": [
+      "Rolling & undulating"
+    ],
+    "dominant_terrain": "Rolling & undulating",
+    "rainfall_expectancies": [
+      "> 1,900, Firest Inter Monsoon s rains are more effective compared to IU3b"
+    ],
+    "dominant_rainfall": "> 1,900, Firest Inter Monsoon s rains are more effective compared to IU3b",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [],
+    "suitable_field_crops": [],
+    "suitable_fruits": [],
+    "suitable_perennials": [
+      "Forest Plantation",
+      "Natural Forest",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Forest Plantation",
+      "Natural Forest",
+      "Tea"
+    ]
+  },
+  "IU3b": {
+    "zone_code": "IU3b",
+    "zone_name": "Intermediate Zone Up Country 3b",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Up Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red Yellow Podzolic soils , Mountain Regosols"
+    ],
+    "dominant_soil": "Red Yellow Podzolic soils , Mountain Regosols",
+    "terrains": [
+      "Mountainous, steeply dissected, hilly"
+    ],
+    "dominant_terrain": "Mountainous, steeply dissected, hilly",
+    "rainfall_expectancies": [
+      "> 1,700 Firest Inter Monsoon s rains are more effective compared to IU3c"
+    ],
+    "dominant_rainfall": "> 1,700 Firest Inter Monsoon s rains are more effective compared to IU3c",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [],
+    "suitable_field_crops": [],
+    "suitable_fruits": [],
+    "suitable_perennials": [
+      "Forest Plantation",
+      "Natural Forest",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Forest Plantation",
+      "Natural Forest",
+      "Tea"
+    ]
+  },
+  "IU3c": {
+    "zone_code": "IU3c",
+    "zone_name": "Intermediate Zone Up Country 3c",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Up Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red YellowPodzolic & Low Humic Gley"
+    ],
+    "dominant_soil": "Red YellowPodzolic & Low Humic Gley",
+    "terrains": [
+      "Steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "Steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 1,600 , North East Monsoon rains are more effective compared to IU3d"
+    ],
+    "dominant_rainfall": "> 1,600 , North East Monsoon rains are more effective compared to IU3d",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cassava",
+      "Cucurbits",
+      "Garlic",
+      "Green chilli",
+      "Green chilli Knolkhol",
+      "Knolkhol",
+      "Kollu",
+      "Leek",
+      "Leek Raddish",
+      "Lettuce",
+      "Potato",
+      "Raddish",
+      "Sweetpotato",
+      "Tomato"
+    ],
+    "suitable_field_crops": [
+      "Bean",
+      "Beet",
+      "Cabbage",
+      "Capsicum",
+      "Garlic",
+      "Knolkhol",
+      "Lettuce",
+      "Potato",
+      "Rice",
+      "Tomato"
+    ],
+    "suitable_fruits": [
+      "Avocado",
+      "Banana",
+      "Coffee",
+      "Passion-fruit",
+      "Pear"
+    ],
+    "suitable_perennials": [
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Beet",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cassava",
+      "Coffee",
+      "Cucurbits",
+      "Garlic",
+      "Green chilli",
+      "Green chilli Knolkhol",
+      "Knolkhol",
+      "Kollu",
+      "Leek",
+      "Leek Raddish",
+      "Lettuce",
+      "Passion-fruit",
+      "Pear",
+      "Potato",
+      "Raddish",
+      "Rice",
+      "Sweetpotato",
+      "Tea",
+      "Tomato"
+    ]
+  },
+  "IU3d": {
+    "zone_code": "IU3d",
+    "zone_name": "Intermediate Zone Up Country 3d",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Up Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red Yellow Podzolic soils & Mountain Regosols"
+    ],
+    "dominant_soil": "Red Yellow Podzolic soils & Mountain Regosols",
+    "terrains": [
+      "Steep, hilly & rolling"
+    ],
+    "dominant_terrain": "Steep, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 1,300"
+    ],
+    "dominant_rainfall": "> 1,300",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beet",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cassava",
+      "Cauliflower",
+      "Knolkhol",
+      "Leek",
+      "Lettuce",
+      "Potato",
+      "Raddish",
+      "Strawberry",
+      "Sweetpotato",
+      "Turnip"
+    ],
+    "suitable_field_crops": [],
+    "suitable_fruits": [],
+    "suitable_perennials": [
+      "Forest Plantation",
+      "Natural Forest",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Bean",
+      "Beet",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cassava",
+      "Cauliflower",
+      "Forest Plantation",
+      "Knolkhol",
+      "Leek",
+      "Lettuce",
+      "Natural Forest",
+      "Potato",
+      "Raddish",
+      "Strawberry",
+      "Sweetpotato",
+      "Tea",
+      "Turnip"
+    ]
+  },
+  "IU3e": {
+    "zone_code": "IU3e",
+    "zone_name": "Intermediate Zone Up Country 3e",
+    "climatic_zone": "Intermediate Zone",
+    "elevation_zone": "Up Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red Yellow Podzoloic soils & Low Humic Gley"
+    ],
+    "dominant_soil": "Red Yellow Podzoloic soils & Low Humic Gley",
+    "terrains": [
+      "Steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "Steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 1,400, North East Monsoon s rains are more effective compared to IU3d"
+    ],
+    "dominant_rainfall": "> 1,400, North East Monsoon s rains are more effective compared to IU3d",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beanm Cabbage",
+      "Beet",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cassava",
+      "Cucurbit",
+      "Galic",
+      "Garlic",
+      "Knolkhol",
+      "Kollu",
+      "Leek",
+      "Leek Raddish",
+      "Leeks",
+      "Lettuce",
+      "Potato",
+      "Reddish",
+      "Sweetpotato",
+      "Tomato",
+      "potato"
+    ],
+    "suitable_field_crops": [
+      "Bean",
+      "Beet",
+      "Cabbage",
+      "Capsicum",
+      "Galic",
+      "Knolkhol",
+      "Lettuce",
+      "Potato",
+      "Rice",
+      "Tomato"
+    ],
+    "suitable_fruits": [
+      "Avocado",
+      "Banana",
+      "Passion fruit",
+      "Pear"
+    ],
+    "suitable_perennials": [
+      "Coffee",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Beanm Cabbage",
+      "Beet",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cassava",
+      "Coffee",
+      "Cucurbit",
+      "Galic",
+      "Garlic",
+      "Knolkhol",
+      "Kollu",
+      "Leek",
+      "Leek Raddish",
+      "Leeks",
+      "Lettuce",
+      "Passion fruit",
+      "Pear",
+      "Potato",
+      "Reddish",
+      "Rice",
+      "Sweetpotato",
+      "Tea",
+      "Tomato",
+      "potato"
+    ]
+  },
+  "WL1a": {
+    "zone_code": "WL1a",
+    "zone_name": "Wet Zone Low Country 1a",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red Yellow Podzolic & Red Yellow Podzolic with semi prominent A1 horizon, Low Humic Gley"
+    ],
+    "dominant_soil": "Red Yellow Podzolic & Red Yellow Podzolic with semi prominent A1 horizon, Low Humic Gley",
+    "terrains": [
+      "Rolling, undulating & hilly"
+    ],
+    "dominant_terrain": "Rolling, undulating & hilly",
+    "rainfall_expectancies": [
+      "> 3,200, First Inter Monsoon s & South West Monsoon s rains are more effective compared to WL1b;"
+    ],
+    "dominant_rainfall": "> 3,200, First Inter Monsoon s & South West Monsoon s rains are more effective compared to WL1b;",
+    "erosion_classes": [
+      "Medium"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Cassava",
+      "Cucurbits",
+      "Diascroreas",
+      "Ginger",
+      "Kiri-ala",
+      "Me",
+      "Okra",
+      "Rice",
+      "Sweetpotato"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Lemon",
+      "Mango",
+      "Mangosteen",
+      "Passion-Fruit",
+      "Rambutan"
+    ],
+    "suitable_perennials": [
+      "Betel",
+      "Cocunut",
+      "Rubber",
+      "Tea",
+      "coffee"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Betel",
+      "Brinjal",
+      "Cassava",
+      "Cocunut",
+      "Cucurbits",
+      "Diascroreas",
+      "Ginger",
+      "Kiri-ala",
+      "Lemon",
+      "Mango",
+      "Mangosteen",
+      "Me",
+      "Okra",
+      "Passion-Fruit",
+      "Rambutan",
+      "Rice",
+      "Rubber",
+      "Sweetpotato",
+      "Tea",
+      "coffee"
+    ]
+  },
+  "WL1b": {
+    "zone_code": "WL1b",
+    "zone_name": "Wet Zone Low Country 1b",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red Yellow Podzolic & Low Humic Gley"
+    ],
+    "dominant_soil": "Red Yellow Podzolic & Low Humic Gley",
+    "terrains": [
+      "Undulating & rolling"
+    ],
+    "dominant_terrain": "Undulating & rolling",
+    "rainfall_expectancies": [
+      "> 2,800"
+    ],
+    "dominant_rainfall": "> 2,800",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Cassava",
+      "Cucurbits",
+      "Dambala",
+      "Ginger",
+      "Green chilli",
+      "Kiri-ala",
+      "Leafy-vegetables",
+      "Me",
+      "Okra",
+      "Potato",
+      "Rice",
+      "Sweet potato",
+      "Sweetpotato",
+      "Turmeric"
+    ],
+    "suitable_field_crops": [
+      "Brinjal",
+      "Cassava",
+      "Leafy-vegetables",
+      "Okra",
+      "Sweetpotato"
+    ],
+    "suitable_fruits": [
+      "Mango",
+      "Passion-Fruit",
+      "Pineapple",
+      "Rumbutan"
+    ],
+    "suitable_perennials": [
+      "Cinnamon",
+      "Cocunut",
+      "Coffee",
+      "Lemonime",
+      "Rubber"
+    ],
+    "all_suitable_crops": [
+      "Brinjal",
+      "Cassava",
+      "Cinnamon",
+      "Cocunut",
+      "Coffee",
+      "Cucurbits",
+      "Dambala",
+      "Ginger",
+      "Green chilli",
+      "Kiri-ala",
+      "Leafy-vegetables",
+      "Lemonime",
+      "Mango",
+      "Me",
+      "Okra",
+      "Passion-Fruit",
+      "Pineapple",
+      "Potato",
+      "Rice",
+      "Rubber",
+      "Rumbutan",
+      "Sweet potato",
+      "Sweetpotato",
+      "Turmeric"
+    ]
+  },
+  "WL2a": {
+    "zone_code": "WL2a",
+    "zone_name": "Wet Zone Low Country 2a",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 2,
+    "soil_types": [
+      "RYP, LHG & bog and half-bog soils"
+    ],
+    "dominant_soil": "RYP, LHG & bog and half-bog soils",
+    "terrains": [
+      "Rolling, undulating and flat"
+    ],
+    "dominant_terrain": "Rolling, undulating and flat",
+    "rainfall_expectancies": [
+      "> 2,400, South West Monsoon s and North East Monsoon s rains are more effective compared to WL2b"
+    ],
+    "dominant_rainfall": "> 2,400, South West Monsoon s and North East Monsoon s rains are more effective compared to WL2b",
+    "erosion_classes": [
+      "Medium"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Cassava",
+      "Cucurbits",
+      "Diascroreas",
+      "Ginger",
+      "Kiri-ala",
+      "Me",
+      "Okra",
+      "Rice",
+      "Sweatpotato",
+      "Sweetpotato"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Mango",
+      "Mangusteen",
+      "Passion-Fruit",
+      "Rumbutan"
+    ],
+    "suitable_perennials": [
+      "Cinnamom",
+      "Cocunut",
+      "Coffee",
+      "Rubber",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Brinjal",
+      "Cassava",
+      "Cinnamom",
+      "Cocunut",
+      "Coffee",
+      "Cucurbits",
+      "Diascroreas",
+      "Ginger",
+      "Kiri-ala",
+      "Mango",
+      "Mangusteen",
+      "Me",
+      "Okra",
+      "Passion-Fruit",
+      "Rice",
+      "Rubber",
+      "Rumbutan",
+      "Sweatpotato",
+      "Sweetpotato",
+      "Tea"
+    ]
+  },
+  "WL2b": {
+    "zone_code": "WL2b",
+    "zone_name": "Wet Zone Low Country 2b",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red Yellow Podsolic with soft and hard laterite, Low Humic Gley & Regosol"
+    ],
+    "dominant_soil": "Red Yellow Podsolic with soft and hard laterite, Low Humic Gley & Regosol",
+    "terrains": [
+      "Steeply dissected, rolling & undulating"
+    ],
+    "dominant_terrain": "Steeply dissected, rolling & undulating",
+    "rainfall_expectancies": [
+      "> 2,200"
+    ],
+    "dominant_rainfall": "> 2,200",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Casava",
+      "Cucurbits",
+      "Diascoreas",
+      "Ginger",
+      "Green Chilli",
+      "Kiri -ala",
+      "Me",
+      "Okra",
+      "Rice",
+      "Seetpotato",
+      "Sweetpotato",
+      "Tomato",
+      "Turmeric"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Avocado",
+      "Banana",
+      "Durian",
+      "Mango",
+      "Mangosteen",
+      "Rambutan"
+    ],
+    "suitable_perennials": [
+      "Cocunut",
+      "Coffee",
+      "Pepper",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Casava",
+      "Cocunut",
+      "Coffee",
+      "Cucurbits",
+      "Diascoreas",
+      "Durian",
+      "Ginger",
+      "Green Chilli",
+      "Kiri -ala",
+      "Mango",
+      "Mangosteen",
+      "Me",
+      "Okra",
+      "Pepper",
+      "Rambutan",
+      "Rice",
+      "Seetpotato",
+      "Sweetpotato",
+      "Tea",
+      "Tomato",
+      "Turmeric"
+    ]
+  },
+  "WL3": {
+    "zone_code": "WL3",
+    "zone_name": "Wet Zone Low Country 3",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Low Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red Yellow Podzolic soils , Mountain Regosols"
+    ],
+    "dominant_soil": "Red Yellow Podzolic soils , Mountain Regosols",
+    "terrains": [
+      "Mountainous, steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "Mountainous, steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 1,700"
+    ],
+    "dominant_rainfall": "> 1,700",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Cassava",
+      "Cucurbits",
+      "Dioscoreas",
+      "Ginger",
+      "Green chilli",
+      "Kiri-ala",
+      "Leafy-Vegetables",
+      "Okra",
+      "Rice",
+      "Sweetpotato",
+      "Turmeric"
+    ],
+    "suitable_field_crops": [
+      "Brinjal",
+      "Leafy-Vegetables",
+      "Okra",
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Cinnamon",
+      "Coconut",
+      "Coffee",
+      "Mango",
+      "Pepper"
+    ],
+    "suitable_perennials": [
+      "Coffee",
+      "Mango",
+      "Pepper"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Brinjal",
+      "Cassava",
+      "Cinnamon",
+      "Coconut",
+      "Coffee",
+      "Cucurbits",
+      "Dioscoreas",
+      "Ginger",
+      "Green chilli",
+      "Kiri-ala",
+      "Leafy-Vegetables",
+      "Mango",
+      "Okra",
+      "Pepper",
+      "Rice",
+      "Sweetpotato",
+      "Turmeric"
+    ]
+  },
+  "WM1a": {
+    "zone_code": "WM1a",
+    "zone_name": "Wet Zone Mid Country 1a",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 2,
+    "soil_types": [
+      "RYP with semi prominent A1 horizon);"
+    ],
+    "dominant_soil": "RYP with semi prominent A1 horizon);",
+    "terrains": [
+      "Mountaineous, steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "Mountaineous, steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 3,300"
+    ],
+    "dominant_rainfall": "> 3,300",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Brinjal",
+      "Cassava",
+      "Me",
+      "Rice",
+      "Yams"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Avecardo",
+      "Pears"
+    ],
+    "suitable_perennials": [
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Avecardo",
+      "Brinjal",
+      "Cassava",
+      "Me",
+      "Pears",
+      "Rice",
+      "Tea",
+      "Yams"
+    ]
+  },
+  "WM1b": {
+    "zone_code": "WM1b",
+    "zone_name": "Wet Zone Mid Country 1b",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 4,
+    "soil_types": [
+      "Red Yellow Podsolic soils with semi prominent A1 horizon"
+    ],
+    "dominant_soil": "Red Yellow Podsolic soils with semi prominent A1 horizon",
+    "terrains": [
+      "Steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "Steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 2,900"
+    ],
+    "dominant_rainfall": "> 2,900",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Brinjol",
+      "Cassava",
+      "Cucurbit",
+      "May",
+      "Rice",
+      "Yams"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Banana",
+      "Durian",
+      "Mangusteen"
+    ],
+    "suitable_perennials": [
+      "Cardamom",
+      "Coffee",
+      "Peper",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Banana",
+      "Brinjol",
+      "Cardamom",
+      "Cassava",
+      "Coffee",
+      "Cucurbit",
+      "Durian",
+      "Mangusteen",
+      "May",
+      "Peper",
+      "Rice",
+      "Tea",
+      "Yams"
+    ]
+  },
+  "WM2a": {
+    "zone_code": "WM2a",
+    "zone_name": "Wet Zone Mid Country 2a",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red Yellow Podsolic & Reddish Brown Latosolic"
+    ],
+    "dominant_soil": "Red Yellow Podsolic & Reddish Brown Latosolic",
+    "terrains": [
+      "Steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "Steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 2,200 South West Monsoon s rains rains are more effective compared to WM2b)"
+    ],
+    "dominant_rainfall": "> 2,200 South West Monsoon s rains rains are more effective compared to WM2b)",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Cassava",
+      "Cucurbits",
+      "Green Chilli",
+      "Me",
+      "Okra",
+      "Rice",
+      "Sweetpotato",
+      "Tomato"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Avocado",
+      "Banana",
+      "Mango"
+    ],
+    "suitable_perennials": [
+      "Cardamom",
+      "Clove",
+      "Coffee",
+      "Pepper",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Cardamom",
+      "Cassava",
+      "Clove",
+      "Coffee",
+      "Cucurbits",
+      "Green Chilli",
+      "Mango",
+      "Me",
+      "Okra",
+      "Pepper",
+      "Rice",
+      "Sweetpotato",
+      "Tea",
+      "Tomato"
+    ]
+  },
+  "WM2b": {
+    "zone_code": "WM2b",
+    "zone_name": "Wet Zone Mid Country 2b",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Reddish Brown Latosolic, Immeture Brown Loam, Red Yellow Podzolic & Low Humic Gley"
+    ],
+    "dominant_soil": "Reddish Brown Latosolic, Immeture Brown Loam, Red Yellow Podzolic & Low Humic Gley",
+    "terrains": [
+      "Steep, hilly & rolling"
+    ],
+    "dominant_terrain": "Steep, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 1,800"
+    ],
+    "dominant_rainfall": "> 1,800",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Cassava",
+      "Cucurbits",
+      "Diascoreas",
+      "Ginger",
+      "Green Chilli",
+      "Kiri-ala",
+      "Me",
+      "Okra",
+      "Rice",
+      "Sweetpotato",
+      "Tomato",
+      "Turmeric"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Avocado",
+      "Banana",
+      "Durian",
+      "Mango",
+      "Mangosteen",
+      "Rambutan"
+    ],
+    "suitable_perennials": [
+      "Coconut",
+      "Coffee",
+      "Pepper",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Cassava",
+      "Coconut",
+      "Coffee",
+      "Cucurbits",
+      "Diascoreas",
+      "Durian",
+      "Ginger",
+      "Green Chilli",
+      "Kiri-ala",
+      "Mango",
+      "Mangosteen",
+      "Me",
+      "Okra",
+      "Pepper",
+      "Rambutan",
+      "Rice",
+      "Sweetpotato",
+      "Tea",
+      "Tomato",
+      "Turmeric"
+    ]
+  },
+  "WM3a": {
+    "zone_code": "WM3a",
+    "zone_name": "Wet Zone Mid Country 3a",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Reddish Brown Latosol, Immeture Brown Loams & Low Humic Gley"
+    ],
+    "dominant_soil": "Reddish Brown Latosol, Immeture Brown Loams & Low Humic Gley",
+    "terrains": [
+      "Steep, hilly & rolling"
+    ],
+    "dominant_terrain": "Steep, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 1,600, South West Monsoon s rains rains are more effective compared to WM3b;"
+    ],
+    "dominant_rainfall": "> 1,600, South West Monsoon s rains rains are more effective compared to WM3b;",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Brinjal",
+      "Brinjol",
+      "Bushitao",
+      "Cabage",
+      "Capsicum",
+      "Cassava",
+      "Cucurbits",
+      "Ginger",
+      "Green chilli",
+      "Knolkhol",
+      "Me",
+      "Okra",
+      "Rice",
+      "Sprin Onion",
+      "Sweetpotato",
+      "Tomato",
+      "Turmeric",
+      "Wing beans"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Avocado",
+      "Banana",
+      "Durien",
+      "Mango",
+      "Mangusteen",
+      "Rumbutan"
+    ],
+    "suitable_perennials": [
+      "Arecunut",
+      "Cloves",
+      "Coffee",
+      "Nutmeg",
+      "Pepper",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Arecunut",
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Brinjal",
+      "Brinjol",
+      "Bushitao",
+      "Cabage",
+      "Capsicum",
+      "Cassava",
+      "Cloves",
+      "Coffee",
+      "Cucurbits",
+      "Durien",
+      "Ginger",
+      "Green chilli",
+      "Knolkhol",
+      "Mango",
+      "Mangusteen",
+      "Me",
+      "Nutmeg",
+      "Okra",
+      "Pepper",
+      "Rice",
+      "Rumbutan",
+      "Sprin Onion",
+      "Sweetpotato",
+      "Tea",
+      "Tomato",
+      "Turmeric",
+      "Wing beans"
+    ]
+  },
+  "WM3b": {
+    "zone_code": "WM3b",
+    "zone_name": "Wet Zone Mid Country 3b",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Mid Country",
+    "polygon_count": 2,
+    "soil_types": [
+      "Reddish Brown Latosol, Immeture Brown Loams & Low Humic Gley"
+    ],
+    "dominant_soil": "Reddish Brown Latosol, Immeture Brown Loams & Low Humic Gley",
+    "terrains": [
+      "Hilly, rolling, undulating & steep"
+    ],
+    "dominant_terrain": "Hilly, rolling, undulating & steep",
+    "rainfall_expectancies": [
+      "> 1,400, North East Monsoon s rains are more effective compared to WM3a;"
+    ],
+    "dominant_rainfall": "> 1,400, North East Monsoon s rains are more effective compared to WM3a;",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Brinjal",
+      "Bushsitao",
+      "Capsicum",
+      "Cucurbits",
+      "Green Chilli",
+      "Maize",
+      "Me",
+      "Okra",
+      "Rice",
+      "Snake gourd",
+      "Spring onion",
+      "Tomato",
+      "cucerbits"
+    ],
+    "suitable_field_crops": [
+      "Rice"
+    ],
+    "suitable_fruits": [
+      "Avecardo",
+      "Banana"
+    ],
+    "suitable_perennials": [
+      "Cocoa",
+      "Coconut",
+      "Coffee",
+      "Pepper",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Avecardo",
+      "Banana",
+      "Bean",
+      "Brinjal",
+      "Bushsitao",
+      "Capsicum",
+      "Cocoa",
+      "Coconut",
+      "Coffee",
+      "Cucurbits",
+      "Green Chilli",
+      "Maize",
+      "Me",
+      "Okra",
+      "Pepper",
+      "Rice",
+      "Snake gourd",
+      "Spring onion",
+      "Tea",
+      "Tomato",
+      "cucerbits"
+    ]
+  },
+  "WU1": {
+    "zone_code": "WU1",
+    "zone_name": "Wet Zone Up Country 1",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Up Country",
+    "polygon_count": 5,
+    "soil_types": [
+      "Red Yellow Podzolic (RYP) soils and Mountain Regosols (MR)"
+    ],
+    "dominant_soil": "Red Yellow Podzolic (RYP) soils and Mountain Regosols (MR)",
+    "terrains": [
+      "ountainous, steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "ountainous, steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 3,100"
+    ],
+    "dominant_rainfall": "> 3,100",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [],
+    "suitable_field_crops": [],
+    "suitable_fruits": [],
+    "suitable_perennials": [
+      "Forest Plantation",
+      "Natural Forest",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Forest Plantation",
+      "Natural Forest",
+      "Tea"
+    ]
+  },
+  "WU2a": {
+    "zone_code": "WU2a",
+    "zone_name": "Wet Zone Up Country 2a",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Up Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red Yellow Podzolic (RYP)"
+    ],
+    "dominant_soil": "Red Yellow Podzolic (RYP)",
+    "terrains": [
+      "Steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "Steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 2,400"
+    ],
+    "dominant_rainfall": "> 2,400",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Cabage",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Potato",
+      "Raddish",
+      "Sweet Potato"
+    ],
+    "suitable_field_crops": [],
+    "suitable_fruits": [
+      "Avocado",
+      "Banana",
+      "Clove",
+      "Coffee",
+      "Orange",
+      "Pepper"
+    ],
+    "suitable_perennials": [
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Avocado",
+      "Banana",
+      "Bean",
+      "Cabage",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Clove",
+      "Coffee",
+      "Orange",
+      "Pepper",
+      "Potato",
+      "Raddish",
+      "Sweet Potato",
+      "Tea"
+    ]
+  },
+  "WU2b": {
+    "zone_code": "WU2b",
+    "zone_name": "Wet Zone Up Country 2b",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Up Country",
+    "polygon_count": 3,
+    "soil_types": [
+      "Red Yellow Podzolic (RYP) soils and Mountain Regosols (MR)"
+    ],
+    "dominant_soil": "Red Yellow Podzolic (RYP) soils and Mountain Regosols (MR)",
+    "terrains": [
+      "Mountaineous, steeply dissected, hilly & rolling"
+    ],
+    "dominant_terrain": "Mountaineous, steeply dissected, hilly & rolling",
+    "rainfall_expectancies": [
+      "> 2,200"
+    ],
+    "dominant_rainfall": "> 2,200",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Cabage",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Potato",
+      "Raddish",
+      "Sweet Potato"
+    ],
+    "suitable_field_crops": [],
+    "suitable_fruits": [
+      "Avacado",
+      "Banana",
+      "orange"
+    ],
+    "suitable_perennials": [
+      "Cloves",
+      "Coffee",
+      "Tea",
+      "pepper"
+    ],
+    "all_suitable_crops": [
+      "Avacado",
+      "Banana",
+      "Bean",
+      "Cabage",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cloves",
+      "Coffee",
+      "Potato",
+      "Raddish",
+      "Sweet Potato",
+      "Tea",
+      "orange",
+      "pepper"
+    ]
+  },
+  "WU3": {
+    "zone_code": "WU3",
+    "zone_name": "Wet Zone Up Country 3",
+    "climatic_zone": "Wet Zone",
+    "elevation_zone": "Up Country",
+    "polygon_count": 1,
+    "soil_types": [
+      "Red Yellow Podzolic (RYP) soils with dark B horizon and RYP soils with prominent A1 horizon); South West Monsoon s rains are less effective compared to other Wet zone Up country regions"
+    ],
+    "dominant_soil": "Red Yellow Podzolic (RYP) soils with dark B horizon and RYP soils with prominent A1 horizon); South West Monsoon s rains are less effective compared to other Wet zone Up country regions",
+    "terrains": [
+      "Hilly & rolling"
+    ],
+    "dominant_terrain": "Hilly & rolling",
+    "rainfall_expectancies": [
+      "> 1,800"
+    ],
+    "dominant_rainfall": "> 1,800",
+    "erosion_classes": [
+      "High"
+    ],
+    "suitable_cash_crops": [
+      "Bean",
+      "Beet",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cassava",
+      "Cauliflower",
+      "Garlic",
+      "Knolkhol",
+      "Leek",
+      "Leeks",
+      "Lettuce",
+      "Potato",
+      "Raddish",
+      "Strawberry",
+      "Sweetpotato",
+      "Tomato",
+      "Turnip",
+      "carrot"
+    ],
+    "suitable_field_crops": [
+      "Bean",
+      "Beat",
+      "Cabbage",
+      "Carrot",
+      "Cauli flower",
+      "Knolkhol",
+      "Leeks",
+      "Lettuce",
+      "potato"
+    ],
+    "suitable_fruits": [
+      "Apple",
+      "Avacado",
+      "Grapefruit",
+      "Lime",
+      "Peach",
+      "Pear",
+      "Plum",
+      "orange"
+    ],
+    "suitable_perennials": [
+      "Floriculturel",
+      "Plants",
+      "Tea"
+    ],
+    "all_suitable_crops": [
+      "Apple",
+      "Avacado",
+      "Bean",
+      "Beat",
+      "Beet",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cassava",
+      "Cauli flower",
+      "Cauliflower",
+      "Floriculturel",
+      "Garlic",
+      "Grapefruit",
+      "Knolkhol",
+      "Leek",
+      "Leeks",
+      "Lettuce",
+      "Lime",
+      "Peach",
+      "Pear",
+      "Plants",
+      "Plum",
+      "Potato",
+      "Raddish",
+      "Strawberry",
+      "Sweetpotato",
+      "Tea",
+      "Tomato",
+      "Turnip",
+      "carrot",
+      "orange",
+      "potato"
+    ]
+  }
+}
