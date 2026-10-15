@@ -67,11 +67,3 @@ crop-suitability/
 └── artifacts/
 ```
 
-## 5. Optional: version control
-
-```bash
-git init
-printf ".venv/\n__pycache__/\nartifacts/\ndata/raw/weather_cache/\n" > .gitignore
-```
-
-Keep raw data private if it contains farmer details. Don't commit personal information.
