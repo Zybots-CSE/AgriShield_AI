@@ -1,0 +1,28 @@
+{
+  "status": "EXTRACTED_PENDING_REVIEW",
+  "query_pages": 1,
+  "rows": 422,
+  "sources": [
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/",
+      "retrieved_at": "2026-10-15T05:56:21.190495+00:00",
+      "sha256": "e37fd955699c6c597b6891e63307ede07d26986035f3c751c938f2382f5558c0",
+      "snapshot_file": "portal-e37fd955699c6c597b6891e63307ede07d26986035f3c751c938f2382f5558c0.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Ampara%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Ampara%20&mark=3",
+      "retrieved_at": "2026-10-15T05:56:29.387288+00:00",
+      "sha256": "a2b244e79b9fb7aa135238685cba1dea3806fe1f6cb88236d76e447e0d6c5c41",
+      "snapshot_file": "query_585b0a77281f52fed51a-a2b244e79b9fb7aa135238685cba1dea3806fe1f6cb88236d76e447e0d6c5c41.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    }
+  ],
+  "coverage": "Selected list pages only; not a verified national hierarchy. Detail pages are not crawled."
+}

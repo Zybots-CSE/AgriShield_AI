@@ -1,0 +1,500 @@
+{
+  "status": "EXTRACTED_PENDING_REVIEW",
+  "stage_rows": 83,
+  "packages": 20,
+  "sources": [
+    {
+      "requested_url": "https://doa.gov.lk/rrdi_fertilizerrecomendation_irrigated_izdz/",
+      "resolved_url": "https://doa.gov.lk/rrdi_fertilizerrecomendation_irrigated_izdz/",
+      "retrieved_at": "2026-10-15T05:53:47.785570+00:00",
+      "sha256": "d86b6a707853db26a964ff58699e0b19ed3058d1690270265e236cddb6b8edbf",
+      "snapshot_file": "rrdi_izdz_irrigated-d86b6a707853db26a964ff58699e0b19ed3058d1690270265e236cddb6b8edbf.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null,
+      "source_id": "rrdi_izdz_irrigated",
+      "stages": 15
+    },
+    {
+      "requested_url": "https://doa.gov.lk/rrdi_fertilizerrecomendation_rainfed_izdz/",
+      "resolved_url": "https://doa.gov.lk/rrdi_fertilizerrecomendation_rainfed_izdz/",
+      "retrieved_at": "2026-10-15T05:53:53.547856+00:00",
+      "sha256": "b8c3aba3dd7e57a507e4c7ccf7a78c4542e998c88ea07d2d4a2a14e5b59c592d",
+      "snapshot_file": "rrdi_izdz_rainfed-b8c3aba3dd7e57a507e4c7ccf7a78c4542e998c88ea07d2d4a2a14e5b59c592d.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null,
+      "source_id": "rrdi_izdz_rainfed",
+      "stages": 10
+    },
+    {
+      "requested_url": "https://doa.gov.lk/rrdi_fertilizerrecomendation_irrigated_wz/",
+      "resolved_url": "https://doa.gov.lk/rrdi_fertilizerrecomendation_irrigated_wz/",
+      "retrieved_at": "2026-10-15T05:54:01.112330+00:00",
+      "sha256": "0acdb87f853b16a2f2ee53d11a7ff843320b9e36042659a7eede3a0e40f16d2c",
+      "snapshot_file": "rrdi_wz_irrigated-0acdb87f853b16a2f2ee53d11a7ff843320b9e36042659a7eede3a0e40f16d2c.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null,
+      "source_id": "rrdi_wz_irrigated",
+      "stages": 15
+    },
+    {
+      "requested_url": "https://doa.gov.lk/rrdi_fertilizerrecomendation_rainfed_wz/",
+      "resolved_url": "https://doa.gov.lk/rrdi_fertilizerrecomendation_rainfed_wz/",
+      "retrieved_at": "2026-10-15T05:54:10.606817+00:00",
+      "sha256": "ba365c1946898bd6d468172271c33eff0f5ce225fd2930b76b921f8e75b58e79",
+      "snapshot_file": "rrdi_wz_rainfed-ba365c1946898bd6d468172271c33eff0f5ce225fd2930b76b921f8e75b58e79.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null,
+      "source_id": "rrdi_wz_rainfed",
+      "stages": 15
+    },
+    {
+      "requested_url": "https://doa.gov.lk/hordi-crop-tomato/",
+      "resolved_url": "https://doa.gov.lk/hordi-crop-tomato/",
+      "retrieved_at": "2026-10-15T05:54:17.993640+00:00",
+      "sha256": "e407afaba17b442f6fddca33fe51fd4e63836f8682cf6941d536bc401168d07e",
+      "snapshot_file": "hordi_tomato-e407afaba17b442f6fddca33fe51fd4e63836f8682cf6941d536bc401168d07e.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null,
+      "source_id": "hordi_tomato",
+      "stages": 3
+    },
+    {
+      "requested_url": "https://doa.gov.lk/hordi-crop-potato/",
+      "resolved_url": "https://doa.gov.lk/hordi-crop-potato/",
+      "retrieved_at": "2026-10-15T05:54:23.705100+00:00",
+      "sha256": "474f149414fd81dc83c494af4503adfaba48c81933f3d903374f51367f537052",
+      "snapshot_file": "hordi_potato-474f149414fd81dc83c494af4503adfaba48c81933f3d903374f51367f537052.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null,
+      "source_id": "hordi_potato",
+      "stages": 11
+    },
+    {
+      "requested_url": "https://doa.gov.lk/hordi-crop-cabbage/",
+      "resolved_url": "https://doa.gov.lk/hordi-crop-cabbage/",
+      "retrieved_at": "2026-10-15T05:54:31.748161+00:00",
+      "sha256": "88b5d8793576cc381a5700f73a181a6d98bb62641acd189c907d3816c58a382e",
+      "snapshot_file": "hordi_cabbage-88b5d8793576cc381a5700f73a181a6d98bb62641acd189c907d3816c58a382e.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null,
+      "source_id": "hordi_cabbage",
+      "stages": 3
+    },
+    {
+      "requested_url": "https://doa.gov.lk/hordi-crop-brinjal/",
+      "resolved_url": "https://doa.gov.lk/hordi-crop-brinjal/",
+      "retrieved_at": "2026-10-15T05:54:47.020620+00:00",
+      "sha256": "168896e3b89db8190844db303b796f11d17041c3045bfe6bde56b0b67264a9a6",
+      "snapshot_file": "hordi_brinjal-168896e3b89db8190844db303b796f11d17041c3045bfe6bde56b0b67264a9a6.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null,
+      "source_id": "hordi_brinjal",
+      "stages": 3
+    },
+    {
+      "requested_url": "https://doa.gov.lk/hordi-crop-capsicum/",
+      "resolved_url": "https://doa.gov.lk/hordi-crop-capsicum/",
+      "retrieved_at": "2026-10-15T05:57:29.371353+00:00",
+      "sha256": "d3cb979a3d8dc2453a7ac1c2a0993dab6695ad34ff0572bbe8d7ddbcdf6b1090",
+      "snapshot_file": "hordi_capsicum-d3cb979a3d8dc2453a7ac1c2a0993dab6695ad34ff0572bbe8d7ddbcdf6b1090.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null,
+      "source_id": "hordi_capsicum",
+      "stages": 3
+    },
+    {
+      "requested_url": "https://doa.gov.lk/hordi-crop-beet-root/",
+      "resolved_url": "https://doa.gov.lk/hordi-crop-beet-root/",
+      "retrieved_at": "2026-10-15T05:57:37.820899+00:00",
+      "sha256": "7f8cd0747cb4f38210487c32ab699c226efb15669f08fad11bc3e214ed3e8d3e",
+      "snapshot_file": "hordi_beet_root-7f8cd0747cb4f38210487c32ab699c226efb15669f08fad11bc3e214ed3e8d3e.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null,
+      "source_id": "hordi_beet_root",
+      "stages": 2
+    },
+    {
+      "requested_url": "https://doa.gov.lk/hordi-crop-cassava/",
+      "resolved_url": "https://doa.gov.lk/hordi-crop-cassava/",
+      "retrieved_at": "2026-10-15T05:57:47.714929+00:00",
+      "sha256": "7ebe3ede5ac2a3fab18dfde831d5448cd2035835b1e180b6972d7b474b01cbba",
+      "snapshot_file": "hordi_cassava-7ebe3ede5ac2a3fab18dfde831d5448cd2035835b1e180b6972d7b474b01cbba.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null,
+      "source_id": "hordi_cassava",
+      "stages": 3
+    }
+  ],
+  "total_checks": [
+    {
+      "package_id": "rrdi_izdz_irrigated-For 3 Month-d86b6a707853",
+      "material": "urea",
+      "published_total": 225.0,
+      "sum_of_numeric_cells": 225.0,
+      "unknown_cells": 1,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_irrigated-For 3 Month-d86b6a707853",
+      "material": "tsp",
+      "published_total": 55.0,
+      "sum_of_numeric_cells": 55.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_irrigated-For 3 Month-d86b6a707853",
+      "material": "mop",
+      "published_total": 60.0,
+      "sum_of_numeric_cells": 60.0,
+      "unknown_cells": 3,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_irrigated-For 3 Month-d86b6a707853",
+      "material": "znso4",
+      "published_total": 5.0,
+      "sum_of_numeric_cells": 5.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_irrigated-For 3 1/2 Month-d86b6a707853",
+      "material": "urea",
+      "published_total": 225.0,
+      "sum_of_numeric_cells": 225.0,
+      "unknown_cells": 1,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_irrigated-For 3 1/2 Month-d86b6a707853",
+      "material": "tsp",
+      "published_total": 55.0,
+      "sum_of_numeric_cells": 55.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_irrigated-For 3 1/2 Month-d86b6a707853",
+      "material": "mop",
+      "published_total": 60.0,
+      "sum_of_numeric_cells": 60.0,
+      "unknown_cells": 3,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_irrigated-For 3 1/2 Month-d86b6a707853",
+      "material": "znso4",
+      "published_total": 5.0,
+      "sum_of_numeric_cells": 5.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_irrigated-For 4 Month-d86b6a707853",
+      "material": "urea",
+      "published_total": 225.0,
+      "sum_of_numeric_cells": 225.0,
+      "unknown_cells": 1,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_irrigated-For 4 Month-d86b6a707853",
+      "material": "tsp",
+      "published_total": 55.0,
+      "sum_of_numeric_cells": 55.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_irrigated-For 4 Month-d86b6a707853",
+      "material": "mop",
+      "published_total": 60.0,
+      "sum_of_numeric_cells": 60.0,
+      "unknown_cells": 3,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_irrigated-For 4 Month-d86b6a707853",
+      "material": "znso4",
+      "published_total": 5.0,
+      "sum_of_numeric_cells": 5.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_rainfed-For 3 Month-b8c3aba3dd7e",
+      "material": "urea",
+      "published_total": 175.0,
+      "sum_of_numeric_cells": 175.0,
+      "unknown_cells": 1,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_rainfed-For 3 Month-b8c3aba3dd7e",
+      "material": "tsp",
+      "published_total": 35.0,
+      "sum_of_numeric_cells": 35.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_rainfed-For 3 Month-b8c3aba3dd7e",
+      "material": "mop",
+      "published_total": 50.0,
+      "sum_of_numeric_cells": 50.0,
+      "unknown_cells": 3,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_rainfed-For 3 Month-b8c3aba3dd7e",
+      "material": "znso4",
+      "published_total": 5.0,
+      "sum_of_numeric_cells": 5.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_rainfed-For 3 1/2 Month-b8c3aba3dd7e",
+      "material": "urea",
+      "published_total": 175.0,
+      "sum_of_numeric_cells": 175.0,
+      "unknown_cells": 1,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_rainfed-For 3 1/2 Month-b8c3aba3dd7e",
+      "material": "tsp",
+      "published_total": 35.0,
+      "sum_of_numeric_cells": 35.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_rainfed-For 3 1/2 Month-b8c3aba3dd7e",
+      "material": "mop",
+      "published_total": 50.0,
+      "sum_of_numeric_cells": 50.0,
+      "unknown_cells": 3,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_izdz_rainfed-For 3 1/2 Month-b8c3aba3dd7e",
+      "material": "znso4",
+      "published_total": 5.0,
+      "sum_of_numeric_cells": 5.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 3 Month-0acdb87f853b",
+      "material": "urea",
+      "published_total": 140.0,
+      "sum_of_numeric_cells": 140.0,
+      "unknown_cells": 1,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 3 Month-0acdb87f853b",
+      "material": "tsp",
+      "published_total": 35.0,
+      "sum_of_numeric_cells": 35.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 3 Month-0acdb87f853b",
+      "material": "mop",
+      "published_total": 50.0,
+      "sum_of_numeric_cells": 50.0,
+      "unknown_cells": 3,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 3 Month-0acdb87f853b",
+      "material": "znso4",
+      "published_total": 5.0,
+      "sum_of_numeric_cells": 5.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 3 1/2 Month-0acdb87f853b",
+      "material": "urea",
+      "published_total": 140.0,
+      "sum_of_numeric_cells": 140.0,
+      "unknown_cells": 1,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 3 1/2 Month-0acdb87f853b",
+      "material": "tsp",
+      "published_total": 35.0,
+      "sum_of_numeric_cells": 35.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 3 1/2 Month-0acdb87f853b",
+      "material": "mop",
+      "published_total": 50.0,
+      "sum_of_numeric_cells": 50.0,
+      "unknown_cells": 3,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 3 1/2 Month-0acdb87f853b",
+      "material": "znso4",
+      "published_total": 5.0,
+      "sum_of_numeric_cells": 0,
+      "unknown_cells": 5,
+      "status": "UNRESOLVED_MISSING_CELLS"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 4 Month-0acdb87f853b",
+      "material": "urea",
+      "published_total": 140.0,
+      "sum_of_numeric_cells": 140.0,
+      "unknown_cells": 1,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 4 Month-0acdb87f853b",
+      "material": "tsp",
+      "published_total": 35.0,
+      "sum_of_numeric_cells": 35.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 4 Month-0acdb87f853b",
+      "material": "mop",
+      "published_total": 50.0,
+      "sum_of_numeric_cells": 50.0,
+      "unknown_cells": 3,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_irrigated-For 4 Month-0acdb87f853b",
+      "material": "znso4",
+      "published_total": 5.0,
+      "sum_of_numeric_cells": 5.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 3 Month-ba365c194689",
+      "material": "urea",
+      "published_total": 100.0,
+      "sum_of_numeric_cells": 100.0,
+      "unknown_cells": 1,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 3 Month-ba365c194689",
+      "material": "tsp",
+      "published_total": 55.0,
+      "sum_of_numeric_cells": 55.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 3 Month-ba365c194689",
+      "material": "mop",
+      "published_total": 110.0,
+      "sum_of_numeric_cells": 110.0,
+      "unknown_cells": 2,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 3 Month-ba365c194689",
+      "material": "znso4",
+      "published_total": 5.0,
+      "sum_of_numeric_cells": 5.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 3 1/2 Month-ba365c194689",
+      "material": "urea",
+      "published_total": 100.0,
+      "sum_of_numeric_cells": 100.0,
+      "unknown_cells": 1,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 3 1/2 Month-ba365c194689",
+      "material": "tsp",
+      "published_total": 55.0,
+      "sum_of_numeric_cells": 55.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 3 1/2 Month-ba365c194689",
+      "material": "mop",
+      "published_total": 110.0,
+      "sum_of_numeric_cells": 110.0,
+      "unknown_cells": 2,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 3 1/2 Month-ba365c194689",
+      "material": "znso4",
+      "published_total": 5.0,
+      "sum_of_numeric_cells": 5.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 4 Month-ba365c194689",
+      "material": "urea",
+      "published_total": 100.0,
+      "sum_of_numeric_cells": 100.0,
+      "unknown_cells": 1,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 4 Month-ba365c194689",
+      "material": "tsp",
+      "published_total": 55.0,
+      "sum_of_numeric_cells": 55.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 4 Month-ba365c194689",
+      "material": "mop",
+      "published_total": 110.0,
+      "sum_of_numeric_cells": 110.0,
+      "unknown_cells": 2,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    },
+    {
+      "package_id": "rrdi_wz_rainfed-For 4 Month-ba365c194689",
+      "material": "znso4",
+      "published_total": 5.0,
+      "sum_of_numeric_cells": 5.0,
+      "unknown_cells": 4,
+      "status": "NUMERIC_CELLS_RECONCILE"
+    }
+  ],
+  "limitations": [
+    "Blank/dash quantities remain null; numeric sums do not establish blank=zero.",
+    "Geographic scope and prose exceptions require human review before lookup.",
+    "Prose-only exceptions (including Badulla tomato) are retained in section text, not synthesized into packages.",
+    "No soil threshold, manure or lime dataset is generated from unsupported claims.",
+    "Source effective dates and reuse permissions need review; retrieval time is not an effective date."
+  ]
+}
