@@ -1,6 +1,12 @@
 # AgriShield_AI -
 Agentic Part of AgriShield 
 
+## Experimental TabPFN crop scoring
+
+See [the implementation plan and test commands](tabpfn_implementation_plan.md).
+The `crop_ml` module validates the existing 22-crop dataset and benchmarks TabPFN
+against Random Forest. Dataset-only checks: `python -m unittest discover -s tests -v`.
+
 
 # Project Setup
 
