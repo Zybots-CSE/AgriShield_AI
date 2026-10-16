@@ -39,10 +39,30 @@ FARMGATE_PRICES_CSV = STEP3_DIR / "economic_data" / "dcs_farmgate_producer_price
 CROP_COST_BENCHMARKS_JSON = STEP3_DIR / "economic_data" / "crop_cultivation_cost_benchmarks.json"
 DISTRICT_CROP_RETURNS_JSON = STEP3_DIR / "economic_data" / "district_seasonal_crop_returns.json"
 
+# Phase 2 Datasets & Benchmarks
+PHASE2_DIR = WORKSPACE_ROOT / "Data" / "Phase 2"
+PHASE2_DRAFT_DIR = PHASE2_DIR / "datasets" / "draft"
+PHASE2_GN_DIR = PHASE2_DIR / "datasets" / "gn" / "draft"
+PHASE2_FERTILITY_DIR = PHASE2_DIR / "datasets" / "soil_fertility"
+PHASE2_PHYSICS_DIR = PHASE2_DIR / "datasets" / "soil_physics"
+
+PHASE2_FERT_RECOMMENDATIONS_CSV = PHASE2_DRAFT_DIR / "sri_lanka_fertilizer_recommendation_dataset.csv"
+PHASE2_FERT_RECOMMENDATIONS_JSON = PHASE2_DRAFT_DIR / "sri_lanka_fertilizer_recommendation_dataset.json"
+PHASE2_SEASON_TOTALS_CSV = PHASE2_DRAFT_DIR / "sri_lanka_fertilizer_season_totals.csv"
+PHASE2_GN_RECORDS_CSV = PHASE2_GN_DIR / "gn_records.csv"
+PHASE2_GN_RECORDS_JSON = PHASE2_GN_DIR / "gn_records.json"
+PHASE2_SOIL_PARAMETERS_CSV = PHASE2_FERTILITY_DIR / "sri_lanka_soil_fertility_parameters.csv"
+PHASE2_SOIL_INTERLOCKS_JSON = PHASE2_FERTILITY_DIR / "soil_health_interlock_rules.json"
+PHASE2_CRITICAL_LIMITS_JSON = PHASE2_FERTILITY_DIR / "soil_critical_deficiency_limits.json"
+PHASE2_CALIBRATION_JSON = PHASE2_FERTILITY_DIR / "soil_test_kit_calibration.json"
+PHASE2_SRICANSOL_PHYSICS_JSON = PHASE2_PHYSICS_DIR / "sricansol_soil_texture_benchmarks.json"
+
 # Trained ML Model Paths
 MODELS_DIR = WORKSPACE_ROOT / "agrishield_engine" / "models"
 RANDOM_FOREST_MODEL_PATH = MODELS_DIR / "random_forest_crop.joblib"
 LABEL_ENCODER_PATH = MODELS_DIR / "crop_label_encoder.joblib"
+WATER_TREATMENT_MODEL_PATH = MODELS_DIR / "water_treatment_model.joblib"
+WATER_TREATMENT_METADATA_PATH = MODELS_DIR / "water_treatment_metadata.joblib"
 
 # Server configuration
 API_HOST = os.getenv("AGRISHIELD_HOST", "0.0.0.0")

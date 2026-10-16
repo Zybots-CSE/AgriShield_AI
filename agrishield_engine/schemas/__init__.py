@@ -20,6 +20,20 @@ from .response import (
     RecommendationResponse,
     SoilDiagnosisResponse,
 )
+from .nutrition_water import (
+    CropContextInput,
+    InSeasonSoilTelemetry,
+    IrrigationWaterTelemetry,
+    NutritionWaterRequest,
+    SoilPhysicalProfile,
+    ChemicalRemediation,
+    IrrigationPrescription,
+    WaterTreatmentAdvisory,
+    StagedFertilizerEvent,
+    FertilizerProcurementSummary,
+    InSeasonNutritionPrescription,
+    NutritionWaterResponse,
+)
 
 __all__ = [
     "LocationInput",
@@ -40,4 +54,16 @@ __all__ = [
     "RejectedCropsSummary",
     "RecommendationResponse",
     "SoilDiagnosisResponse",
+    "CropContextInput",
+    "InSeasonSoilTelemetry",
+    "IrrigationWaterTelemetry",
+    "NutritionWaterRequest",
+    "SoilPhysicalProfile",
+    "ChemicalRemediation",
+    "IrrigationPrescription",
+    "WaterTreatmentAdvisory",
+    "StagedFertilizerEvent",
+    "FertilizerProcurementSummary",
+    "InSeasonNutritionPrescription",
+    "NutritionWaterResponse",
 ]

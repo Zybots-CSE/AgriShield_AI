@@ -30,6 +30,9 @@ from agrishield_engine.schemas import (
     RejectedCropRecord,
     RejectedCropsSummary,
     TrilingualCropNames,
+    NutritionWaterRequest,
+    NutritionWaterResponse,
+    WaterTreatmentAdvisory,
 )
 from agrishield_engine.core.spatial_resolver import SpatialAERResolver
 from agrishield_engine.core.physiological_gate import PhysiologicalGate
@@ -37,6 +40,9 @@ from agrishield_engine.core.ml_scorer import MLScorer
 from agrishield_engine.core.fertilizer_calculator import FertilizerCalculator
 from agrishield_engine.core.economic_prioritizer import EconomicPrioritizer
 from agrishield_engine.core.explainability import ExplainabilityEngine
+from agrishield_engine.core.water_treatment import WaterTreatmentEngine
+from agrishield_engine.core.ml_water_scorer import MLWaterTreatmentScorer
+from agrishield_engine.core.nutrition_engine import InSeasonNutritionEngine
 
 
 class RecommendationPipeline:
@@ -48,6 +54,9 @@ class RecommendationPipeline:
         self.fertilizer_calc = FertilizerCalculator()
         self.economic_prioritizer = EconomicPrioritizer()
         self.explainability = ExplainabilityEngine()
+        self.water_treatment_engine = WaterTreatmentEngine()
+        self.ml_water_scorer = MLWaterTreatmentScorer()
+        self.nutrition_engine = InSeasonNutritionEngine()
 
         # Load Crop Dictionary & Build Reverse Synonym Lookup
         with open(CROP_DICTIONARY_JSON, "r", encoding="utf-8") as f:
@@ -369,3 +378,120 @@ class RecommendationPipeline:
             spatial_context=spatial_ctx,
             soil_health_diagnostic=soil_health
         )
+
+    def run_nutrition_and_water_treatment(self, req: NutritionWaterRequest) -> NutritionWaterResponse:
+        """
+        Executes In-Season Decision Support (Track 2):
+        1. Spatial & physical soil profile resolution (SRICANSOL).
+        2. ML soil & water treatment classification.
+        3. Hydrological irrigation deficit & chemical remediation computation.
+        4. In-season staged fertilizer scheduling with dynamic probe telemetry multipliers.
+        """
+        req_id = f"REQ-NUTRI-{uuid.uuid4().hex[:8].upper()}"
+        timestamp = datetime.utcnow().isoformat() + "Z"
+
+        # 1. Resolve Location & Spatial Context
+        district = None
+        aer_code = None
+        soil_type_hint = None
+
+        if req.location:
+            lat = req.location.get("latitude")
+            lon = req.location.get("longitude")
+            district_fallback = req.location.get("district_fallback")
+            gnd_fallback = req.location.get("gnd_fallback")
+
+            if lat is not None and lon is not None:
+                aer_props = self.spatial_resolver.resolve_gps(float(lat), float(lon))
+                district = self.spatial_resolver.get_district_for_coords(float(lat), float(lon), district_fallback)
+                if aer_props:
+                    aer_code = aer_props.get("zone_code")
+                    soil_type_hint = aer_props.get("soil_type")
+            elif district_fallback:
+                district = district_fallback
+                aer_props = self.spatial_resolver.resolve_by_admin(district_fallback, gnd_fallback)
+                if aer_props:
+                    aer_code = aer_props.get("zone_code")
+                    soil_type_hint = aer_props.get("soil_type")
+
+        # 2. Resolve SRICANSOL Soil Physical Profile
+        soil_profile = self.water_treatment_engine.resolve_soil_profile(
+            district=district,
+            aer_code=aer_code,
+            soil_type_hint=soil_type_hint
+        )
+
+        # 3. ML Water & Soil Treatment Classification
+        crop_name = req.crop_context.crop_name
+        is_paddy = 1 if ("paddy" in crop_name.lower() or "rice" in crop_name.lower()) else 0
+
+        temp_c = 29.0
+        hum_pct = 75.0
+        rain_mm = 10.0
+        if req.environmental_telemetry:
+            temp_c = req.environmental_telemetry.get("temperature_c") or 29.0
+            hum_pct = req.environmental_telemetry.get("relative_humidity_pct") or 75.0
+            rain_mm = req.environmental_telemetry.get("rainfall_recent_mm") or 10.0
+
+        treatment_class, confidence = self.ml_water_scorer.predict_treatment(
+            soil_ph=req.soil_telemetry.ph,
+            ec_ds_m=req.soil_telemetry.ec_ds_m,
+            soil_moisture_pct=req.soil_telemetry.moisture_pct,
+            bulk_density=soil_profile.bulk_density_g_cm3,
+            sand_pct=60.0,
+            clay_pct=25.0,
+            temperature_c=temp_c,
+            humidity_pct=hum_pct,
+            rainfall_mm=rain_mm,
+            is_paddy=is_paddy
+        )
+
+        # 4. Hydrological & Chemical Water Treatment Prescription
+        field_acres = req.crop_context.field_size_acres
+        if req.crop_context.field_size_perches:
+            field_acres = req.crop_context.field_size_perches / 160.0
+
+        irr_water_ec = None
+        if req.irrigation_water_telemetry:
+            irr_water_ec = req.irrigation_water_telemetry.water_ec_ds_m
+
+        chemical_rem, irrigation_presc, drainage_alerts = self.water_treatment_engine.calculate_water_treatment_and_irrigation(
+            soil_profile=soil_profile,
+            soil_ph=req.soil_telemetry.ph,
+            soil_ec=req.soil_telemetry.ec_ds_m,
+            moisture_pct=req.soil_telemetry.moisture_pct,
+            crop_category="paddy" if is_paddy else "vegetable",
+            field_acres=field_acres,
+            irrigation_water_ec=irr_water_ec
+        )
+
+        water_advisory = WaterTreatmentAdvisory(
+            treatment_classification=treatment_class,
+            model_confidence_pct=confidence,
+            chemical_remediation=chemical_rem,
+            irrigation_prescription=irrigation_presc,
+            drainage_and_flood_alerts=drainage_alerts
+        )
+
+        # 5. In-Season Nutrition & Fertilizer Split Prescription
+        nutrition_presc = self.nutrition_engine.generate_nutrition_prescription(
+            crop_context=req.crop_context,
+            soil_telemetry=req.soil_telemetry,
+            district=district
+        )
+
+        # 6. Overall Status Determination
+        if chemical_rem.salinity_hazard or chemical_rem.acidity_hazard or irrigation_presc.water_stress_status == "WATERLOGGED_HAZARD":
+            status_code = "APPROVED_WITH_ACTIVE_INTERLOCKS"
+        else:
+            status_code = "APPROVED"
+
+        return NutritionWaterResponse(
+            request_id=req_id,
+            status=status_code,
+            timestamp=timestamp,
+            soil_physical_profile=soil_profile,
+            water_treatment_advisory=water_advisory,
+            nutrition_prescription=nutrition_presc
+        )
+

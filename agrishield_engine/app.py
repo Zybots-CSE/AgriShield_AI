@@ -15,6 +15,8 @@ from agrishield_engine.schemas import (
     RecommendationResponse,
     SoilDiagnosisRequest,
     SoilDiagnosisResponse,
+    NutritionWaterRequest,
+    NutritionWaterResponse,
 )
 from agrishield_engine.core.pipeline import RecommendationPipeline
 from agrishield_engine.config import API_HOST, API_PORT
@@ -103,6 +105,28 @@ async def diagnose_soil(request: SoilDiagnosisRequest):
         raise HTTPException(
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
             detail=f"Soil diagnostic execution error: {str(e)}"
+        )
+
+
+@app.post(
+    "/api/v1/nutrition-water-treatment",
+    response_model=NutritionWaterResponse,
+    status_code=status.HTTP_200_OK,
+    tags=["In-Season Nutrition & Water"],
+    summary="In-season crop nutrition, soil health remediation, and water treatment recommendations",
+    description="Ingests hardware probe telemetry (pH, EC, moisture, NPK, environmental conditions) along with current crop, growth stage, and landholding. Runs SRICANSOL physical profiling, ML water treatment diagnostic, hydrological irrigation deficit calculation, and audited DOA/RRDI/HORDI staged fertilizer split scheduling in 50 kg sacks, retail kg, and perch grams."
+)
+async def recommend_nutrition_and_water(request: NutritionWaterRequest):
+    try:
+        pipe = get_pipeline()
+        response = pipe.run_nutrition_and_water_treatment(request)
+        return response
+    except Exception as e:
+        import traceback
+        traceback.print_exc()
+        raise HTTPException(
+            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            detail=f"Nutrition and water treatment execution error: {str(e)}"
         )
 
 
