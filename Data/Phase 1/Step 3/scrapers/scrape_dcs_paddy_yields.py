@@ -33,17 +33,13 @@ DISTRICTS_25 = [
     "Polonnaruwa", "Puttalam", "Ratnapura", "Trincomalee", "Vavuniya"
 ]
 
-OUTPUT_PATHS = [
-    os.path.join(os.path.dirname(os.path.dirname(__file__)), "economic_data", "dcs_paddy_district_yields_timeseries.csv"),
-    os.path.join(os.path.dirname(os.path.dirname(__file__)), "Phase 1", "Step 3", "economic_data", "dcs_paddy_district_yields_timeseries.csv")
-]
+STEP3_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUTPUT_PATH = os.path.join(STEP3_DIR, "economic_data", "dcs_paddy_district_yields_timeseries.csv")
 
 def main():
     print("[*] Starting DCS Paddy Statistics Extractor...")
-    # Scraper structure and fallbacks
-    for out_path in OUTPUT_PATHS:
-        os.makedirs(os.path.dirname(out_path), exist_ok=True)
-    print(f"[*] Target destination: {OUTPUT_PATHS[0]}")
+    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    print(f"[*] Target destination: {OUTPUT_PATH}")
     print(f"[*] Catalogued {len(SEASONS_CATALOG)} seasons across {len(DISTRICTS_25)} districts.")
 
 if __name__ == "__main__":

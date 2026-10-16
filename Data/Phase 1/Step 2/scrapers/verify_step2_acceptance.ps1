@@ -1,8 +1,13 @@
 # Verification and Acceptance Testing for Step 2 Data Ingestion
 $ErrorActionPreference = "Stop"
 
-$workspaceRoot = "d:\University Academics\Semester 2.5\AgriTech - Zybots"
-$dataPath = Join-Path $workspaceRoot "Data"
+$scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+if ($scriptDir) {
+    $dataPath = Split-Path -Parent $scriptDir
+} else {
+    $workspaceRoot = "d:\University Academics\Semester 2.5\AgriTech - Zybots"
+    $dataPath = Join-Path $workspaceRoot "Data\Phase 1\Step 2"
+}
 
 Write-Host "============================================================"
 Write-Host " STEP 2 ACCEPTANCE CRITERIA VERIFICATION REPORT "

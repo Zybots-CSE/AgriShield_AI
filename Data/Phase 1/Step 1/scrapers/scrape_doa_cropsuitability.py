@@ -155,9 +155,9 @@ def main():
 
     print(f"[4/4] Writing extracted GND records ({len(all_gnd_records):,}) to CSV...")
     
+    base_step1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     target_dirs = [
-        os.path.abspath("data/administrative"),
-        os.path.abspath("Data/Phase 1/Step 1/administrative")
+        os.path.join(base_step1, "administrative")
     ]
     
     fieldnames = ["district", "ai_range", "gnd_name", "aer_code", "terrain", "major_soil", "annual_rf_mm"]

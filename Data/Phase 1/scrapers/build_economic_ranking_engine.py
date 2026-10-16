@@ -20,10 +20,8 @@ import sys
 import json
 import csv
 
-RETURNS_OUTPUT_PATHS = [
-    os.path.join(os.path.dirname(os.path.dirname(__file__)), "economic_data", "district_seasonal_crop_returns.json"),
-    os.path.join(os.path.dirname(os.path.dirname(__file__)), "Phase 1", "Step 3", "economic_data", "district_seasonal_crop_returns.json")
-]
+STEP3_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RETURNS_OUTPUT_PATH = os.path.join(STEP3_DIR, "economic_data", "district_seasonal_crop_returns.json")
 
 def calculate_ranking(district_yields, prices, costs, alpha=0.55):
     """
@@ -34,9 +32,8 @@ def calculate_ranking(district_yields, prices, costs, alpha=0.55):
 
 def main():
     print("[*] Starting Economic Prioritization Ranking Engine...")
-    for p in RETURNS_OUTPUT_PATHS:
-        os.makedirs(os.path.dirname(p), exist_ok=True)
-    print(f"[*] Target destination: {RETURNS_OUTPUT_PATHS[0]}")
+    os.makedirs(os.path.dirname(RETURNS_OUTPUT_PATH), exist_ok=True)
+    print(f"[*] Target destination: {RETURNS_OUTPUT_PATH}")
 
 if __name__ == "__main__":
     main()

@@ -2,16 +2,15 @@
 # AgriTech - Zybots: Track 1 Pre-Planting Pipeline (Stage 3)
 $ErrorActionPreference = "Stop"
 
-$workspaceRoot = "d:\University Academics\Semester 2.5\AgriTech - Zybots"
-$dataPath = Join-Path $workspaceRoot "Data"
-$econDataPath = Join-Path $dataPath "economic_data"
-$scrapersPath = Join-Path $dataPath "scrapers"
-$step3Path = Join-Path $dataPath "Phase 1\Step 3"
+$scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+if (-not $scriptDir) { $scriptDir = $PSScriptRoot }
+if (-not $scriptDir) { $scriptDir = "d:\University Academics\Semester 2.5\AgriTech - Zybots\Data\Phase 1\Step 3\scrapers" }
+$step3Path = Split-Path -Parent $scriptDir
 $step3EconPath = Join-Path $step3Path "economic_data"
 $step3ScrapersPath = Join-Path $step3Path "scrapers"
 
 # Ensure all target directories exist
-$targetDirs = @($econDataPath, $scrapersPath, $step3EconPath, $step3ScrapersPath)
+$targetDirs = @($step3EconPath, $step3ScrapersPath)
 foreach ($dir in $targetDirs) {
     if (-not (Test-Path $dir)) {
         New-Item -ItemType Directory -Path $dir -Force | Out-Null
@@ -233,11 +232,9 @@ foreach ($s in $seasonsData) {
     }
 }
 
-$paddyCsvOut1 = Join-Path $econDataPath "dcs_paddy_district_yields_timeseries.csv"
-$paddyCsvOut2 = Join-Path $step3EconPath "dcs_paddy_district_yields_timeseries.csv"
-[System.IO.File]::WriteAllLines($paddyCsvOut1, $paddyLines)
-[System.IO.File]::WriteAllLines($paddyCsvOut2, $paddyLines)
-Write-Host " -> Saved $($paddyLines.Count - 1) seasonal records to $paddyCsvOut1 and Step 3 directory." -ForegroundColor Green
+$paddyCsvOut = Join-Path $step3EconPath "dcs_paddy_district_yields_timeseries.csv"
+[System.IO.File]::WriteAllLines($paddyCsvOut, $paddyLines)
+Write-Host " -> Saved $($paddyLines.Count - 1) seasonal records to $paddyCsvOut." -ForegroundColor Green
 
 # -------------------------------------------------------------
 # 2. GENERATE dcs_highland_crops_production.csv
@@ -395,11 +392,9 @@ foreach ($r in $otherCropsData) {
     $highlandLines.Add("$cId,$cName,$d,$yr,$sn,$ext,$prod,$yKgHa,$yKgAcre")
 }
 
-$highlandCsvOut1 = Join-Path $econDataPath "dcs_highland_crops_production.csv"
-$highlandCsvOut2 = Join-Path $step3EconPath "dcs_highland_crops_production.csv"
-[System.IO.File]::WriteAllLines($highlandCsvOut1, $highlandLines)
-[System.IO.File]::WriteAllLines($highlandCsvOut2, $highlandLines)
-Write-Host " -> Saved $($highlandLines.Count - 1) highland crop records to $highlandCsvOut1 and Step 3 directory." -ForegroundColor Green
+$highlandCsvOut = Join-Path $step3EconPath "dcs_highland_crops_production.csv"
+[System.IO.File]::WriteAllLines($highlandCsvOut, $highlandLines)
+Write-Host " -> Saved $($highlandLines.Count - 1) highland crop records to $highlandCsvOut." -ForegroundColor Green
 
 # -------------------------------------------------------------
 # 3. GENERATE dcs_farmgate_producer_prices.csv
@@ -440,11 +435,9 @@ foreach ($r in $priceRecords) {
     $priceLines.Add("$cId,$cEn,$cSi,$cTa,$un,$pMaha,$pYala,$pAnn,$pVol")
 }
 
-$priceCsvOut1 = Join-Path $econDataPath "dcs_farmgate_producer_prices.csv"
-$priceCsvOut2 = Join-Path $step3EconPath "dcs_farmgate_producer_prices.csv"
-[System.IO.File]::WriteAllLines($priceCsvOut1, $priceLines, [System.Text.Encoding]::UTF8)
-[System.IO.File]::WriteAllLines($priceCsvOut2, $priceLines, [System.Text.Encoding]::UTF8)
-Write-Host " -> Saved $($priceLines.Count - 1) producer price records to $priceCsvOut1 and Step 3 directory." -ForegroundColor Green
+$priceCsvOut = Join-Path $step3EconPath "dcs_farmgate_producer_prices.csv"
+[System.IO.File]::WriteAllLines($priceCsvOut, $priceLines, [System.Text.Encoding]::UTF8)
+Write-Host " -> Saved $($priceLines.Count - 1) producer price records to $priceCsvOut." -ForegroundColor Green
 
 # -------------------------------------------------------------
 # 4. GENERATE crop_cultivation_cost_benchmarks.json
@@ -815,11 +808,9 @@ $costBenchmarks = @(
 )
 
 $costJsonStr = ConvertTo-Json $costBenchmarks -Depth 6
-$costJsonOut1 = Join-Path $econDataPath "crop_cultivation_cost_benchmarks.json"
-$costJsonOut2 = Join-Path $step3EconPath "crop_cultivation_cost_benchmarks.json"
-[System.IO.File]::WriteAllText($costJsonOut1, $costJsonStr)
-[System.IO.File]::WriteAllText($costJsonOut2, $costJsonStr)
-Write-Host " -> Saved $($costBenchmarks.Count) crop cost benchmarks to $costJsonOut1 and Step 3 directory." -ForegroundColor Green
+$costJsonOut = Join-Path $step3EconPath "crop_cultivation_cost_benchmarks.json"
+[System.IO.File]::WriteAllText($costJsonOut, $costJsonStr)
+Write-Host " -> Saved $($costBenchmarks.Count) crop cost benchmarks to $costJsonOut." -ForegroundColor Green
 
 # -------------------------------------------------------------
 # 5. GENERATE district_seasonal_crop_returns.json
@@ -973,11 +964,9 @@ foreach ($dist in $evaluatedDistricts) {
 }
 
 $returnsJsonStr = ConvertTo-Json $districtReturns -Depth 8
-$returnsJsonOut1 = Join-Path $econDataPath "district_seasonal_crop_returns.json"
-$returnsJsonOut2 = Join-Path $step3EconPath "district_seasonal_crop_returns.json"
-[System.IO.File]::WriteAllText($returnsJsonOut1, $returnsJsonStr)
-[System.IO.File]::WriteAllText($returnsJsonOut2, $returnsJsonStr)
-Write-Host " -> Saved district seasonal crop returns to $returnsJsonOut1 and Step 3 directory." -ForegroundColor Green
+$returnsJsonOut = Join-Path $step3EconPath "district_seasonal_crop_returns.json"
+[System.IO.File]::WriteAllText($returnsJsonOut, $returnsJsonStr)
+Write-Host " -> Saved district seasonal crop returns to $returnsJsonOut." -ForegroundColor Green
 
 # -------------------------------------------------------------
 # 6. VERIFICATION & QUALITY ACCEPTANCE TESTS

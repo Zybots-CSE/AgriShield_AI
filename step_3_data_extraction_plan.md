@@ -125,10 +125,10 @@ This document details the reverse-engineered architecture, extraction scripts, s
 
 ## 3. Target File Schema & Directory Structure
 
-All extracted economic datasets, scripts, and precomputed return matrices will reside in the `Data/` folder under `economic_data/`:
+All extracted economic datasets, scripts, and precomputed return matrices reside in `Data/Phase 1/Step 3/`:
 
 ```
-Data/
+Data/Phase 1/Step 3/
 ├── economic_data/
 │   ├── dcs_paddy_district_yields_timeseries.csv # Historical Maha & Yala paddy yields (kg/ha)
 │   ├── dcs_highland_crops_production.csv        # Cash crops (onion, potato, chili, maize) by district
@@ -212,7 +212,7 @@ Data/
 3. **Rolling Average Calculation:**
    * Compute the 3-season rolling average yield for each district under both Irrigated and Rainfed conditions:
      $$\hat{Y}_{\text{paddy}, d, \text{irrigated}} = \frac{1}{3}\sum_{t=1}^3 Y_{\text{major}, d, t}$$
-4. **Export:** Save consolidated time series to `Data/economic_data/dcs_paddy_district_yields_timeseries.csv`.
+4. **Export:** Save consolidated time series to `Data/Phase 1/Step 3/economic_data/dcs_paddy_district_yields_timeseries.csv`.
 
 ---
 
@@ -226,7 +226,7 @@ Data/
    * Fetch pages via standard HTTP GET with browser headers.
    * Parse HTML tables to extract district-wise extent ($\text{ha}$) and production ($\text{MT}$).
    * Compute average productivity ($\text{kg/ha}$ and $\text{kg/acre}$) per district for each crop.
-3. **Export:** Save consolidated table to `Data/economic_data/dcs_highland_crops_production.csv`.
+3. **Export:** Save consolidated table to `Data/Phase 1/Step 3/economic_data/dcs_highland_crops_production.csv`.
 
 ---
 
@@ -237,7 +237,7 @@ Data/
    * Download the PDF and parse commodity price rows ($\text{LKR/kg}$).
    * Map commodities to standardized crop keys (`rice_samba`, `rice_nadu`, `maize`, `chili`, `big_onion`, `potato`, `cassava`, `cowpea`, `green_gram`).
    * Extract seasonal price variations (Maha price vs. Yala price) to model price drops during peak harvest windows.
-3. **Export:** Save to `Data/economic_data/dcs_farmgate_producer_prices.csv`.
+3. **Export:** Save to `Data/Phase 1/Step 3/economic_data/dcs_farmgate_producer_prices.csv`.
 
 ---
 

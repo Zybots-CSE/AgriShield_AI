@@ -26,16 +26,13 @@ TARGET_CROPS = [
     {"crop_id": "groundnut", "name": "Groundnut", "url_suffix": "SeasonalCrops"}
 ]
 
-OUTPUT_PATHS = [
-    os.path.join(os.path.dirname(os.path.dirname(__file__)), "economic_data", "dcs_highland_crops_production.csv"),
-    os.path.join(os.path.dirname(os.path.dirname(__file__)), "Phase 1", "Step 3", "economic_data", "dcs_highland_crops_production.csv")
-]
+STEP3_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUTPUT_PATH = os.path.join(STEP3_DIR, "economic_data", "dcs_highland_crops_production.csv")
 
 def main():
     print("[*] Starting DCS Highland Crops Extractor...")
-    for out_path in OUTPUT_PATHS:
-        os.makedirs(os.path.dirname(out_path), exist_ok=True)
-    print(f"[*] Target destination: {OUTPUT_PATHS[0]}")
+    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    print(f"[*] Target destination: {OUTPUT_PATH}")
     print(f"[*] Ingesting metrics for {len(TARGET_CROPS)} highland and cash crop varieties.")
 
 if __name__ == "__main__":
