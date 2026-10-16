@@ -1,13 +1,61 @@
 # AgriShield_AI -
 Agentic Part of AgriShield 
 
-## Experimental TabPFN crop scoring
+## Current pipeline: supplied Sri Lankan data only
+
+`sample_input.py` now uses an offline reference pipeline, with no pretrained model,
+Kaggle training rows, network requests, or third-party Python dependencies. It reads
+only these local sources:
+
+- `Data/ml_training/srilankan_crop_nutrient_benchmarks.csv`: 21 crop reference profiles.
+- `Data/administrative/srilanka_gnd_soil_aer_mapping.csv`: 10,834 source location rows.
+
+From the repository root:
+
+```powershell
+python sample_input.py
+python -m unittest discover -s tests -p test_local_pipeline.py -v
+```
+
+Edit `reading` in `sample_input.py`, or supply a JSON file:
+
+```powershell
+python sample_input.py --input examples/local_reading.json --limit 5
+```
+
+The example file contains an illustrative reading and a location present in the
+provided mapping; it is not a measured farm observation. Generated files:
+
+- `artifacts/local_pipeline/transformed_reference.json`: normalized crop/location
+  records, numeric reference values, source row counts, and SHA-256 hashes.
+- `artifacts/local_pipeline/recommendation.json`: input, matched location, crop
+  reference checks, ranking distances, rejected profiles, and missing-data warnings.
+
+Processing: validate and normalize the CSVs, resolve exact district/GN/optional AI
+range, filter rice reference variants by known climate group and water regime,
+check pH/EC against the local table, then rank remaining profiles by temperature
+distance followed by humidity distance. Ties use crop ID. Unknown or ambiguous
+locations produce errors rather than external lookups. Original files are unchanged.
+
+This is reference matching, not trained AI or a suitability probability. The tables
+contain targets and reference ranges, not labeled farm outcomes. N/P/K are **not**
+compared to fertilizer application targets, and rainfall is **not** scored because
+its reference period is unspecified. Missing EC is reported rather than invented.
+Non-rice regional eligibility, drainage checks, economic ranking, and fertilizer
+prescriptions are not implemented by this pipeline. The source tables still require
+independent agronomic review. No other `Data/` files are read by this entry point.
+
+## Legacy TabPFN experiment (separate from the current pipeline)
+
+The commands below describe the earlier Kaggle-based experiment. They are not used
+by the current `sample_input.py`. The current local pipeline needs neither CPU nor
+CUDA PyTorch; its run commands are above.
 
 See [the implementation plan and test commands](tabpfn_implementation_plan.md).
 The `crop_ml` module validates the existing 22-crop dataset and benchmarks TabPFN
 against Random Forest. Dataset-only checks: `python -m unittest discover -s tests -v`.
 
-### Run TabPFN on Windows: setup
+### Legacy TabPFN on Windows: setup
 
 Run these PowerShell commands from this repository's root. Use standard Windows
 CPython (not MSYS Python). If `.venv-tabpfn` already exists, skip its creation.
@@ -28,20 +76,7 @@ Install the CPU build of PyTorch:
 .\.venv-tabpfn\Scripts\python.exe -m pip install --force-reinstall torch --index-url https://download.pytorch.org/whl/cpu
 ```
 
-In `sample_input.py`, set:
-
-```python
-model = build_tabpfn(device="cpu", seed=42)
-```
-
-Edit the seven values in its `reading` dictionary, then run:
-
-```powershell
-$env:HF_HUB_DISABLE_XET = '1'
-.\.venv-tabpfn\Scripts\python.exe sample_input.py
-```
-
-To run the small dataset benchmark instead:
+Run the earlier small dataset benchmark:
 
 ```powershell
 .\.venv-tabpfn\Scripts\python.exe -m crop_ml.benchmark --model tabpfn --smoke --device cpu
@@ -72,18 +107,10 @@ Verify CUDA access before running the model:
 .\.venv-tabpfn\Scripts\python.exe -c "import torch; print('PyTorch:', torch.__version__); print('CUDA available:', torch.cuda.is_available()); print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'GPU unavailable')"
 ```
 
-Expect `CUDA available: True` and your NVIDIA GPU name. In `sample_input.py`, set:
-
-```python
-model = build_tabpfn(device="cuda", seed=42)
-```
-
-Then run your input or the small GPU benchmark:
+Expect `CUDA available: True` and your NVIDIA GPU name. Run the legacy GPU benchmark:
 
 ```powershell
 $env:HF_HUB_DISABLE_XET = '1'
-.\.venv-tabpfn\Scripts\python.exe sample_input.py
-# Alternative: evaluate a small holdout containing all 22 crop classes.
 .\.venv-tabpfn\Scripts\python.exe -m crop_ml.benchmark --model tabpfn --smoke --device cuda
 ```
 
@@ -93,8 +120,8 @@ applications or switch to the CPU instructions.
 
 ### Output and troubleshooting
 
-- `sample_input.py` prints the top three crop labels and model probabilities.
-  It reloads the model each run and currently prints only after inference finishes.
+- These legacy benchmarks evaluate the earlier crop-label classifier; the current
+  `sample_input.py` does not load that classifier.
 - The benchmark writes `artifacts/tabpfn/benchmark.json`. Successful execution has
   `run_status: "completed"` and a `tabpfn` entry under `results`. Remove `--smoke`
   for the full comparison dataset; use `--model all` to include Random Forest.

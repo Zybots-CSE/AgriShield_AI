@@ -1,9 +1,12 @@
-import numpy as np
+"""Transform and query only the supplied Sri Lankan Data/ reference tables."""
+import argparse
+import json
+from pathlib import Path
 
-from crop_ml.data import FEATURES, load_dataset
-from crop_ml.benchmark import build_tabpfn
+from crop_ml.local_pipeline import DataOnlyPipeline
 
-# Replace these example values with your incoming input.
+# Edit these readings or pass --input path/to/reading.json.
+# N/P/K and rainfall are retained but not scored because measurement bases differ.
 reading = {
     "N": 90,
     "P": 42,
@@ -14,16 +17,24 @@ reading = {
     "rainfall": 200,
 }
 
-# Load the reference training data and initialize the model.
-X, y = load_dataset()
-model = build_tabpfn(device="cuda", seed=42)
-model.fit(np.asarray(X), np.asarray(y))
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--input", type=Path, help="JSON reading; otherwise use the dictionary in this script")
+    parser.add_argument("--limit", type=int, default=5)
+    parser.add_argument("--output-dir", type=Path, default=Path("artifacts/local_pipeline"))
+    args = parser.parse_args()
+    payload = json.loads(args.input.read_text(encoding="utf-8-sig")) if args.input else reading
+    pipeline = DataOnlyPipeline()
+    result = pipeline.recommend(payload, limit=args.limit)
+    pipeline.transform(args.output_dir / "transformed_reference.json")
+    destination = args.output_dir / "recommendation.json"
+    destination.write_text(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False), encoding="utf-8")
+    for row in result["recommendations"]:
+        print(f"{row['crop_name']}: {row['status']}; {row['preference_distances']}")
+    for warning in result["warnings"]:
+        print("Note:", warning)
+    print(f"Full report: {destination.resolve()}")
 
-# Preserve the feature order expected by the model.
-sample = np.asarray([[reading[name] for name in FEATURES]], dtype=float)
 
-probabilities = model.predict_proba(sample)[0]
-top_indices = np.argsort(probabilities)[::-1][:3]
-
-for index in top_indices:
-    print(f"{model.classes_[index]}: {probabilities[index]:.2%}")
+if __name__ == "__main__":
+    main()

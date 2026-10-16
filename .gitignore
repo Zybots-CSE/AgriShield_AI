@@ -1,6 +1,7 @@
 # Byte-compiled / optimized / DLL files
 .venv-tabpfn/
 artifacts/tabpfn/
+artifacts/local_pipeline/
 __pycache__/
 *.py[codz]
 *$py.class
