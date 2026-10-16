@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "source": "DOA Sri Lanka & Soil Science Society Guidelines",
+    "system_layer": "Phase 2 Soil Health & Toxicity Interlocks",
+    "version": "1.0.0"
+  },
+  "safety_gates": [
+    {
+      "gate_id": "GATE_PH_ACIDITY_HAZARD",
+      "parameter": "soil_ph",
+      "condition": "value < 5.0",
+      "diagnostic": "Strongly acidic reaction; high risk of Al3+ and Fe2+ toxicity and P fixation.",
+      "action": "SUPPRESS_IMMEDIATE_TSP_BROADCAST",
+      "prescription": {
+        "amendment": "Agricultural Lime or Dolomite (CaCO3 . MgCO3)",
+        "dose_kg_per_ha_min": 500.0,
+        "dose_kg_per_ha_max": 1000.0,
+        "dose_kg_per_acre_min": 202.3,
+        "dose_kg_per_acre_max": 404.7,
+        "application_timing": "Incorporate 2 weeks prior to chemical fertilizer broadcasting"
+      }
+    },
+    {
+      "gate_id": "GATE_EC_SALINITY_HAZARD",
+      "parameter": "electrical_conductivity_ds_m",
+      "condition": "value > 2.0",
+      "diagnostic": "Elevated soil salinity; high osmotic pressure causes root plasmolysis and leaf tip burn.",
+      "action": "SUPPRESS_ALL_CHEMICAL_FERTILIZERS",
+      "prescription": {
+        "amendment": "None (Flush with clean water)",
+        "advisory": "Drain stagnant field water, flood with fresh water, and excavate perimeter trenches. Do not apply chemical Urea or MOP until EC drops below 1.5 dS/m."
+      }
+    },
+    {
+      "gate_id": "GATE_MOISTURE_EXCESS_UPLAND",
+      "parameter": "soil_moisture_pct",
+      "crop_category": "non_paddy",
+      "condition": "value > 85.0",
+      "diagnostic": "Anaerobic waterlogging in upland cash crops; severe risk of damping-off and root rot (Phytophthora/Pythium).",
+      "action": "HALT_FERTILIZER_BROADCAST",
+      "prescription": {
+        "amendment": "Drainage Enhancement",
+        "advisory": "Construct raised beds and clear drainage furrows immediately before broadcasting top dressings."
+      }
+    },
+    {
+      "gate_id": "GATE_OLSEN_P_ADJUSTMENT",
+      "parameter": "olsen_p_ppm",
+      "calibration_brackets": [
+        {
+          "bracket": "Very Low (< 5.0 ppm)",
+          "tsp_adjustment_pct": 125,
+          "action": "Increase basal TSP by 25%"
+        },
+        {
+          "bracket": "Low (5.0 - 10.0 ppm)",
+          "tsp_adjustment_pct": 100,
+          "action": "Apply standard recommended TSP baseline"
+        },
+        {
+          "bracket": "Medium (10.0 - 20.0 ppm)",
+          "tsp_adjustment_pct": 75,
+          "action": "Reduce basal TSP by 25%"
+        },
+        {
+          "bracket": "High (> 20.0 ppm)",
+          "tsp_adjustment_pct": 0,
+          "action": "Omit basal TSP; soil reserves are sufficient"
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE_EXCH_K_ADJUSTMENT",
+      "parameter": "exch_k_ppm",
+      "calibration_brackets": [
+        {
+          "bracket": "Low (< 60.0 ppm)",
+          "mop_adjustment_pct": 125,
+          "action": "Increase total MOP by 25%"
+        },
+        {
+          "bracket": "Medium (60.0 - 120.0 ppm)",
+          "mop_adjustment_pct": 100,
+          "action": "Apply standard recommended MOP baseline"
+        },
+        {
+          "bracket": "High (> 120.0 ppm)",
+          "mop_adjustment_pct": 60,
+          "action": "Reduce total MOP by 40%"
+        }
+      ]
+    }
+  ]
+}

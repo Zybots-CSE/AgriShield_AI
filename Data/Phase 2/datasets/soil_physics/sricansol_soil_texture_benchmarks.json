@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "source": "Soil Science Society of Sri Lanka (SSSSL) / SRICANSOL Monograph (Prof. R.B. Mapa et al.)",
+    "citation": "Soils of the Wet and Intermediate Zones of Sri Lanka; Soils of the Dry Zone of Sri Lanka",
+    "purpose": "Hardware sensor calibration layer adjusting raw EC and capacitive moisture to soil physical texture"
+  },
+  "soil_associations": [
+    {
+      "soil_group_id": "RBE",
+      "name": "Reddish Brown Earths",
+      "agro_climatic_zones": [
+        "Dry Zone",
+        "Intermediate Zone"
+      ],
+      "textural_class": "Sandy Clay Loam / Loam",
+      "bulk_density_g_cm3": 1.52,
+      "particle_size_distribution_pct": {
+        "sand": 62.0,
+        "silt": 10.0,
+        "clay": 28.0
+      },
+      "field_capacity_pct_vol": 22.0,
+      "permanent_wilting_point_pct_vol": 11.0,
+      "available_water_capacity_pct_vol": 11.0,
+      "sensor_capacitance_offset": 1.05
+    },
+    {
+      "soil_group_id": "LHG",
+      "name": "Low Humic Gley Soils",
+      "agro_climatic_zones": [
+        "Dry Zone",
+        "Intermediate Zone",
+        "Wet Zone Lowland"
+      ],
+      "textural_class": "Clay Loam / Silty Clay",
+      "bulk_density_g_cm3": 1.4,
+      "particle_size_distribution_pct": {
+        "sand": 38.0,
+        "silt": 18.0,
+        "clay": 44.0
+      },
+      "field_capacity_pct_vol": 32.0,
+      "permanent_wilting_point_pct_vol": 18.0,
+      "available_water_capacity_pct_vol": 14.0,
+      "sensor_capacitance_offset": 1.18
+    },
+    {
+      "soil_group_id": "RYP",
+      "name": "Red-Yellow Podzolic Soils",
+      "agro_climatic_zones": [
+        "Wet Zone (Up Country, Mid Country, Low Country)"
+      ],
+      "textural_class": "Sandy Clay Loam",
+      "bulk_density_g_cm3": 1.35,
+      "particle_size_distribution_pct": {
+        "sand": 45.0,
+        "silt": 20.0,
+        "clay": 35.0
+      },
+      "field_capacity_pct_vol": 28.0,
+      "permanent_wilting_point_pct_vol": 15.0,
+      "available_water_capacity_pct_vol": 13.0,
+      "sensor_capacitance_offset": 1.1
+    },
+    {
+      "soil_group_id": "NCB",
+      "name": "Noncalcic Brown Soils",
+      "agro_climatic_zones": [
+        "Intermediate Zone",
+        "Dry Zone (Ampara, Batticaloa)"
+      ],
+      "textural_class": "Sandy Loam",
+      "bulk_density_g_cm3": 1.58,
+      "particle_size_distribution_pct": {
+        "sand": 70.0,
+        "silt": 12.0,
+        "clay": 18.0
+      },
+      "field_capacity_pct_vol": 18.0,
+      "permanent_wilting_point_pct_vol": 8.0,
+      "available_water_capacity_pct_vol": 10.0,
+      "sensor_capacitance_offset": 0.98
+    },
+    {
+      "soil_group_id": "LATOSOLS",
+      "name": "Calcic Latosols",
+      "agro_climatic_zones": [
+        "Dry Zone (Jaffna Peninsula, Mannar)"
+      ],
+      "textural_class": "Sandy Loam / Loam",
+      "bulk_density_g_cm3": 1.48,
+      "particle_size_distribution_pct": {
+        "sand": 55.0,
+        "silt": 13.0,
+        "clay": 32.0
+      },
+      "field_capacity_pct_vol": 24.0,
+      "permanent_wilting_point_pct_vol": 12.0,
+      "available_water_capacity_pct_vol": 12.0,
+      "sensor_capacitance_offset": 1.02
+    },
+    {
+      "soil_group_id": "REGOSOLS",
+      "name": "Sandy Regosols",
+      "agro_climatic_zones": [
+        "Coastal Sands (Kalpitiya, Batticaloa, Hambantota)"
+      ],
+      "textural_class": "Sand",
+      "bulk_density_g_cm3": 1.65,
+      "particle_size_distribution_pct": {
+        "sand": 92.0,
+        "silt": 4.0,
+        "clay": 4.0
+      },
+      "field_capacity_pct_vol": 8.0,
+      "permanent_wilting_point_pct_vol": 3.0,
+      "available_water_capacity_pct_vol": 5.0,
+      "sensor_capacitance_offset": 0.85
+    },
+    {
+      "soil_group_id": "ALLUVIAL",
+      "name": "Alluvial Soils",
+      "agro_climatic_zones": [
+        "Floodplains (Mahaweli, Kelani, Kalu Ganga)"
+      ],
+      "textural_class": "Variable Silt Loam / Clay",
+      "bulk_density_g_cm3": 1.42,
+      "particle_size_distribution_pct": {
+        "sand": 40.0,
+        "silt": 35.0,
+        "clay": 25.0
+      },
+      "field_capacity_pct_vol": 30.0,
+      "permanent_wilting_point_pct_vol": 16.0,
+      "available_water_capacity_pct_vol": 14.0,
+      "sensor_capacitance_offset": 1.12
+    }
+  ]
+}
