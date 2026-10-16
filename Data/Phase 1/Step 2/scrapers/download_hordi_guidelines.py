@@ -87,43 +87,30 @@ def download_file(url, dest_path):
 
 def main():
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    workspace_dir = os.path.dirname(script_dir)
-    phase1_step2_dir = os.path.join(workspace_dir, "Phase 1", "Step 2")
+    step2_dir = os.path.dirname(script_dir)
 
     print("=== Downloading Google Drive Resources (HORDI & RRDI) ===")
     for filename, info in HORDI_RESOURCES.items():
-        dest1 = os.path.join(workspace_dir, info["folder"], filename)
-        dest2 = os.path.join(phase1_step2_dir, info["folder"], filename)
-        os.makedirs(os.path.dirname(dest1), exist_ok=True)
-        os.makedirs(os.path.dirname(dest2), exist_ok=True)
+        dest = os.path.join(step2_dir, info["folder"], filename)
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
 
-        if os.path.exists(dest1) and os.path.getsize(dest1) > 10000:
-            print(f"  Already cached: {filename} ({os.path.getsize(dest1):,} bytes)")
-            if not os.path.exists(dest2):
-                shutil.copy2(dest1, dest2)
+        if os.path.exists(dest) and os.path.getsize(dest) > 10000:
+            print(f"  Already cached: {filename} ({os.path.getsize(dest):,} bytes)")
             continue
 
         url = f"https://drive.google.com/uc?export=download&id={info['drive_id']}"
-        success = download_file(url, dest1)
-        if success and os.path.exists(dest1):
-            shutil.copy2(dest1, dest2)
+        success = download_file(url, dest)
 
     print("\n=== Downloading DOA Soil Survey Literature PDFs ===")
     for filename, info in DOA_LITERATURE_RESOURCES.items():
-        dest1 = os.path.join(workspace_dir, info["folder"], filename)
-        dest2 = os.path.join(phase1_step2_dir, info["folder"], filename)
-        os.makedirs(os.path.dirname(dest1), exist_ok=True)
-        os.makedirs(os.path.dirname(dest2), exist_ok=True)
+        dest = os.path.join(step2_dir, info["folder"], filename)
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
 
-        if os.path.exists(dest1) and os.path.getsize(dest1) > 1000:
-            print(f"  Already cached: {filename} ({os.path.getsize(dest1):,} bytes)")
-            if not os.path.exists(dest2):
-                shutil.copy2(dest1, dest2)
+        if os.path.exists(dest) and os.path.getsize(dest) > 1000:
+            print(f"  Already cached: {filename} ({os.path.getsize(dest):,} bytes)")
             continue
 
-        success = download_file(info["url"], dest1)
-        if success and os.path.exists(dest1):
-            shutil.copy2(dest1, dest2)
+        success = download_file(info["url"], dest)
 
     print("\nHORDI & DOA literature acquisition completed.")
 

@@ -1,0 +1,43 @@
+from .request import (
+    LocationInput,
+    SoilTelemetryInput,
+    EnvironmentalTelemetryInput,
+    FarmContextInput,
+    RecommendationRequest,
+    SoilDiagnosisRequest,
+)
+from .response import (
+    TrilingualCropNames,
+    SpatialContext,
+    SoilRemediationAlert,
+    SoilHealthDiagnostic,
+    FertilizerStage,
+    CommercialFertilizerPrescription,
+    FinancialProjections,
+    CropRecommendation,
+    RejectedCropRecord,
+    RejectedCropsSummary,
+    RecommendationResponse,
+    SoilDiagnosisResponse,
+)
+
+__all__ = [
+    "LocationInput",
+    "SoilTelemetryInput",
+    "EnvironmentalTelemetryInput",
+    "FarmContextInput",
+    "RecommendationRequest",
+    "SoilDiagnosisRequest",
+    "TrilingualCropNames",
+    "SpatialContext",
+    "SoilRemediationAlert",
+    "SoilHealthDiagnostic",
+    "FertilizerStage",
+    "CommercialFertilizerPrescription",
+    "FinancialProjections",
+    "CropRecommendation",
+    "RejectedCropRecord",
+    "RejectedCropsSummary",
+    "RecommendationResponse",
+    "SoilDiagnosisResponse",
+]

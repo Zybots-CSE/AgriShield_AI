@@ -237,9 +237,9 @@ def main():
     }
 
     print("[3/4] Writing output files to spatial directories...")
+    base_step1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     target_dirs = [
-        os.path.abspath("data/spatial"),
-        os.path.abspath("Data/Phase 1/Step 1/spatial")
+        os.path.join(base_step1, "spatial")
     ]
     
     for d in target_dirs:

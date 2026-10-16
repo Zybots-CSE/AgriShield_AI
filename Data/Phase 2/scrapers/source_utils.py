@@ -39,13 +39,29 @@ class SourceStore:
             raise ValueError('Only HTTPS sources are accepted')
         meta_path = self.directory / (key + '.json')
         if self.offline:
-            meta = json.loads(meta_path.read_text())
+            meta = json.loads(meta_path.read_text(encoding='utf-8'))
             if meta['requested_url'] != url:
                 raise ValueError('Snapshot URL does not match source')
             raw = (self.directory / meta['snapshot_file']).read_bytes()
             if hashlib.sha256(raw).hexdigest() != meta['sha256']:
                 raise ValueError('Snapshot checksum mismatch: ' + key)
-        else:
+        elif meta_path.exists():
+            try:
+                meta = json.loads(meta_path.read_text(encoding='utf-8'))
+                snap_path = self.directory / meta['snapshot_file']
+                if snap_path.exists():
+                    raw = snap_path.read_bytes()
+                    if hashlib.sha256(raw).hexdigest() == meta['sha256']:
+                        encoding = meta.get('encoding') or 'utf-8'
+                        try:
+                            decoded = raw.decode(encoding)
+                        except UnicodeDecodeError:
+                            decoded = raw.decode('utf-8', errors='replace')
+                        return soup(decoded), meta
+            except Exception:
+                pass
+
+        if not self.offline and (not meta_path.exists() or 'raw' not in locals()):
             time.sleep(max(0, self.delay - (time.monotonic() - self.last_request)))
             request = Request(url, headers={'User-Agent': 'AgriShieldResearch/0.1 (source-table audit)'})
             try:
@@ -66,10 +82,15 @@ class SourceStore:
                             'last_modified': response.headers.get('Last-Modified'),
                             'etag': response.headers.get('ETag')}
                 (self.directory / filename).write_bytes(raw)
-                meta_path.write_text(json.dumps(meta, indent=2) + '\n')
+                meta_path.write_text(json.dumps(meta, indent=2) + '\n', encoding='utf-8')
             finally:
                 self.last_request = time.monotonic()
-        return soup(raw.decode(meta['encoding'])), meta
+        encoding = meta.get('encoding') or 'utf-8'
+        try:
+            decoded = raw.decode(encoding)
+        except UnicodeDecodeError:
+            decoded = raw.decode('utf-8', errors='replace')
+        return soup(decoded), meta
 
 
 def table_grid(table):

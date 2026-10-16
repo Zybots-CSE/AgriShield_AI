@@ -8,12 +8,15 @@ This folder contains all datasets, official source PDFs, benchmarks, and scrapin
 
 ```
 Data/Phase 1/Step 3/
-├── economic_data/
+├── step_3_exploratory_data_analysis.ipynb       # Interactive EDA Notebook with statistical & live ranking simulation
+├── README.md                                    # This directory documentation
+├── economic_data/                               # Harmonized datasets, cost models, and source PDFs
 │   ├── dcs_paddy_district_yields_timeseries.csv # Historical 6-season paddy yields (kg/ha) across 25 districts
 │   ├── dcs_highland_crops_production.csv        # Cash crops (onion, potato, chili, maize, legumes) by district
 │   ├── dcs_farmgate_producer_prices.csv         # Farmgate commodity prices (LKR/kg) with trilingual names
 │   ├── crop_cultivation_cost_benchmarks.json    # SEPC production cost breakdowns per acre (5 components)
 │   ├── district_seasonal_crop_returns.json      # Precomputed net returns, economic scores & rankings
+│   ├── README.md                                # Detailed dataset dictionary and schemas
 │   └── raw_pdfs/                                # Official source reports from Department of Census & Statistics
 │       ├── DCS_Abstract_Table_8.15_Producer_Prices.pdf
 │       ├── DCS_Paddy_2024_2025Maha_Metric.pdf
@@ -22,13 +25,28 @@ Data/Phase 1/Step 3/
 │       ├── DCS_Paddy_2023Yala_Metric.pdf
 │       ├── DCS_Paddy_2022_2023Maha_Metric.pdf
 │       └── DCS_Paddy_2022Yala_Metric.pdf
-└── scrapers/
+└── scrapers/                                    # Automated ingestion, builders, and acceptance tests
     ├── build_step3_datasets.ps1                 # Master compiler & automated acceptance test suite
     ├── scrape_dcs_paddy_yields.py               # DCS seasonal paddy statistics extractor
     ├── scrape_dcs_highland_crops.py             # Highland cash crops production extractor
     ├── extract_farmgate_prices.py               # Table 8.15 farmgate prices and SEPC cost benchmarks extractor
-    └── build_economic_ranking_engine.py         # Multi-objective economic ranking & hazard flagging engine
+    ├── build_economic_ranking_engine.py         # Multi-objective economic ranking & hazard flagging engine
+    └── README.md                                # Scraper documentation and execution commands
 ```
+
+---
+
+## Primary Deliverable: Interactive EDA Notebook
+
+The full exploratory analysis, statistical evaluations, schema validations, and end-to-end integration simulation are consolidated in **[`step_3_exploratory_data_analysis.ipynb`](./step_3_exploratory_data_analysis.ipynb)**:
+* **Dataset Inventory & Hygiene:** 100% data completeness checks, temporal validation (2022–2025), and 25-district coverage.
+* **Visual & Statistical EDA:** 
+  - Paddy productivity comparisons across Major Irrigation, Minor Irrigation, and Rainfed schemes.
+  - Cash crop yield distributions (Big Onion, Potato, Maize, Chili, Cassava).
+  - Farmgate commodity prices and Maha vs. Yala seasonal price spreads.
+  - Price volatility index ($\sigma_p$) vs. gross return risk-matrix.
+  - Production cost component breakdowns (Land Prep, Seeds, Fertilizer, Agro-chemicals, Labor).
+* **Live Decision Support Simulation:** An interactive recommendation cell combining Stage 2 agronomic compatibility with Stage 3 economic optimization ($R_c$), dynamic $\alpha$ soil-stress penalty adjustment, and negative net margin hazard warning flags.
 
 ---
 

@@ -1,9 +1,12 @@
 # PowerShell script to generate agronomic schedules and nutrient benchmarks
 $ErrorActionPreference = "Stop"
 
-$workspaceRoot = "d:\University Academics\Semester 2.5\AgriTech - Zybots"
-$dataPath = Join-Path $workspaceRoot "Data"
-$phase1Step2Path = Join-Path $dataPath "Phase 1\Step 2"
+$scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+if ($scriptDir) {
+    $phase1Step2Path = Split-Path -Parent $scriptDir
+} else {
+    $phase1Step2Path = "d:\University Academics\Semester 2.5\AgriTech - Zybots\Data\Phase 1\Step 2"
+}
 
 # -------------------------------------------------------------
 # 1. RRDI Rice Fertilizer Schedules
@@ -220,7 +223,6 @@ $rrdiSchedules = @(
 )
 
 $rrdiJsonStr = $rrdiSchedules | ConvertTo-Json -Depth 6
-[System.IO.File]::WriteAllText((Join-Path $dataPath "agronomic_schedules\rrdi_rice_fertilizer_schedules.json"), $rrdiJsonStr, [System.Text.Encoding]::UTF8)
 [System.IO.File]::WriteAllText((Join-Path $phase1Step2Path "agronomic_schedules\rrdi_rice_fertilizer_schedules.json"), $rrdiJsonStr, [System.Text.Encoding]::UTF8)
 Write-Host "Exported rrdi_rice_fertilizer_schedules.json (12 complete schedules across 4 zones)."
 
@@ -343,7 +345,6 @@ $hordiMatrices = @{
 }
 
 $hordiJsonStr = $hordiMatrices | ConvertTo-Json -Depth 6
-[System.IO.File]::WriteAllText((Join-Path $dataPath "agronomic_schedules\hordi_vegetable_nutrient_matrices.json"), $hordiJsonStr, [System.Text.Encoding]::UTF8)
 [System.IO.File]::WriteAllText((Join-Path $phase1Step2Path "agronomic_schedules\hordi_vegetable_nutrient_matrices.json"), $hordiJsonStr, [System.Text.Encoding]::UTF8)
 Write-Host "Exported hordi_vegetable_nutrient_matrices.json."
 
@@ -396,7 +397,6 @@ $criticalLimits = @{
 }
 
 $critJsonStr = $criticalLimits | ConvertTo-Json -Depth 6
-[System.IO.File]::WriteAllText((Join-Path $dataPath "national_soil_survey\soil_critical_deficiency_limits.json"), $critJsonStr, [System.Text.Encoding]::UTF8)
 [System.IO.File]::WriteAllText((Join-Path $phase1Step2Path "national_soil_survey\soil_critical_deficiency_limits.json"), $critJsonStr, [System.Text.Encoding]::UTF8)
 Write-Host "Exported soil_critical_deficiency_limits.json."
 
@@ -429,7 +429,6 @@ $benchmarkRows = @(
     "cassava,Cassava (Manioc),Tuber,80,40,100,5.0,6.5,1.5,22,32,70,1100"
 )
 
-[System.IO.File]::WriteAllLines((Join-Path $dataPath "ml_training\srilankan_crop_nutrient_benchmarks.csv"), $benchmarkRows, [System.Text.Encoding]::UTF8)
 [System.IO.File]::WriteAllLines((Join-Path $phase1Step2Path "ml_training\srilankan_crop_nutrient_benchmarks.csv"), $benchmarkRows, [System.Text.Encoding]::UTF8)
 Write-Host "Exported srilankan_crop_nutrient_benchmarks.csv."
 

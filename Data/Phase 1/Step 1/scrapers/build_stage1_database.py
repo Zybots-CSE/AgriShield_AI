@@ -473,15 +473,15 @@ def run_verification_tests(db_path, geojson_path):
     print("\n[3/3] All Acceptance Criteria Passed with 100% Success!")
 
 def main():
-    csv_path = os.path.abspath("data/administrative/srilanka_gnd_soil_aer_mapping.csv")
-    aer_json = os.path.abspath("data/spatial/aer_summary.json")
-    physio_json = os.path.abspath("data/physiological/crop_physiological_limits.json")
-    dict_json = os.path.abspath("data/physiological/crop_dictionary.json")
-    geojson_path = os.path.abspath("data/spatial/nrmc_aer_boundaries.geojson")
+    base_step1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    csv_path = os.path.join(base_step1, "administrative", "srilanka_gnd_soil_aer_mapping.csv")
+    aer_json = os.path.join(base_step1, "spatial", "aer_summary.json")
+    physio_json = os.path.join(base_step1, "physiological", "crop_physiological_limits.json")
+    dict_json = os.path.join(base_step1, "physiological", "crop_dictionary.json")
+    geojson_path = os.path.join(base_step1, "spatial", "nrmc_aer_boundaries.geojson")
     
     db_paths = [
-        os.path.abspath("data/administrative/srilanka_agri_admin_lookup.sqlite"),
-        os.path.abspath("Data/Phase 1/Step 1/administrative/srilanka_agri_admin_lookup.sqlite")
+        os.path.join(base_step1, "administrative", "srilanka_agri_admin_lookup.sqlite")
     ]
     
     build_sqlite_database(csv_path, aer_json, physio_json, dict_json, db_paths)

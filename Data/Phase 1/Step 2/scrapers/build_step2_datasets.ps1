@@ -1,16 +1,15 @@
 # PowerShell script to process Step 2 datasets
 $ErrorActionPreference = "Stop"
 
-$workspaceRoot = "d:\University Academics\Semester 2.5\AgriTech - Zybots"
-$dataPath = Join-Path $workspaceRoot "Data"
-$phase1Step2Path = Join-Path $dataPath "Phase 1\Step 2"
+$scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+if ($scriptDir) {
+    $phase1Step2Path = Split-Path -Parent $scriptDir
+} else {
+    $phase1Step2Path = "d:\University Academics\Semester 2.5\AgriTech - Zybots\Data\Phase 1\Step 2"
+}
 
-# Ensure target directories exist in both Data and Phase 1/Step 2
+# Ensure target directories exist in Phase 1/Step 2
 $directories = @(
-    (Join-Path $dataPath "ml_training"),
-    (Join-Path $dataPath "agronomic_schedules"),
-    (Join-Path $dataPath "national_soil_survey"),
-    (Join-Path $dataPath "scrapers"),
     (Join-Path $phase1Step2Path "ml_training"),
     (Join-Path $phase1Step2Path "agronomic_schedules"),
     (Join-Path $phase1Step2Path "national_soil_survey"),
@@ -121,11 +120,9 @@ foreach ($f in $features) {
     }
 }
 
-$csvOut1 = Join-Path $dataPath "national_soil_survey\srilanka_soil_fertility_2856_points.csv"
-$csvOut2 = Join-Path $phase1Step2Path "national_soil_survey\srilanka_soil_fertility_2856_points.csv"
-[System.IO.File]::WriteAllLines($csvOut1, $csvLines, [System.Text.Encoding]::UTF8)
-[System.IO.File]::WriteAllLines($csvOut2, $csvLines, [System.Text.Encoding]::UTF8)
-Write-Host "Exported 2,856 survey points to CSV at both locations."
+$csvOut = Join-Path $phase1Step2Path "national_soil_survey\srilanka_soil_fertility_2856_points.csv"
+[System.IO.File]::WriteAllLines($csvOut, $csvLines, [System.Text.Encoding]::UTF8)
+Write-Host "Exported 2,856 survey points to CSV at $csvOut."
 
 # Compute District Baseline JSON
 $districtBaselines = @{
@@ -148,17 +145,14 @@ $districtBaselines = @{
     "districts" = $districtStats
 }
 
-$jsonBaseline1 = Join-Path $dataPath "national_soil_survey\district_soil_fertility_baselines.json"
-$jsonBaseline2 = Join-Path $phase1Step2Path "national_soil_survey\district_soil_fertility_baselines.json"
+$jsonBaseline = Join-Path $phase1Step2Path "national_soil_survey\district_soil_fertility_baselines.json"
 $jsonOutStr = $districtBaselines | ConvertTo-Json -Depth 6
-[System.IO.File]::WriteAllText($jsonBaseline1, $jsonOutStr, [System.Text.Encoding]::UTF8)
-[System.IO.File]::WriteAllText($jsonBaseline2, $jsonOutStr, [System.Text.Encoding]::UTF8)
-Write-Host "Exported district_soil_fertility_baselines.json."
+[System.IO.File]::WriteAllText($jsonBaseline, $jsonOutStr, [System.Text.Encoding]::UTF8)
+Write-Host "Exported district_soil_fertility_baselines.json to $jsonBaseline."
 
 # Copy Kaggle crop recommendation dataset
 $srcKaggle = Join-Path $phase1Step2Path "kaggle\Crop_recommendation.csv"
 if (Test-Path $srcKaggle) {
-    Copy-Item -Path $srcKaggle -Destination (Join-Path $dataPath "ml_training\crop_recommendation_kaggle.csv") -Force
     Copy-Item -Path $srcKaggle -Destination (Join-Path $phase1Step2Path "ml_training\crop_recommendation_kaggle.csv") -Force
     Write-Host "Synchronized Kaggle dataset to ml_training/crop_recommendation_kaggle.csv."
 }

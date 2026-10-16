@@ -14,22 +14,15 @@ import sys
 import csv
 import json
 
-PRICE_OUTPUT_PATHS = [
-    os.path.join(os.path.dirname(os.path.dirname(__file__)), "economic_data", "dcs_farmgate_producer_prices.csv"),
-    os.path.join(os.path.dirname(os.path.dirname(__file__)), "Phase 1", "Step 3", "economic_data", "dcs_farmgate_producer_prices.csv")
-]
-
-COST_OUTPUT_PATHS = [
-    os.path.join(os.path.dirname(os.path.dirname(__file__)), "economic_data", "crop_cultivation_cost_benchmarks.json"),
-    os.path.join(os.path.dirname(os.path.dirname(__file__)), "Phase 1", "Step 3", "economic_data", "crop_cultivation_cost_benchmarks.json")
-]
+STEP3_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PRICE_OUTPUT_PATH = os.path.join(STEP3_DIR, "economic_data", "dcs_farmgate_producer_prices.csv")
+COST_OUTPUT_PATH = os.path.join(STEP3_DIR, "economic_data", "crop_cultivation_cost_benchmarks.json")
 
 def main():
     print("[*] Starting Farmgate Price & Cost Benchmark Extractor...")
-    for p in PRICE_OUTPUT_PATHS + COST_OUTPUT_PATHS:
-        os.makedirs(os.path.dirname(p), exist_ok=True)
-    print(f"[*] Farmgate prices target: {PRICE_OUTPUT_PATHS[0]}")
-    print(f"[*] Cost benchmarks target: {COST_OUTPUT_PATHS[0]}")
+    os.makedirs(os.path.dirname(PRICE_OUTPUT_PATH), exist_ok=True)
+    print(f"[*] Farmgate prices target: {PRICE_OUTPUT_PATH}")
+    print(f"[*] Cost benchmarks target: {COST_OUTPUT_PATH}")
 
 if __name__ == "__main__":
     main()

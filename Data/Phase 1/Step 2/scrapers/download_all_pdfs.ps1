@@ -1,16 +1,17 @@
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $ErrorActionPreference = "Continue"
 
-$workspaceRoot = "d:\University Academics\Semester 2.5\AgriTech - Zybots"
-$dataPath = Join-Path $workspaceRoot "Data"
-$phase1Step2Path = Join-Path $dataPath "Phase 1\Step 2"
+$scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+if ($scriptDir) {
+    $phase1Step2Path = Split-Path -Parent $scriptDir
+} else {
+    $phase1Step2Path = "d:\University Academics\Semester 2.5\AgriTech - Zybots\Data\Phase 1\Step 2"
+}
 
-$hordiDir1 = Join-Path $dataPath "agronomic_schedules\raw_pdfs"
-$hordiDir2 = Join-Path $phase1Step2Path "agronomic_schedules\raw_pdfs"
-$soilLitDir1 = Join-Path $dataPath "national_soil_survey\literature_pdfs"
-$soilLitDir2 = Join-Path $phase1Step2Path "national_soil_survey\literature_pdfs"
+$hordiDir = Join-Path $phase1Step2Path "agronomic_schedules\raw_pdfs"
+$soilLitDir = Join-Path $phase1Step2Path "national_soil_survey\literature_pdfs"
 
-foreach ($d in @($hordiDir1, $hordiDir2, $soilLitDir1, $soilLitDir2)) {
+foreach ($d in @($hordiDir, $soilLitDir)) {
     if (-not (Test-Path $d)) {
         New-Item -ItemType Directory -Path $d -Force | Out-Null
     }
@@ -32,22 +33,19 @@ $googleDriveFiles = @{
 Write-Host "=== 1. Downloading HORDI & RRDI Google Drive PDFs ==="
 foreach ($fname in $googleDriveFiles.Keys) {
     $driveId = $googleDriveFiles[$fname]
-    $dest1 = Join-Path $hordiDir1 $fname
-    $dest2 = Join-Path $hordiDir2 $fname
+    $dest = Join-Path $hordiDir $fname
     
-    if ((Test-Path $dest1) -and ((Get-Item $dest1).Length -gt 10000)) {
-        Write-Host "Already exists: $fname ($((Get-Item $dest1).Length) bytes)"
-        if (-not (Test-Path $dest2)) { Copy-Item -Path $dest1 -Destination $dest2 -Force }
+    if ((Test-Path $dest) -and ((Get-Item $dest).Length -gt 10000)) {
+        Write-Host "Already exists: $fname ($((Get-Item $dest).Length) bytes)"
         continue
     }
 
     $url = "https://drive.google.com/uc?export=download&id=$driveId"
     Write-Host "Downloading $fname from $url ..."
     try {
-        $wc.DownloadFile($url, $dest1)
-        $size = (Get-Item $dest1).Length
+        $wc.DownloadFile($url, $dest)
+        $size = (Get-Item $dest).Length
         Write-Host "  Success: $fname ($size bytes)"
-        Copy-Item -Path $dest1 -Destination $dest2 -Force
     } catch {
         Write-Host "  Error downloading $fname : $_"
     }
@@ -62,21 +60,18 @@ $doaLiteratureFiles = @{
 Write-Host "`n=== 2. Downloading DOA Soil Survey Literature PDFs ==="
 foreach ($fname in $doaLiteratureFiles.Keys) {
     $url = $doaLiteratureFiles[$fname]
-    $dest1 = Join-Path $soilLitDir1 $fname
-    $dest2 = Join-Path $soilLitDir2 $fname
+    $dest = Join-Path $soilLitDir $fname
 
-    if ((Test-Path $dest1) -and ((Get-Item $dest1).Length -gt 1000)) {
-        Write-Host "Already exists: $fname ($((Get-Item $dest1).Length) bytes)"
-        if (-not (Test-Path $dest2)) { Copy-Item -Path $dest1 -Destination $dest2 -Force }
+    if ((Test-Path $dest) -and ((Get-Item $dest).Length -gt 1000)) {
+        Write-Host "Already exists: $fname ($((Get-Item $dest).Length) bytes)"
         continue
     }
 
     Write-Host "Downloading $fname from $url ..."
     try {
-        $wc.DownloadFile($url, $dest1)
-        $size = (Get-Item $dest1).Length
+        $wc.DownloadFile($url, $dest)
+        $size = (Get-Item $dest).Length
         Write-Host "  Success: $fname ($size bytes)"
-        Copy-Item -Path $dest1 -Destination $dest2 -Force
     } catch {
         Write-Host "  Error downloading $fname : $_"
     }
