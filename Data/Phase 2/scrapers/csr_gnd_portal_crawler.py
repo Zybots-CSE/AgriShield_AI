@@ -107,7 +107,7 @@ def main():
     try:
         document, home_meta = store.get('portal', BASE_URL)
         options = discover(document)
-        (output / 'portal_options.json').write_text(json.dumps(options, ensure_ascii=False, indent=2) + '\n')
+        (output / 'portal_options.json').write_text(json.dumps(options, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         if args.discover_only:
             print(f'Discovered {len(options)} query options; no GN mappings claimed.')
             return 0
@@ -122,13 +122,13 @@ def main():
             rows = extract_gn_tables(document, option, meta)
             records.extend(rows)
             manifests.append(meta)
-        (output / 'gn_records.json').write_text(json.dumps(records, ensure_ascii=False, indent=2) + '\n')
+        (output / 'gn_records.json').write_text(json.dumps(records, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         write_csv(output / 'gn_records.csv', [dict(r, cells=json.dumps(r['cells'], ensure_ascii=False),
                                                  links=json.dumps(r['links'], ensure_ascii=False)) for r in records])
         (output / 'validation_report.json').write_text(json.dumps({
             'status': 'EXTRACTED_PENDING_REVIEW', 'query_pages': len(selected),
             'rows': len(records), 'sources': manifests,
-            'coverage': 'Selected list pages only; not a verified national hierarchy. Detail pages are not crawled.'}, indent=2) + '\n')
+            'coverage': 'Selected list pages only; not a verified national hierarchy. Detail pages are not crawled.'}, indent=2) + '\n', encoding='utf-8')
         print(f'Extracted {len(records)} source rows from {len(selected)} query pages')
         return 0
     except Exception as exc:

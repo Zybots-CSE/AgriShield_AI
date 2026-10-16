@@ -1,0 +1,49 @@
+{
+  "description": "DOA Extension calibration factors translating telemetry probe / soil test kit ratings into baseline fertilizer adjustments",
+  "phosphorus_calibration": [
+    {
+      "rating": "Very Low",
+      "olsen_p_ppm_range": "< 5.0",
+      "tsp_adjustment_pct": 125,
+      "recommendation_text": "Increase basal TSP by 25%"
+    },
+    {
+      "rating": "Low",
+      "olsen_p_ppm_range": "5.0 - 10.0",
+      "tsp_adjustment_pct": 100,
+      "recommendation_text": "Apply standard recommended TSP baseline"
+    },
+    {
+      "rating": "Medium",
+      "olsen_p_ppm_range": "10.0 - 20.0",
+      "tsp_adjustment_pct": 75,
+      "recommendation_text": "Reduce basal TSP by 25%"
+    },
+    {
+      "rating": "High",
+      "olsen_p_ppm_range": "> 20.0",
+      "tsp_adjustment_pct": 0,
+      "recommendation_text": "Omit basal TSP; soil reserves are sufficient"
+    }
+  ],
+  "potassium_calibration": [
+    {
+      "rating": "Low",
+      "exch_k_ppm_range": "< 60.0",
+      "mop_adjustment_pct": 125,
+      "recommendation_text": "Increase total MOP by 25%"
+    },
+    {
+      "rating": "Medium",
+      "exch_k_ppm_range": "60.0 - 120.0",
+      "mop_adjustment_pct": 100,
+      "recommendation_text": "Apply standard recommended MOP baseline"
+    },
+    {
+      "rating": "High",
+      "exch_k_ppm_range": "> 120.0",
+      "mop_adjustment_pct": 60,
+      "recommendation_text": "Reduce total MOP by 40%"
+    }
+  ]
+}

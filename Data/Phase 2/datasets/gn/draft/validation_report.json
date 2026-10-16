@@ -1,12 +1,12 @@
 {
   "status": "EXTRACTED_PENDING_REVIEW",
-  "query_pages": 1,
-  "rows": 422,
+  "query_pages": 25,
+  "rows": 12907,
   "sources": [
     {
       "requested_url": "https://csrforgnd.doa.gov.lk/",
       "resolved_url": "https://csrforgnd.doa.gov.lk/",
-      "retrieved_at": "2026-10-15T05:56:21.190495+00:00",
+      "retrieved_at": "2026-10-16T07:39:07.285512+00:00",
       "sha256": "e37fd955699c6c597b6891e63307ede07d26986035f3c751c938f2382f5558c0",
       "snapshot_file": "portal-e37fd955699c6c597b6891e63307ede07d26986035f3c751c938f2382f5558c0.html",
       "encoding": "utf-8",
@@ -16,9 +16,249 @@
     {
       "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Ampara%20&mark=3",
       "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Ampara%20&mark=3",
-      "retrieved_at": "2026-10-15T05:56:29.387288+00:00",
+      "retrieved_at": "2026-10-16T07:39:12.139739+00:00",
       "sha256": "a2b244e79b9fb7aa135238685cba1dea3806fe1f6cb88236d76e447e0d6c5c41",
       "snapshot_file": "query_585b0a77281f52fed51a-a2b244e79b9fb7aa135238685cba1dea3806fe1f6cb88236d76e447e0d6c5c41.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Anuradhapura%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Anuradhapura%20&mark=3",
+      "retrieved_at": "2026-10-16T07:39:18.794654+00:00",
+      "sha256": "74fdaefb15a81e4137866eaf156f09eb081c1193864058f4bc570863f50e6d19",
+      "snapshot_file": "query_bbbdf6cd078535354ccf-74fdaefb15a81e4137866eaf156f09eb081c1193864058f4bc570863f50e6d19.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Badulla&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Badulla&mark=3",
+      "retrieved_at": "2026-10-16T07:39:25.552921+00:00",
+      "sha256": "35792efce0c170685cd9f2541093317bc81c5a2c8123b7d99d332de6cb0a3992",
+      "snapshot_file": "query_ded8cc3ce7db1e221379-35792efce0c170685cd9f2541093317bc81c5a2c8123b7d99d332de6cb0a3992.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Batticaloa%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Batticaloa%20&mark=3",
+      "retrieved_at": "2026-10-16T07:39:30.355061+00:00",
+      "sha256": "f1a21a9c6d4cb96bc79a6da068b0019e60b4ceea31773301208a4de7b1e1f3c3",
+      "snapshot_file": "query_ee4a7573b0229e380013-f1a21a9c6d4cb96bc79a6da068b0019e60b4ceea31773301208a4de7b1e1f3c3.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Colombo&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Colombo&mark=3",
+      "retrieved_at": "2026-10-16T07:39:35.950342+00:00",
+      "sha256": "11822ad3a686be7d9545957100bbe7a7570365e36723d9949d1152a6c8e58c54",
+      "snapshot_file": "query_9a65a93556c21a3a573c-11822ad3a686be7d9545957100bbe7a7570365e36723d9949d1152a6c8e58c54.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Galle%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Galle%20&mark=3",
+      "retrieved_at": "2026-10-16T07:39:40.976762+00:00",
+      "sha256": "6f8a2c56a23d5da2a1670e23c23247fab9575bea978a47676e49cda03f9ab87b",
+      "snapshot_file": "query_e89150f3d7eed1509add-6f8a2c56a23d5da2a1670e23c23247fab9575bea978a47676e49cda03f9ab87b.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Gampaha&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Gampaha&mark=3",
+      "retrieved_at": "2026-10-16T07:39:49.308063+00:00",
+      "sha256": "f484fab31e6556ce04bd1db5c8975638d87fc0fa078bed710d1a63fb2e28bd21",
+      "snapshot_file": "query_a2cbc85629ab4cc417d0-f484fab31e6556ce04bd1db5c8975638d87fc0fa078bed710d1a63fb2e28bd21.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Hambantota%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Hambantota%20&mark=3",
+      "retrieved_at": "2026-10-16T07:39:54.511593+00:00",
+      "sha256": "cc40388fc5f39207fab63ac469bb273ba6794317c8f5058800f3ea37a6a20e7f",
+      "snapshot_file": "query_40258ca636067bfc138a-cc40388fc5f39207fab63ac469bb273ba6794317c8f5058800f3ea37a6a20e7f.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Jaffna%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Jaffna%20&mark=3",
+      "retrieved_at": "2026-10-16T07:39:59.245581+00:00",
+      "sha256": "4c2c9bcb12264da2b1e1fee8b1e8436ed32a17d00e3773d4be5aeeae858c09f0",
+      "snapshot_file": "query_80058722d4e6448f6352-4c2c9bcb12264da2b1e1fee8b1e8436ed32a17d00e3773d4be5aeeae858c09f0.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Kalutara&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Kalutara&mark=3",
+      "retrieved_at": "2026-10-16T07:40:07.773386+00:00",
+      "sha256": "789a38f6863ff46835a5877c486bed9ea3c70e2c14e5197efd8a10d055357e2f",
+      "snapshot_file": "query_0855b09c3ba08fa47a9c-789a38f6863ff46835a5877c486bed9ea3c70e2c14e5197efd8a10d055357e2f.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Kandy&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Kandy&mark=3",
+      "retrieved_at": "2026-10-16T07:40:22.980344+00:00",
+      "sha256": "eef50d6aef2cf96fcc003e31f3706d798235d5a527b71a7015074f0b8f42504a",
+      "snapshot_file": "query_3255dcf6eab91530f5c3-eef50d6aef2cf96fcc003e31f3706d798235d5a527b71a7015074f0b8f42504a.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Kegalla%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Kegalla%20&mark=3",
+      "retrieved_at": "2026-10-16T07:40:30.536463+00:00",
+      "sha256": "fe49201d8b7d3c07747c9bf4592b9eae393ef42fa2bb957374ed2686da6dfb09",
+      "snapshot_file": "query_0dc006f8d9244d4225c8-fe49201d8b7d3c07747c9bf4592b9eae393ef42fa2bb957374ed2686da6dfb09.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Killinochchi&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Killinochchi&mark=3",
+      "retrieved_at": "2026-10-16T07:40:34.483167+00:00",
+      "sha256": "fa60ba313a85724af07d7e4948f263e4442f55d5b78eb3a1db43547e7e49930b",
+      "snapshot_file": "query_f90015b1380185bcde4b-fa60ba313a85724af07d7e4948f263e4442f55d5b78eb3a1db43547e7e49930b.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Kurunegala%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Kurunegala%20&mark=3",
+      "retrieved_at": "2026-10-16T07:40:47.914337+00:00",
+      "sha256": "c03a24d06d8d639dd81df51510a215f9121e1daf365112ed461f4b6f8d0f9111",
+      "snapshot_file": "query_5109af3a34f0ef915ca1-c03a24d06d8d639dd81df51510a215f9121e1daf365112ed461f4b6f8d0f9111.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Mannar%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Mannar%20&mark=3",
+      "retrieved_at": "2026-10-16T07:40:54.475033+00:00",
+      "sha256": "1ff530b496ca094326bb900fc381ae5f8f9b5f8b8280d369abd539430c64dddd",
+      "snapshot_file": "query_c4d047f9c7f7b7abe5c3-1ff530b496ca094326bb900fc381ae5f8f9b5f8b8280d369abd539430c64dddd.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Matale&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Matale&mark=3",
+      "retrieved_at": "2026-10-16T07:41:03.121782+00:00",
+      "sha256": "54c75c9d63cdc5788dc863e4f38e5615adf9bc8d284d9b4f7c2fcad374b01b34",
+      "snapshot_file": "query_9fa992f571d85d2af90d-54c75c9d63cdc5788dc863e4f38e5615adf9bc8d284d9b4f7c2fcad374b01b34.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Matara&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Matara&mark=3",
+      "retrieved_at": "2026-10-16T07:41:10.677904+00:00",
+      "sha256": "b671cca17a6424120efff48b4461051b1ef5c9a9bf3cade59fbb4387c1694089",
+      "snapshot_file": "query_ea88d4a053cf3c5a26ee-b671cca17a6424120efff48b4461051b1ef5c9a9bf3cade59fbb4387c1694089.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Moneragala%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Moneragala%20&mark=3",
+      "retrieved_at": "2026-10-16T07:41:15.326895+00:00",
+      "sha256": "98a1e793d44a97b91e81f3d28af2041ba06af528243213df7caef295095b57c2",
+      "snapshot_file": "query_19ee84d616c02867dcdb-98a1e793d44a97b91e81f3d28af2041ba06af528243213df7caef295095b57c2.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Mullaitivu&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Mullaitivu&mark=3",
+      "retrieved_at": "2026-10-16T07:41:19.740055+00:00",
+      "sha256": "8c9fc24f190740704493900c42c7b288e268c4221bf8b5092989994fb03c10ee",
+      "snapshot_file": "query_aaf524c360cc31e1d969-8c9fc24f190740704493900c42c7b288e268c4221bf8b5092989994fb03c10ee.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Nuwara%20Eliya&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Nuwara%20Eliya&mark=3",
+      "retrieved_at": "2026-10-16T07:41:26.065239+00:00",
+      "sha256": "ec1230269cff93d12536163c27246fab5f705f865c8fd596cef79c02ae11a668",
+      "snapshot_file": "query_94e1c97941a2747cb313-ec1230269cff93d12536163c27246fab5f705f865c8fd596cef79c02ae11a668.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Polonnaruwa%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Polonnaruwa%20&mark=3",
+      "retrieved_at": "2026-10-16T07:41:32.187446+00:00",
+      "sha256": "89b4850a500ca13ab291d59cf4b7ac4e5ba38373a5b24f8929403534eb7986c0",
+      "snapshot_file": "query_479c9447479c5141b14c-89b4850a500ca13ab291d59cf4b7ac4e5ba38373a5b24f8929403534eb7986c0.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Puttalam&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Puttalam&mark=3",
+      "retrieved_at": "2026-10-16T07:41:38.474774+00:00",
+      "sha256": "14ca9b1f68a9fd08fa4a29f8ebc3df2c41f762ac88f28bc134ffcdf451565b77",
+      "snapshot_file": "query_30d2422381c48eef2452-14ca9b1f68a9fd08fa4a29f8ebc3df2c41f762ac88f28bc134ffcdf451565b77.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Rathnapura%20&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Rathnapura%20&mark=3",
+      "retrieved_at": "2026-10-16T07:41:44.248041+00:00",
+      "sha256": "750b2742db4edb0ad952685ce4674e09cdf58f454490edfda424c61c9ac8b7db",
+      "snapshot_file": "query_de0911c0dd9f2540d840-750b2742db4edb0ad952685ce4674e09cdf58f454490edfda424c61c9ac8b7db.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Trincomalee&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Trincomalee&mark=3",
+      "retrieved_at": "2026-10-16T07:42:52.162713+00:00",
+      "sha256": "9a9da0e8351f07dc51371a005c63e27dfd5c3833e83a45b2abaffb1429c84e72",
+      "snapshot_file": "query_d2c38326ffb9524bfe2f-9a9da0e8351f07dc51371a005c63e27dfd5c3833e83a45b2abaffb1429c84e72.html",
+      "encoding": "utf-8",
+      "last_modified": null,
+      "etag": null
+    },
+    {
+      "requested_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Vavunia&mark=3",
+      "resolved_url": "https://csrforgnd.doa.gov.lk/view_grama_niladhari_details.php?id=Vavunia&mark=3",
+      "retrieved_at": "2026-10-16T07:42:56.362480+00:00",
+      "sha256": "9cc4cec6ad8c46bc80c0b8cc949f40aa6751414198db009ef78574194c54e55a",
+      "snapshot_file": "query_1c19f392b41593207368-9cc4cec6ad8c46bc80c0b8cc949f40aa6751414198db009ef78574194c54e55a.html",
       "encoding": "utf-8",
       "last_modified": null,
       "etag": null

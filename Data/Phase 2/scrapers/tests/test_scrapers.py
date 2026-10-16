@@ -3,9 +3,13 @@ import copy
 import hashlib
 import json
 from pathlib import Path
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
+
+# Ensure scrapers module is importable regardless of CWD
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from scrapers.source_utils import SourceStore, soup, table_grid
 from scrapers.fertilizer_scraping_and_extraction_suite import (
@@ -20,7 +24,7 @@ META = {'requested_url': 'https://doa.gov.lk/test/', 'retrieved_at': '2026-10-15
 class ExtractionTests(unittest.TestCase):
     def test_real_rrdi_table_spans_scope_and_totals(self):
         source = dict(SOURCES['rrdi_izdz_irrigated'], id='rrdi_izdz_irrigated')
-        rows, totals = extract(source, soup((FIXTURES/'rrdi.html').read_text()), META)
+        rows, totals = extract(source, soup((FIXTURES/'rrdi.html').read_text(encoding='utf-8')), META)
         self.assertEqual((len(rows), len(totals)), (15, 3))
         self.assertIn('Except', rows[0]['target_district_scope'])
         self.assertIn('Delthota', rows[0]['target_district_scope'])
@@ -41,7 +45,7 @@ class ExtractionTests(unittest.TestCase):
 
     def test_real_tomato_preserves_before_planting_and_nulls(self):
         rows, totals = extract(dict(SOURCES['hordi_tomato'], id='hordi_tomato'),
-                               soup((FIXTURES/'tomato.html').read_text()), META)
+                               soup((FIXTURES/'tomato.html').read_text(encoding='utf-8')), META)
         self.assertEqual(len(rows), 3)
         self.assertEqual((rows[0]['timing_min'],rows[0]['timing_max']),(-2,-1))
         self.assertEqual(rows[0]['timing_reference'], 'planting')
