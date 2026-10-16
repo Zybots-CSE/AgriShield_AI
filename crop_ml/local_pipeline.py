@@ -167,17 +167,34 @@ class DataOnlyPipeline:
                                                           values["temperature"] - profile["opt_temp_max_c"], 0)
             if "humidity" in values:
                 distances["humidity_distance_percentage_points"] = abs(values["humidity"] - profile["opt_humidity_pct"])
+            # Explicit heuristic, not an outcome probability. Missing inputs do
+            # not become zero-valued readings; report coverage separately.
+            components = {key: float(passed) for key, passed in checks.items()}
+            if "temperature" in values:
+                width = profile["opt_temp_max_c"] - profile["opt_temp_min_c"]
+                distance = distances["temperature_distance_c"]
+                components["temperature"] = max(0.0, 1 - distance / width) if width else float(distance == 0)
+            if "humidity" in values:
+                components["humidity"] = max(0.0, 1 - distances["humidity_distance_percentage_points"] / 100)
+            percentage = round(100 * sum(components.values()) / len(components), 2) if components else None
             result = {"crop_id": crop, "crop_name": profile["crop_name"], "checks": checks,
-                      "preference_distances": distances, "reference": profile}
+                      "preference_distances": distances, "reference": profile,
+                      "reference_match_pct": percentage,
+                      "match_components": {key: round(100 * score, 2) for key, score in components.items()},
+                      "match_coverage": {"assessed": len(components), "total": 4,
+                                         "missing": [key for key in ("ph", "ec_ds_m", "temperature", "humidity")
+                                                     if key not in components]}}
             if reasons:
                 rejected.append(result | {"reasons": reasons})
             else:
                 candidates.append(result | {"status": "incomplete_checks" if missing else "passed_available_checks"})
-        candidates.sort(key=lambda row: (row["preference_distances"].get("temperature_distance_c", 0),
+        candidates.sort(key=lambda row: (-(row["reference_match_pct"] if row["reference_match_pct"] is not None else -1),
+                                        row["preference_distances"].get("temperature_distance_c", 0),
                                         row["preference_distances"].get("humidity_distance_percentage_points", 0),
                                         row["crop_id"]))
         return {"method": "local_reference_filter_and_distance_ranking", "sources": self.manifest,
                 "input": reading, "location": location, "warnings": warnings,
-                "ranking_rule": "Ascending temperature distance, then humidity distance, then crop_id. No suitability probability.",
+                "ranking_rule": "Descending reference-match percentage; ties use temperature distance, humidity distance, then crop_id.",
+                "match_formula": "Equal mean of available components: pH/EC pass=100%, fail=0%; temperature=max(0,1-distance/range_width)*100; humidity=max(0,1-distance_in_percentage_points/100)*100. Missing inputs excluded; report coverage separately. No growth or yield prediction.",
                 "missing_checks": missing, "candidate_count": len(candidates),
                 "recommendations": candidates[:limit], "rejected": rejected}

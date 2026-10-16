@@ -33,8 +33,8 @@ provided mapping; it is not a measured farm observation. Generated files:
 
 Processing: validate and normalize the CSVs, resolve exact district/GN/optional AI
 range, filter rice reference variants by known climate group and water regime,
-check pH/EC against the local table, then rank remaining profiles by temperature
-distance followed by humidity distance. Ties use crop ID. Unknown or ambiguous
+check pH/EC against the local table, then rank remaining profiles by reference-match
+percentage. Ties use temperature distance, humidity distance, and crop ID. Unknown or ambiguous
 locations produce errors rather than external lookups. Original files are unchanged.
 
 This is reference matching, not trained AI or a suitability probability. The tables
@@ -44,6 +44,22 @@ its reference period is unspecified. Missing EC is reported rather than invented
 Non-rice regional eligibility, drainage checks, economic ranking, and fertilizer
 prescriptions are not implemented by this pipeline. The source tables still require
 independent agronomic review. No other `Data/` files are read by this entry point.
+
+The terminal prints each crop's **reference-match percentage** and input coverage
+(for example, `98.75% (4/4 inputs assessed)`). The report saves `reference_match_pct`,
+`match_components`, and `match_coverage`. This is an explicit heuristic, not a
+growth, yield, or success prediction:
+
+- Available pH and EC checks contribute 100% when passed, 0% when failed. Failed
+  profiles are excluded from recommendations.
+- Temperature contributes 100% inside its reference range. Outside, the score
+  decreases linearly to zero over one reference-range width.
+- Humidity contributes `100 - absolute difference in percentage points`.
+- The overall percentage is the equal mean of available components. Missing
+  readings are excluded and listed separately; no available components means
+  `unavailable`. A 100% score with only 1/4 inputs assessed is incomplete evidence.
+- Location/water-regime filters affect eligibility, not the percentage. N/P/K,
+  rainfall, drainage, and other unimplemented checks do not contribute.
 
 ## Legacy TabPFN experiment (separate from the current pipeline)
 

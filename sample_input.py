@@ -30,7 +30,14 @@ def main():
     destination = args.output_dir / "recommendation.json"
     destination.write_text(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False), encoding="utf-8")
     for row in result["recommendations"]:
-        print(f"{row['crop_name']}: {row['status']}; {row['preference_distances']}")
+        score = row["reference_match_pct"]
+        match = f"{score:.2f}%" if score is not None else "unavailable"
+        coverage = row["match_coverage"]
+        print(f"{row['crop_name']}: reference match {match} "
+              f"({coverage['assessed']}/{coverage['total']} inputs assessed); {row['status']}")
+    if not result["recommendations"]:
+        print("No crop profiles passed the available checks.")
+    print("Reference-match percentages are heuristic scores, not predicted growth or harvest yield.")
     for warning in result["warnings"]:
         print("Note:", warning)
     print(f"Full report: {destination.resolve()}")

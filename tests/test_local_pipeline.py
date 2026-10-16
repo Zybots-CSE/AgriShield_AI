@@ -45,6 +45,29 @@ class LocalPipelineTests(unittest.TestCase):
             with self.subTest(payload=payload), self.assertRaises(ValueError):
                 self.pipeline.recommend(payload)
 
+    def test_percentage_and_coverage(self):
+        result = self.pipeline.recommend({"ph": 6.5, "ec_ds_m": 1, "temperature": 25, "humidity": 80}, 21)
+        banana = next(row for row in result["recommendations"] if row["crop_id"] == "banana")
+        self.assertEqual(banana["reference_match_pct"], 98.75)
+        self.assertEqual(banana["match_coverage"], {"assessed": 4, "total": 4, "missing": []})
+        self.assertEqual(banana["match_components"]["humidity"], 95)
+        scores = [row["reference_match_pct"] for row in result["recommendations"]]
+        self.assertEqual(scores, sorted(scores, reverse=True))
+
+    def test_missing_inputs_not_counted_as_matches(self):
+        result = self.pipeline.recommend({"ph": 6.5}, 21)
+        self.assertTrue(all(row["match_coverage"]["assessed"] == 1 for row in result["recommendations"]))
+        empty = self.pipeline.recommend({}, 21)
+        self.assertTrue(all(row["reference_match_pct"] is None for row in empty["recommendations"]))
+
+    def test_temperature_distance_lowers_match(self):
+        payload = {"ph": 6.5, "ec_ds_m": 1, "humidity": 75}
+        def banana_score(temperature):
+            result = self.pipeline.recommend(payload | {"temperature": temperature}, 21)
+            return next(row["reference_match_pct"] for row in result["recommendations"] if row["crop_id"] == "banana")
+        self.assertEqual(banana_score(25), 100)
+        self.assertLess(banana_score(35), banana_score(25))
+
     def test_transform_and_no_external_training_dependency(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
